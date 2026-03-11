@@ -1,0 +1,1001 @@
+Process;Variable;variable_key;action;final_if_cleaned
+ZHAW2025-CW2901;ZHAW2025-CW2901 - AF pump [%];AF pump [%];keep-known;ZHAW2025-CW2901 - AF pump [%]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Phase;Phase;drop;ZHAW25-CW1805 - Phase
+ZHAW2025-CW0903;ZHAW2025-CW0903 - DO [%];DO [%];rename;ZHAW2025-CW0903 - pO2 [%]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3201 - Air (headspace) flow
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW0903 - Inlet CO2%
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Base flow rate [mL/h]
+ZHAW25-CW1906;ZHAW25-CW1906 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1906 - Stir speed [rpm]
+ZHAW25-CW1907;ZHAW25-CW1907 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1907 - Stir speed [rpm]
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1806 - Inlet O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1806 - O2 flow [mL/min]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0902 - Off-gas CO2%
+ZHAW2025-CW3201;ZHAW2025-CW3201 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3201 - CO2 flow [mL/min]
+ZHAW25-CW1402;ZHAW25-CW1402 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1402 - Acid volume pumped [mL]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW2614 - Air (headspace) flow
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1805 - Base volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3203 - O2 flow [mL/min]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Phase;Phase;drop;ZHAW2025-CW3204 - Phase
+ZHAW25-CW1806;ZHAW25-CW1806 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW3201 - Bioreactor pressure reading
+ZHAW25-CW1808;ZHAW25-CW1808 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1808 - Off-gas O2%
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1201 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW2613 - Bioreactor pressure reading
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3202 - Air (headspace) flow
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW2613 - Feed#1 volume pumped [mL]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW1002 - Stir speed [rpm]
+ZHAW25-CW1808;ZHAW25-CW1808 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1808 - Total gas flow [mL/min]
+ZHAW25-CW1402;ZHAW25-CW1402 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1402 - Inlet CO2%
+ZHAW25-CW1902;ZHAW25-CW1902 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1902 - Off-gas O2%
+ZHAW2025-CW2901;ZHAW2025-CW2901 - AF pump [%];AF pump [%];keep-known;ZHAW2025-CW2901 - AF pump [%]
+ZHAW25-CW1805;ZHAW25-CW1805 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1805 - Antifoam volume pumped [mL]
+ZHAW25-CW1904;ZHAW25-CW1904 - DO [%];DO [%];rename;ZHAW25-CW1904 - pO2 [%]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - DO [%];DO [%];rename;ZHAW25-CW1808 - pO2 [%]
+ZHAW2025-CW3403;ZHAW2025-CW3403 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3403 - Air (headspace) flow
+ZHAW25-CW1808;ZHAW25-CW1808 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1808 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3203 - Inlet CO2%
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0901 - Air flow [mL/min]
+ZHAW25-CW1903;ZHAW25-CW1903 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1903 - Air flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1807 - Acid volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW0801 - Feed#1 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1807 - Off-gas CO2%
+ZHAW2025-CW1003;ZHAW2025-CW1003 - DO [%];DO [%];rename;ZHAW2025-CW1003 - pO2 [%]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0802 - Feed#2 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1807 - Antifoam volume pumped [mL]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Acid flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1808 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW0802 - Volume [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1807 - Stir speed [rpm]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3402 - Antifoam volume pumped [mL]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW0901 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Feed pump [%];Feed pump [%];keep-known;ZHAW2025-CW2501 - Feed pump [%]
+ZHAW25-CW1805;ZHAW25-CW1805 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1805 - Total gas flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1807 - Inlet O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1806 - O2 flow [mL/min]
+ZHAW25-CW1904;ZHAW25-CW1904 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1904 - Base flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1807 - Off-gas CO2%
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3201 - Off-gas CO2%
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0902 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1806 - Off-gas O2%
+ZHAW25-CW1906;ZHAW25-CW1906 - pH;pH;rename;ZHAW25-CW1906 - pH [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Acid flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1201 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1201 - Inlet CO2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1808 - Acid volume pumped [mL]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0901 - CO2 flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Base flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1806 - Stir speed [rpm]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - DO [%];DO [%];rename;ZHAW2025-CW3404 - pO2 [%]
+ZHAW25-CW1807;ZHAW25-CW1807 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1807 - Total gas flow [mL/min]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0802 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW0903 - Inlet O2%
+ZHAW25-CW1201;ZHAW25-CW1201 - pH;pH;rename;ZHAW25-CW1201 - pH [-]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Phase;Phase;drop;ZHAW2025-CW3203 - Phase
+ZHAW25-CW1807;ZHAW25-CW1807 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1807 - Bioreactor pressure reading
+ZHAW2025-CW1003;ZHAW2025-CW1003 - DO [%];DO [%];rename;ZHAW2025-CW1003 - pO2 [%]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - DO [%];DO [%];rename;ZHAW2025-CW2613 - pO2 [%]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3203 - Base volume pumped [mL]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3001 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0902 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1806 - Base volume pumped [mL]
+ZHAW25-CW1402;ZHAW25-CW1402 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1402 - Inlet O2%
+ZHAW25-CW1401;ZHAW25-CW1401 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1401 - Base flow rate [mL/h]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW3201 - Air flow [mL/min]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - O2Flow [ml/min];O2Flow [ml/min];rename;ZHAW2025-CW2901 - O2 flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3202 - Air (headspace) flow
+ZHAW25-CW1805;ZHAW25-CW1805 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1805 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Temperature [Â°C];Temperature [Â°C];unknown-kept;ZHAW2025-CW2901 - Temperature [Â°C]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW3003 - Air flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1805 - Antifoam volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - pH;pH;rename;ZHAW25-CW1808 - pH [-]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW1003 - O2 flow [mL/min]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW0902 - Bioreactor pressure reading
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3202 - Total gas flow [mL/min]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3402 - Off-gas O2%
+ZHAW2025-CW3203;ZHAW2025-CW3203 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3203 - O2 flow [mL/min]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW0803 - Bioreactor pressure reading
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1808 - CO2 flow [mL/min]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Feed vol. pumped [-];Feed vol. pumped [-];keep-known;ZHAW2025-CW3801 - Feed vol. pumped [-]
+ZHAW25-CW1401;ZHAW25-CW1401 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1401 - Antifoam volume pumped [mL]
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Balance [g];Balance [g];drop;ZHAW2025-CW2902 - Balance [g]
+ZHAW25-CW1401;ZHAW25-CW1401 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1401 - Feed#2 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1807 - Bioreactor pressure reading
+ZHAW25-CW1805;ZHAW25-CW1805 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1805 - Inlet CO2%
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Phase;Phase;drop;ZHAW2025-CW0901 - Phase
+ZHAW25-CW1904;ZHAW25-CW1904 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1904 - Temperature [°C]
+ZHAW25-CW1201;ZHAW25-CW1201 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1201 - Off-gas O2%
+ZHAW25-CW1906;ZHAW25-CW1906 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1906 - Acid volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - DO [%];DO [%];rename;ZHAW2025-CW3203 - pO2 [%]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW2612 - Air (headspace) flow
+ZHAW25-CW1202;ZHAW25-CW1202 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1202 - Off-gas O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - DO [%];DO [%];rename;ZHAW25-CW1806 - pO2 [%]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Phase;Phase;drop;ZHAW2025-CW3003 - Phase
+ZHAW25-CW1202;ZHAW25-CW1202 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1202 - Off-gas CO2%
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3404 - Off-gas O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0903 - Off-gas CO2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Acid flow rate [mL/h]
+ZHAW2025-CW2902;ZHAW2025-CW2902 - O2Flow [ml/min];O2Flow [ml/min];rename;ZHAW2025-CW2902 - O2 flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3203 - Total gas flow [mL/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1806 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1901;ZHAW25-CW1901 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1901 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0902 - Base volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1807 - Total gas flow [mL/min]
+ZHAW25-CW1904;ZHAW25-CW1904 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1904 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW0901 - O2 flow [mL/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW25-CW1806;ZHAW25-CW1806 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1806 - Volume [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1805 - Stir speed [rpm]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3203 - Volume [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1808 - Base volume pumped [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1202 - Feed#2 volume pumped [mL]
+ZHAW25-CW1301;ZHAW25-CW1301 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1301 - O2 flow [mL/min]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - AnalogIO2 [%];AnalogIO2 [%];drop;ZHAW2025-CW2901 - AnalogIO2 [%]
+ZHAW25-CW1202;ZHAW25-CW1202 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1202 - Inlet O2%
+ZHAW25-CW1502;ZHAW25-CW1502 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1502 - Antifoam volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW1003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW2611 - Off-gas O2%
+ZHAW25-CW1902;ZHAW25-CW1902 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1902 - O2 flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1807 - Inlet CO2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3202 - Inlet CO2%
+ZHAW2025-CW3201;ZHAW2025-CW3201 - pH;pH;rename;ZHAW2025-CW3201 - pH [-]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0902 - Off-gas CO2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1806 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3202 - Feed#1 volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1808 - Inlet CO2%
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Phase;Phase;drop;ZHAW2025-CW2501 - Phase
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1806 - Volume [mL]
+ZHAW25-CW1401;ZHAW25-CW1401 - Phase;Phase;drop;ZHAW25-CW1401 - Phase
+ZHAW25-CW1806;ZHAW25-CW1806 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1806 - Air (headspace) flow
+ZHAW25-CW1501;ZHAW25-CW1501 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1501 - Air flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3203 - Base volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Phase;Phase;drop;ZHAW2025-CW3203 - Phase
+ZHAW25-CW1402;ZHAW25-CW1402 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1402 - Inlet CO2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Acid flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1807 - Base flow rate [mL/h]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3201 - Base volume pumped [mL]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Acid flow rate [mL/h]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Foam [-];Foam [-];drop;ZHAW2025-CW3801 - Foam [-]
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW3802 - Stir speed [rpm]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW2602 - Temperature [°C]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Base flow rate [mL/h]
+ZHAW25-CW1401;ZHAW25-CW1401 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1401 - Antifoam volume pumped [mL]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3404 - Acid flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW0901 - Off-gas O2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1808 - Bioreactor pressure reading
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3001 - Volume [mL]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW1002 - Total gas flow [mL/min]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - AF vol. pumped [-];AF vol. pumped [-];keep-known;ZHAW2025-CW2502 - AF vol. pumped [-]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1202 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1807 - Air (headspace) flow
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0803 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1806 - Antifoam volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3401 - Base volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Phase;Phase;drop;ZHAW25-CW1808 - Phase
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3201 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3202 - CO2 flow [mL/min]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW1003 - Inlet O2%
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW2612 - Off-gas O2%
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Acid pump [%];Acid pump [%];keep-known;ZHAW2025-CW2801 - Acid pump [%]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW2901 - Stir speed [rpm]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW2612 - O2 flow [mL/min]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW0903 - Total gas flow [mL/min]
+ZHAW25-CW1905;ZHAW25-CW1905 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1905 - O2 flow [mL/min]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW1003 - O2 flow [mL/min]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Foam sensor;Foam sensor;drop;ZHAW2025-CW2611 - Foam sensor
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Acid flow rate [mL/h]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Base flow rate [mL/h]
+ZHAW25-CW1401;ZHAW25-CW1401 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1401 - Volume [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - DO [%];DO [%];rename;ZHAW25-CW1807 - pO2 [%]
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Acid vol. pumped [-];Acid vol. pumped [-];keep-known;ZHAW2025-CW3802 - Acid vol. pumped [-]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0801 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1907;ZHAW25-CW1907 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1907 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3002 - Volume [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3003 - Temperature [°C]
+ZHAW25-CW1808;ZHAW25-CW1808 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1808 - Total gas flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1808 - Total gas flow [mL/min]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - Temperature [Â°C];Temperature [Â°C];unknown-kept;ZHAW2025-CW2502 - Temperature [Â°C]
+ZHAW25-CW1904;ZHAW25-CW1904 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1904 - Antifoam volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3203 - Base volume pumped [mL]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1202 - Temperature [°C]
+ZHAW25-CW1808;ZHAW25-CW1808 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1808 - Off-gas O2%
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW3402 - Antifoam flow rate [mL/h]
+ZHAW25-CW1901;ZHAW25-CW1901 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1901 - Inlet CO2%
+ZHAW2025-CW3404;ZHAW2025-CW3404 - pH;pH;rename;ZHAW2025-CW3404 - pH [-]
+ZHAW25-CW1805;ZHAW25-CW1805 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1805 - Temperature [°C]
+ZHAW25-CW1808;ZHAW25-CW1808 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1808 - Total gas flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1807 - Acid flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1806 - Off-gas O2%
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3404 - Base flow rate [mL/h]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW2614 - Feed#2 volume pumped [mL]
+ZHAW25-CW1401;ZHAW25-CW1401 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1401 - O2 flow [mL/min]
+ZHAW25-CW1905;ZHAW25-CW1905 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1905 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1902;ZHAW25-CW1902 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1902 - Total gas flow [mL/min]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Phase;Phase;drop;ZHAW2025-CW1002 - Phase
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW1003 - Off-gas CO2%
+ZHAW25-CW1808;ZHAW25-CW1808 - DO [%];DO [%];rename;ZHAW25-CW1808 - pO2 [%]
+ZHAW25-CW1808;ZHAW25-CW1808 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1808 - O2 flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1805 - Base flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW0901 - Inlet O2%
+ZHAW2025-CW2501;ZHAW2025-CW2501 - AF vol. pumped [-];AF vol. pumped [-];keep-known;ZHAW2025-CW2501 - AF vol. pumped [-]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW25-CW1401;ZHAW25-CW1401 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1401 - Stir speed [rpm]
+ZHAW25-CW1301;ZHAW25-CW1301 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1301 - Temperature [°C]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW0801 - Antifoam volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1201 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3201 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW3404 - Air flow [mL/min]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1202 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1905;ZHAW25-CW1905 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1905 - Off-gas CO2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3202 - Air (headspace) flow
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3401 - Temperature [°C]
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1806 - Off-gas CO2%
+ZHAW25-CW1202;ZHAW25-CW1202 - DO [%];DO [%];rename;ZHAW25-CW1202 - pO2 [%]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW0903 - Inlet CO2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW2611 - Inlet CO2%
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Foam sensor;Foam sensor;drop;ZHAW2025-CW3002 - Foam sensor
+ZHAW2025-CW2902;ZHAW2025-CW2902 - AF pump [%];AF pump [%];keep-known;ZHAW2025-CW2902 - AF pump [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1806 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3401 - Off-gas O2%
+ZHAW25-CW1501;ZHAW25-CW1501 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1501 - Inlet CO2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1806 - Acid volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3203 - Base volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1808 - Inlet CO2%
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Feed vol. pumped [-];Feed vol. pumped [-];keep-known;ZHAW2025-CW2801 - Feed vol. pumped [-]
+ZHAW25-CW1202;ZHAW25-CW1202 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1202 - Temperature [°C]
+ZHAW25-CW1808;ZHAW25-CW1808 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1808 - Air (headspace) flow
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1806 - Off-gas O2%
+ZHAW2025-CW0801;ZHAW2025-CW0801 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0801 - CO2 flow [mL/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW25-CW1903;ZHAW25-CW1903 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1903 - Acid volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1806 - Antifoam volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1805 - Antifoam volume pumped [mL]
+ZHAW25-CW1402;ZHAW25-CW1402 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1402 - Antifoam volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW0902 - Temperature [°C]
+ZHAW25-CW1905;ZHAW25-CW1905 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1905 - Inlet O2%
+ZHAW25-CW1906;ZHAW25-CW1906 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1906 - Bioreactor pressure reading
+ZHAW25-CW1806;ZHAW25-CW1806 - DO [%];DO [%];rename;ZHAW25-CW1806 - pO2 [%]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0802 - Off-gas CO2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3202 - Off-gas O2%
+ZHAW2025-CW2501;ZHAW2025-CW2501 - pO2 [%];pO2 [%];keep-known;ZHAW2025-CW2501 - pO2 [%]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1807 - Base volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3201 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3204 - Base volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - DO [%];DO [%];rename;ZHAW25-CW1808 - pO2 [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1806 - Inlet O2%
+ZHAW25-CW1907;ZHAW25-CW1907 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1907 - Volume [mL]
+ZHAW25-CW1402;ZHAW25-CW1402 - OD [-];OD [-];keep-known;ZHAW25-CW1402 - OD [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Acid flow rate [mL/h]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW2611 - Antifoam volume pumped [mL]
+ZHAW25-CW1501;ZHAW25-CW1501 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1501 - Base volume pumped [mL]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW1003 - Air (headspace) flow
+ZHAW25-CW1501;ZHAW25-CW1501 - pH;pH;rename;ZHAW25-CW1501 - pH [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3201 - Temperature [°C]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW1001 - CO2 flow [mL/min]
+ZHAW25-CW1202;ZHAW25-CW1202 - Phase;Phase;drop;ZHAW25-CW1202 - Phase
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0901 - Stir speed [rpm]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW1002 - Inlet CO2%
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Base flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW1003 - Off-gas O2%
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3201 - Acid volume pumped [mL]
+ZHAW25-CW1402;ZHAW25-CW1402 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1402 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW2611 - Stir speed [rpm]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1808 - Inlet CO2%
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1903;ZHAW25-CW1903 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1903 - Off-gas CO2%
+ZHAW25-CW1904;ZHAW25-CW1904 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1904 - Inlet CO2%
+ZHAW2025-CW2501;ZHAW2025-CW2501 - TotalFlow [ml/min];TotalFlow [ml/min];rename;ZHAW2025-CW2501 - Total gas flow [mL/min]
+ZHAW25-CW1401;ZHAW25-CW1401 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1401 - Acid flow rate [mL/h]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3003 - Inlet O2%
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Feed vol. pumped [-];Feed vol. pumped [-];keep-known;ZHAW2025-CW3802 - Feed vol. pumped [-]
+ZHAW25-CW1808;ZHAW25-CW1808 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1808 - Base flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW0903 - Total gas flow [mL/min]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Acid flow rate [mL/h]
+ZHAW25-CW1502;ZHAW25-CW1502 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1502 - O2 flow [mL/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1806 - Inlet CO2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1808 - Bioreactor pressure reading
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW0901 - Acid flow rate [mL/h]
+ZHAW25-CW1401;ZHAW25-CW1401 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1401 - Acid volume pumped [mL]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW1001 - Base flow rate [mL/h]
+ZHAW25-CW1904;ZHAW25-CW1904 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1904 - Air (headspace) flow
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Foam [-];Foam [-];drop;ZHAW2025-CW2901 - Foam [-]
+ZHAW25-CW1806;ZHAW25-CW1806 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW3404 - Bioreactor pressure reading
+ZHAW25-CW1907;ZHAW25-CW1907 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1907 - Antifoam volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW3003 - Stir speed [rpm]
+ZHAW25-CW1903;ZHAW25-CW1903 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1903 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW1002 - Stir speed [rpm]
+ZHAW25-CW1806;ZHAW25-CW1806 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1806 - Volume [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - pH;pH;rename;ZHAW25-CW1808 - pH [-]
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Phase;Phase;drop;ZHAW2025-CW3802 - Phase
+ZHAW25-CW1806;ZHAW25-CW1806 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1806 - Total gas flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW25-CW1904;ZHAW25-CW1904 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1904 - O2 flow [mL/min]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW2612 - Air flow [mL/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1806 - Acid volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1808 - Acid flow rate [mL/h]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - pH;pH;rename;ZHAW2025-CW3204 - pH [-]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW0802 - Total gas flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1805 - Off-gas O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Phase;Phase;drop;ZHAW25-CW1806 - Phase
+ZHAW25-CW1808;ZHAW25-CW1808 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1808 - Air (headspace) flow
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3404 - Acid volume pumped [mL]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW2612 - Bioreactor pressure reading
+ZHAW25-CW1904;ZHAW25-CW1904 - DO [%];DO [%];rename;ZHAW25-CW1904 - pO2 [%]
+ZHAW25-CW1501;ZHAW25-CW1501 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1501 - Acid flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1805 - Inlet CO2%
+ZHAW25-CW1902;ZHAW25-CW1902 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1902 - Total gas flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - DO [%];DO [%];rename;ZHAW25-CW1807 - pO2 [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - pH;pH;rename;ZHAW25-CW1806 - pH [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3201 - O2 flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1805 - Stir speed [rpm]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Base vol. pumped [-];Base vol. pumped [-];keep-known;ZHAW2025-CW2901 - Base vol. pumped [-]
+ZHAW25-CW1807;ZHAW25-CW1807 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1807 - Air flow [mL/min]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - CO2Flow [ml/min];CO2Flow [ml/min];drop;ZHAW2025-CW2801 - CO2Flow [ml/min]
+ZHAW25-CW1502;ZHAW25-CW1502 - Feed#1 volume since reset;Feed#1 volume since reset;drop;ZHAW25-CW1502 - Feed#1 volume since reset
+ZHAW25-CW1907;ZHAW25-CW1907 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1907 - Inlet O2%
+ZHAW25-CW1401;ZHAW25-CW1401 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1401 - Volume [mL]
+ZHAW25-CW1501;ZHAW25-CW1501 - pH;pH;rename;ZHAW25-CW1501 - pH [-]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW1003 - Off-gas O2%
+ZHAW2025-CW2502;ZHAW2025-CW2502 - AF vol. pumped [-];AF vol. pumped [-];keep-known;ZHAW2025-CW2502 - AF vol. pumped [-]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - Date/time;Date/time;drop;ZHAW2025-CW2502 - Date/time
+ZHAW25-CW1806;ZHAW25-CW1806 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1806 - Temperature [°C]
+ZHAW25-CW1301;ZHAW25-CW1301 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1301 - Off-gas CO2%
+ZHAW25-CW1807;ZHAW25-CW1807 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1807 - O2 flow [mL/min]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW2601 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Base flow rate [mL/h]
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW2501 - Temperature [°C]
+ZHAW25-CW1808;ZHAW25-CW1808 - Phase;Phase;drop;ZHAW25-CW1808 - Phase
+ZHAW25-CW1805;ZHAW25-CW1805 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1805 - Volume [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1807 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW1003 - O2 flow [mL/min]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - pO2 [%];pO2 [%];keep-known;ZHAW2025-CW2901 - pO2 [%]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Phase;Phase;drop;ZHAW2025-CW2602 - Phase
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Balance [g];Balance [g];drop;ZHAW2025-CW2501 - Balance [g]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3404 - Feed#2 volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1201 - Acid volume pumped [mL]
+ZHAW25-CW1401;ZHAW25-CW1401 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1401 - Antifoam volume pumped [mL]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3002 - Volume [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1807 - Acid volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1201 - O2 flow [mL/min]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Acid vol. pumped [-];Acid vol. pumped [-];keep-known;ZHAW2025-CW3801 - Acid vol. pumped [-]
+ZHAW25-CW1301;ZHAW25-CW1301 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1301 - Temperature [°C]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1202 - Volume [mL]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - GenericGasAnalyser.ExitCO2 [%];GenericGasAnalyser.ExitCO2 [%];drop;ZHAW2025-CW2801 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW1001 - Air flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3403;ZHAW2025-CW3403 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3403 - Volume [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3203 - Temperature [°C]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Base flow rate [mL/h]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW2613 - Off-gas O2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3204 - CO2 flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1805 - Air flow [mL/min]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1806 - Air flow [mL/min]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW1002 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0902 - Stir speed [rpm]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3402 - Temperature [°C]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - DO [%];DO [%];rename;ZHAW2025-CW0902 - pO2 [%]
+ZHAW25-CW1402;ZHAW25-CW1402 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1402 - O2 flow [mL/min]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Acid flow rate [mL/h]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW0902 - Antifoam volume pumped [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1202 - Off-gas O2%
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Acid flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW25-CW1401;ZHAW25-CW1401 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1401 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - pH;pH;rename;ZHAW25-CW1806 - pH [-]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Phase;Phase;drop;ZHAW2025-CW0802 - Phase
+ZHAW25-CW1807;ZHAW25-CW1807 - Phase;Phase;drop;ZHAW25-CW1807 - Phase
+ZHAW25-CW1202;ZHAW25-CW1202 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1202 - Total gas flow [mL/min]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW0903 - Acid volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1806 - Inlet O2%
+ZHAW25-CW1201;ZHAW25-CW1201 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1201 - Acid flow rate [mL/h]
+ZHAW25-CW1902;ZHAW25-CW1902 - Phase;Phase;drop;ZHAW25-CW1902 - Phase
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW1003 - Antifoam volume pumped [mL]
+ZHAW25-CW1903;ZHAW25-CW1903 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1903 - Off-gas O2%
+ZHAW2025-CW3403;ZHAW2025-CW3403 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3403 - Temperature [°C]
+ZHAW25-CW1805;ZHAW25-CW1805 - DO [%];DO [%];rename;ZHAW25-CW1805 - pO2 [%]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW25-CW1501;ZHAW25-CW1501 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1501 - Acid volume pumped [mL]
+ZHAW2025-CW2902;ZHAW2025-CW2902 - AnalogIO2 [%];AnalogIO2 [%];drop;ZHAW2025-CW2902 - AnalogIO2 [%]
+ZHAW25-CW1807;ZHAW25-CW1807 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1807 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3003 - Total gas flow [mL/min]
+ZHAW2025-CW3403;ZHAW2025-CW3403 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3403 - Acid flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW1003 - Inlet O2%
+ZHAW2025-CW2801;ZHAW2025-CW2801 - AirFlow [ml/min];AirFlow [ml/min];rename;ZHAW2025-CW2801 - Air flow [mL/min]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - DO [%];DO [%];rename;ZHAW2025-CW3201 - pO2 [%]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - pH;pH;rename;ZHAW2025-CW3402 - pH [-]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW3203 - Feed#1 volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Phase;Phase;drop;ZHAW25-CW1806 - Phase
+ZHAW2025-CW2801;ZHAW2025-CW2801 - AirHeadspace [ml/min];AirHeadspace [ml/min];drop;ZHAW2025-CW2801 - AirHeadspace [ml/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW25-CW1501;ZHAW25-CW1501 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1501 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW2801 - Stir speed [rpm]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW2612 - Temperature [°C]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW1001 - Stir speed [rpm]
+ZHAW25-CW1807;ZHAW25-CW1807 - DO [%];DO [%];rename;ZHAW25-CW1807 - pO2 [%]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Phase;Phase;drop;ZHAW2025-CW0901 - Phase
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Base pump [%];Base pump [%];keep-known;ZHAW2025-CW2901 - Base pump [%]
+ZHAW25-CW1808;ZHAW25-CW1808 - pH;pH;rename;ZHAW25-CW1808 - pH [-]
+ZHAW25-CW1806;ZHAW25-CW1806 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1806 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1202 - Inlet CO2%
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0902 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3403;ZHAW2025-CW3403 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3403 - Base flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - DO [%];DO [%];rename;ZHAW2025-CW3203 - pO2 [%]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0902 - Base volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - DO [%];DO [%];rename;ZHAW25-CW1805 - pO2 [%]
+ZHAW25-CW1805;ZHAW25-CW1805 - Phase;Phase;drop;ZHAW25-CW1805 - Phase
+ZHAW25-CW1805;ZHAW25-CW1805 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1805 - Temperature [°C]
+ZHAW25-CW1904;ZHAW25-CW1904 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1904 - Inlet CO2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3202 - Antifoam volume pumped [mL]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW1003 - Off-gas O2%
+ZHAW25-CW1502;ZHAW25-CW1502 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1502 - Off-gas O2%
+ZHAW2025-CW2802;ZHAW2025-CW2802 - Base pump [%];Base pump [%];keep-known;ZHAW2025-CW2802 - Base pump [%]
+ZHAW2025-CW2802;ZHAW2025-CW2802 - AirHeadspace [ml/min];AirHeadspace [ml/min];drop;ZHAW2025-CW2802 - AirHeadspace [ml/min]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - pH;pH;rename;ZHAW2025-CW0801 - pH [-]
+ZHAW25-CW1402;ZHAW25-CW1402 - pH;pH;rename;ZHAW25-CW1402 - pH [-]
+ZHAW25-CW1901;ZHAW25-CW1901 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1901 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3202 - Base volume pumped [mL]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0903 - CO2 flow [mL/min]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Batch Time (since inoc.) [sec];Batch Time (since inoc.) [sec];drop;ZHAW2025-CW2801 - Batch Time (since inoc.) [sec]
+ZHAW25-CW1402;ZHAW25-CW1402 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1402 - Stir speed [rpm]
+ZHAW25-CW1805;ZHAW25-CW1805 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1805 - CO2 flow [mL/min]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3203 - Temperature [°C]
+ZHAW25-CW1905;ZHAW25-CW1905 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1905 - Off-gas O2%
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3401 - Off-gas CO2%
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Turbidity [-];Turbidity [-];keep-known;ZHAW2025-CW2902 - Turbidity [-]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3001 - Volume [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - Phase;Phase;drop;ZHAW25-CW1201 - Phase
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW1002 - Base flow rate [mL/h]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3204 - Temperature [°C]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW1001 - Off-gas O2%
+ZHAW25-CW1907;ZHAW25-CW1907 - DO [%];DO [%];rename;ZHAW25-CW1907 - pO2 [%]
+ZHAW25-CW1201;ZHAW25-CW1201 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1201 - Air flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW2613 - Off-gas CO2%
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3003 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Phase;Phase;drop;ZHAW2025-CW2602 - Phase
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW2612 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1806 - Temperature [°C]
+ZHAW25-CW1805;ZHAW25-CW1805 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1805 - CO2 flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Phase;Phase;drop;ZHAW2025-CW3003 - Phase
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3404 - Base volume pumped [mL]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0801 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW0903 - Temperature [°C]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Foam sensor;Foam sensor;drop;ZHAW2025-CW0802 - Foam sensor
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Turbidity [-];Turbidity [-];keep-known;ZHAW2025-CW2902 - Turbidity [-]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW2612 - Stir speed [rpm]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW0803 - Off-gas O2%
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Feed pump [%];Feed pump [%];keep-known;ZHAW2025-CW2902 - Feed pump [%]
+ZHAW25-CW1807;ZHAW25-CW1807 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1807 - Acid volume pumped [mL]
+ZHAW25-CW1501;ZHAW25-CW1501 - pH;pH;rename;ZHAW25-CW1501 - pH [-]
+ZHAW25-CW1901;ZHAW25-CW1901 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1901 - Air flow [mL/min]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW2613 - Total gas flow [mL/min]
+ZHAW2025-CW2802;ZHAW2025-CW2802 - Temperature [Â°C];Temperature [Â°C];unknown-kept;ZHAW2025-CW2802 - Temperature [Â°C]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - AnalogIO2 [%];AnalogIO2 [%];drop;ZHAW2025-CW2502 - AnalogIO2 [%]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW2601 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1805 - Acid flow rate [mL/h]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - DO [%];DO [%];rename;ZHAW2025-CW2613 - pO2 [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1806 - Antifoam volume pumped [mL]
+ZHAW25-CW1401;ZHAW25-CW1401 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1401 - Temperature [°C]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3202 - Acid volume pumped [mL]
+ZHAW25-CW1901;ZHAW25-CW1901 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1901 - Feed#2 volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1805 - Inlet O2%
+ZHAW25-CW1805;ZHAW25-CW1805 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1805 - Bioreactor pressure reading
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW1002 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0901 - Off-gas CO2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Phase;Phase;drop;ZHAW2025-CW3202 - Phase
+ZHAW25-CW1201;ZHAW25-CW1201 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1201 - Off-gas O2%
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3002 - Inlet O2%
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW2601 - Inlet O2%
+ZHAW25-CW1904;ZHAW25-CW1904 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1904 - O2 flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - Phase;Phase;drop;ZHAW25-CW1808 - Phase
+ZHAW25-CW1904;ZHAW25-CW1904 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1904 - Off-gas CO2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3204 - Inlet CO2%
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3003 - Antifoam volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1806 - Temperature [°C]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0801 - CO2 flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3203 - Off-gas O2%
+ZHAW25-CW1401;ZHAW25-CW1401 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1401 - Air flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3203 - Acid volume pumped [mL]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0801 - Stir speed [rpm]
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Acid pump [%];Acid pump [%];keep-known;ZHAW2025-CW2501 - Acid pump [%]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - pH;pH;rename;ZHAW2025-CW3201 - pH [-]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1808 - Inlet O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1806 - Off-gas CO2%
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Foam [-];Foam [-];drop;ZHAW2025-CW3802 - Foam [-]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Base flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW0801 - O2 flow [mL/min]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - GasMix;GasMix;keep-known;ZHAW2025-CW2901 - GasMix
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3201 - Acid volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW2614 - Air (headspace) flow
+ZHAW25-CW1401;ZHAW25-CW1401 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1401 - Base flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3202 - Air (headspace) flow
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW2602 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW0801 - Bioreactor pressure reading
+ZHAW25-CW1808;ZHAW25-CW1808 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1808 - Off-gas CO2%
+ZHAW25-CW1805;ZHAW25-CW1805 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1805 - Bioreactor pressure reading
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Phase;Phase;drop;ZHAW2025-CW3202 - Phase
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW0902 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Acid pump [%];Acid pump [%];keep-known;ZHAW2025-CW2901 - Acid pump [%]
+ZHAW25-CW1202;ZHAW25-CW1202 - DO [%];DO [%];rename;ZHAW25-CW1202 - pO2 [%]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0903 - Stir speed [rpm]
+ZHAW25-CW1905;ZHAW25-CW1905 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1905 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW0902 - Acid flow rate [mL/h]
+ZHAW25-CW1402;ZHAW25-CW1402 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1402 - Stir speed [rpm]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Base flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW0903 - Total gas flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW3203 - Bioreactor pressure reading
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2802;ZHAW2025-CW2802 - Base vol. pumped [-];Base vol. pumped [-];keep-known;ZHAW2025-CW2802 - Base vol. pumped [-]
+ZHAW25-CW1806;ZHAW25-CW1806 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1806 - Stir speed [rpm]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1501;ZHAW25-CW1501 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1501 - Air flow [mL/min]
+ZHAW25-CW1201;ZHAW25-CW1201 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1201 - Temperature [°C]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW0803 - Volume [mL]
+ZHAW25-CW1902;ZHAW25-CW1902 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1902 - Acid volume pumped [mL]
+ZHAW25-CW1904;ZHAW25-CW1904 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1904 - O2 flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - DO [%];DO [%];rename;ZHAW25-CW1805 - pO2 [%]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - TotalFlow [ml/min];TotalFlow [ml/min];rename;ZHAW2025-CW2801 - Total gas flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1806 - Volume [mL]
+ZHAW25-CW1903;ZHAW25-CW1903 - Foam sensor;Foam sensor;drop;ZHAW25-CW1903 - Foam sensor
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW1003 - Total gas flow [mL/min]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW2614 - Off-gas CO2%
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Foam sensor;Foam sensor;drop;ZHAW2025-CW0801 - Foam sensor
+ZHAW25-CW1502;ZHAW25-CW1502 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1502 - Base volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1805 - Volume [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3202 - Off-gas CO2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1806 - O2 flow [mL/min]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW1003 - Inlet O2%
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW2613 - Air flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1808 - Bioreactor pressure reading
+ZHAW2025-CW3201;ZHAW2025-CW3201 - pH;pH;rename;ZHAW2025-CW3201 - pH [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3201 - CO2 flow [mL/min]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Batch Time [sec];Batch Time [sec];drop;ZHAW2025-CW2801 - Batch Time [sec]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - DO [%];DO [%];rename;ZHAW2025-CW0902 - pO2 [%]
+ZHAW25-CW1904;ZHAW25-CW1904 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1904 - Antifoam volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3202 - Volume [mL]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW0903 - Acid volume pumped [mL]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW2613 - Antifoam volume pumped [mL]
+ZHAW25-CW1905;ZHAW25-CW1905 - Foam sensor;Foam sensor;drop;ZHAW25-CW1905 - Foam sensor
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3201 - Antifoam volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1806 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3001 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW0802 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3401 - Antifoam volume pumped [mL]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW1002 - Total gas flow [mL/min]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0801 - Air flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1808 - CO2 flow [mL/min]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1401;ZHAW25-CW1401 - Phase;Phase;drop;ZHAW25-CW1401 - Phase
+ZHAW25-CW1805;ZHAW25-CW1805 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1805 - Base flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3203 - Base volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0902 - Off-gas CO2%
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Date Local Time;Date Local Time;drop;ZHAW2025-CW2501 - Date Local Time
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW0802 - Inlet O2%
+ZHAW25-CW1901;ZHAW25-CW1901 - pH;pH;rename;ZHAW25-CW1901 - pH [-]
+ZHAW25-CW1904;ZHAW25-CW1904 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1904 - Air (headspace) flow
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Foam [-];Foam [-];drop;ZHAW2025-CW3801 - Foam [-]
+ZHAW25-CW1805;ZHAW25-CW1805 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1805 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1402;ZHAW25-CW1402 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1402 - Total gas flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1808 - Base flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - pH;pH;rename;ZHAW25-CW1805 - pH [-]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW0801 - Off-gas O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0903 - Feed#2 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1807 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1806 - O2 flow [mL/min]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0901 - Air flow [mL/min]
+ZHAW25-CW1201;ZHAW25-CW1201 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1201 - Inlet O2%
+ZHAW2025-CW2502;ZHAW2025-CW2502 - AF pump [%];AF pump [%];keep-known;ZHAW2025-CW2502 - AF pump [%]
+ZHAW25-CW1907;ZHAW25-CW1907 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1907 - Inlet CO2%
+ZHAW2025-CW2901;ZHAW2025-CW2901 - GenericGasAnalyser.ExitCO2 [%];GenericGasAnalyser.ExitCO2 [%];drop;ZHAW2025-CW2901 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Acid flow rate [mL/h]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW2901 - Stir speed [rpm]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0901 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW2602 - Feed#2 volume pumped [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1202 - Acid flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1201 - Stir speed [rpm]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW2601 - Off-gas O2%
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0803 - Stir speed [rpm]
+ZHAW25-CW1805;ZHAW25-CW1805 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1805 - Acid flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3203 - Total gas flow [mL/min]
+ZHAW25-CW1903;ZHAW25-CW1903 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1903 - CO2 flow [mL/min]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0903 - Feed#2 volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - pH;pH;rename;ZHAW25-CW1201 - pH [-]
+ZHAW25-CW1201;ZHAW25-CW1201 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1201 - O2 flow [mL/min]
+ZHAW25-CW1201;ZHAW25-CW1201 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1201 - O2 flow [mL/min]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Foam sensor;Foam sensor;drop;ZHAW2025-CW0801 - Foam sensor
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3203 - Air (headspace) flow
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Phase;Phase;drop;ZHAW2025-CW3401 - Phase
+ZHAW25-CW1501;ZHAW25-CW1501 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1501 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3201 - Temperature [°C]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0903 - Base volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3201 - CO2 flow [mL/min]
+ZHAW25-CW1402;ZHAW25-CW1402 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1402 - O2 flow [mL/min]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW2611 - Air flow [mL/min]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW2601 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW0802 - Stir speed [rpm]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW2612 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Turbidity [-];Turbidity [-];keep-known;ZHAW2025-CW3801 - Turbidity [-]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Acid vol. pumped [-];Acid vol. pumped [-];keep-known;ZHAW2025-CW2801 - Acid vol. pumped [-]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3202 - Antifoam volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1806 - Inlet CO2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3204 - Inlet CO2%
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0902 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW0901 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - DO [%];DO [%];rename;ZHAW2025-CW3202 - pO2 [%]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3203 - Inlet O2%
+ZHAW25-CW1807;ZHAW25-CW1807 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1807 - Base volume pumped [mL]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3001 - Base flow rate [mL/h]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW3203 - Stir speed [rpm]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1202 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1903;ZHAW25-CW1903 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1903 - Temperature [°C]
+ZHAW25-CW1905;ZHAW25-CW1905 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1905 - Temperature [°C]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW2602 - Stir speed [rpm]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Acid flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW0801 - Volume [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1806 - Stir speed [rpm]
+ZHAW25-CW1808;ZHAW25-CW1808 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1808 - Antifoam flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1501;ZHAW25-CW1501 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW25-CW1501 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1807 - Feed#1 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1807 - Temperature [°C]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW3203 - Stir speed [rpm]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3404 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3202 - Inlet CO2%
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1807 - Base flow rate [mL/h]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW2612 - Air (headspace) flow
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Turbidity [-];Turbidity [-];keep-known;ZHAW2025-CW3802 - Turbidity [-]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW2611 - Bioreactor pressure reading
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW3201 - Volume [mL]
+ZHAW25-CW1904;ZHAW25-CW1904 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1904 - Inlet O2%
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW2602 - Off-gas O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1806 - Air (headspace) flow
+ZHAW2025-CW3202;ZHAW2025-CW3202 - DO [%];DO [%];rename;ZHAW2025-CW3202 - pO2 [%]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW0902 - Base flow rate [mL/h]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW2614 - Volume [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Antifoam flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1202 - Antifoam volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW3003 - Temperature [°C]
+ZHAW25-CW1201;ZHAW25-CW1201 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1201 - O2 flow [mL/min]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW0803 - Acid volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Acid flow rate [mL/h]
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Acid vol. pumped [-];Acid vol. pumped [-];keep-known;ZHAW2025-CW2902 - Acid vol. pumped [-]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0803 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0903 - Air flow [mL/min]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - DO [%];DO [%];rename;ZHAW2025-CW2613 - pO2 [%]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - pH;pH;rename;ZHAW2025-CW3003 - pH [-]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW0903 - Inlet O2%
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW1002 - Acid flow rate [mL/h]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3201 - Acid volume pumped [mL]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - Feed pump [%];Feed pump [%];keep-known;ZHAW2025-CW2502 - Feed pump [%]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0901 - CO2 flow [mL/min]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1301;ZHAW25-CW1301 - pH;pH;rename;ZHAW25-CW1301 - pH [-]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW2614 - Antifoam volume pumped [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1202 - Acid volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3203 - Antifoam volume pumped [mL]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3404 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0802 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0903 - Air flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1805 - Temperature [°C]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Acid flow rate [mL/h]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Phase;Phase;drop;ZHAW25-CW1807 - Phase
+ZHAW25-CW1402;ZHAW25-CW1402 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1402 - Base volume pumped [mL]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW2611 - Air flow [mL/min]
+ZHAW25-CW1301;ZHAW25-CW1301 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1301 - Volume [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1808 - O2 flow [mL/min]
+ZHAW25-CW1906;ZHAW25-CW1906 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1906 - Feed#2 volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1807 - Antifoam volume pumped [mL]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3204 - Inlet O2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1808 - Off-gas CO2%
+ZHAW25-CW1907;ZHAW25-CW1907 - pH;pH;rename;ZHAW25-CW1907 - pH [-]
+ZHAW25-CW1805;ZHAW25-CW1805 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1805 - Inlet O2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3202 - Off-gas CO2%
+ZHAW25-CW1402;ZHAW25-CW1402 - Phase;Phase;drop;ZHAW25-CW1402 - Phase
+ZHAW25-CW1402;ZHAW25-CW1402 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1402 - Base volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3201 - Off-gas CO2%
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Foam [-];Foam [-];drop;ZHAW2025-CW2801 - Foam [-]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0901 - CO2 flow [mL/min]
+ZHAW25-CW1907;ZHAW25-CW1907 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1907 - Air flow [mL/min]
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3401 - Base volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1805 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3003 - Base volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3201 - Antifoam volume pumped [mL]
+ZHAW25-CW1905;ZHAW25-CW1905 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1905 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Foam sensor;Foam sensor;drop;ZHAW2025-CW1003 - Foam sensor
+ZHAW25-CW1906;ZHAW25-CW1906 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1906 - Off-gas O2%
+ZHAW25-CW1501;ZHAW25-CW1501 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1501 - Inlet O2%
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Phase;Phase;drop;ZHAW2025-CW0801 - Phase
+ZHAW25-CW1805;ZHAW25-CW1805 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1805 - Air (headspace) flow
+ZHAW25-CW1202;ZHAW25-CW1202 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1202 - Total gas flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1807 - Base flow rate [mL/h]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - Feed pump [%];Feed pump [%];keep-known;ZHAW2025-CW2801 - Feed pump [%]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3203 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW2614 - Volume [mL]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - pH;pH;rename;ZHAW2025-CW3402 - pH [-]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW0902 - Base flow rate [mL/h]
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0803 - Off-gas CO2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1808 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1904;ZHAW25-CW1904 - DO [%];DO [%];rename;ZHAW25-CW1904 - pO2 [%]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - Foam [-];Foam [-];drop;ZHAW2025-CW2502 - Foam [-]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW2611 - Base flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW0801 - Acid volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1808 - Bioreactor pressure reading
+ZHAW2025-CW0803;ZHAW2025-CW0803 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0803 - CO2 flow [mL/min]
+ZHAW25-CW1301;ZHAW25-CW1301 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1301 - Stir speed [rpm]
+ZHAW25-CW1805;ZHAW25-CW1805 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1805 - Bioreactor pressure reading
+ZHAW25-CW1201;ZHAW25-CW1201 - pH;pH;rename;ZHAW25-CW1201 - pH [-]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - pH;pH;rename;ZHAW2025-CW0903 - pH [-]
+ZHAW25-CW1806;ZHAW25-CW1806 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1806 - Antifoam flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1808 - Inlet O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Base flow rate [mL/h]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Base flow rate [mL/h]
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW2025-CW3403;ZHAW2025-CW3403 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3403 - CO2 flow [mL/min]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW2614 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1808 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3204 - Total gas flow [mL/min]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW1002 - Bioreactor pressure reading
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW0903 - Volume [mL]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Balance [g];Balance [g];drop;ZHAW2025-CW3801 - Balance [g]
+ZHAW25-CW1401;ZHAW25-CW1401 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1401 - Off-gas O2%
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3402 - Base volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1806 - Antifoam flow rate [mL/h]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW1002 - Off-gas O2%
+ZHAW25-CW1904;ZHAW25-CW1904 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1904 - Inlet O2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Acid flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Phase;Phase;drop;ZHAW25-CW1805 - Phase
+ZHAW25-CW1806;ZHAW25-CW1806 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1806 - Air (headspace) flow
+ZHAW2025-CW2501;ZHAW2025-CW2501 - AnalogIO1 [%];AnalogIO1 [%];drop;ZHAW2025-CW2501 - AnalogIO1 [%]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW2601 - Feed#1 volume pumped [mL]
+ZHAW25-CW1805;ZHAW25-CW1805 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1805 - Acid flow rate [mL/h]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3001 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1906;ZHAW25-CW1906 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1906 - Volume [mL]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3402 - Off-gas CO2%
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1301;ZHAW25-CW1301 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1301 - Air flow [mL/min]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW2612 - O2 flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3003 - Base volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3202 - Acid volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3201 - Off-gas O2%
+ZHAW2025-CW2902;ZHAW2025-CW2902 - Date Local Time;Date Local Time;drop;ZHAW2025-CW2902 - Date Local Time
+ZHAW25-CW1904;ZHAW25-CW1904 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1904 - Off-gas O2%
+ZHAW2025-CW2902;ZHAW2025-CW2902 - AirFlow [ml/min];AirFlow [ml/min];rename;ZHAW2025-CW2902 - Air flow [mL/min]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3001 - Antifoam volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3201 - Base flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0801 - Base volume pumped [mL]
+ZHAW25-CW1201;ZHAW25-CW1201 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1201 - Acid flow rate [mL/h]
+ZHAW25-CW1402;ZHAW25-CW1402 - pH;pH;rename;ZHAW25-CW1402 - pH [-]
+ZHAW25-CW1901;ZHAW25-CW1901 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1901 - Temperature [°C]
+ZHAW2025-CW3802;ZHAW2025-CW3802 - GenericGasAnalyser.ExitCO2 [%];GenericGasAnalyser.ExitCO2 [%];drop;ZHAW2025-CW3802 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW0802 - Antifoam volume pumped [mL]
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1806 - Acid volume pumped [mL]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Phase;Phase;drop;ZHAW2025-CW3201 - Phase
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3402 - Acid volume pumped [mL]
+ZHAW25-CW1901;ZHAW25-CW1901 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1901 - Base volume pumped [mL]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - AirFlow [ml/min];AirFlow [ml/min];rename;ZHAW2025-CW2801 - Air flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Inlet CO2%;Inlet CO2%;drop;ZHAW2025-CW3003 - Inlet CO2%
+ZHAW25-CW1904;ZHAW25-CW1904 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1904 - Inlet O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Phase;Phase;drop;ZHAW2025-CW3001 - Phase
+ZHAW25-CW1807;ZHAW25-CW1807 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1807 - Off-gas CO2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - DO [%];DO [%];rename;ZHAW2025-CW0903 - pO2 [%]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - pH;pH;rename;ZHAW2025-CW3402 - pH [-]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Batch Time (since inoc.) [sec];Batch Time (since inoc.) [sec];drop;ZHAW2025-CW3801 - Batch Time (since inoc.) [sec]
+ZHAW25-CW1401;ZHAW25-CW1401 - Phase;Phase;drop;ZHAW25-CW1401 - Phase
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW2601 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3003 - Inlet O2%
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3203 - Feed#2 volume pumped [mL]
+ZHAW25-CW1401;ZHAW25-CW1401 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1401 - Stir speed [rpm]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0903 - Off-gas CO2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW0903 - Base volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1807 - Off-gas O2%
+ZHAW25-CW1807;ZHAW25-CW1807 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1807 - Off-gas O2%
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Base flow rate [mL/h]
+ZHAW25-CW1906;ZHAW25-CW1906 - pH;pH;rename;ZHAW25-CW1906 - pH [-]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3201 - CO2 flow [mL/min]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3201 - Antifoam volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1808 - Base flow rate [mL/h]
+ZHAW25-CW1903;ZHAW25-CW1903 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1903 - Antifoam flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1202 - Temperature [°C]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Phase;Phase;drop;ZHAW2025-CW2611 - Phase
+ZHAW25-CW1202;ZHAW25-CW1202 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1202 - Temperature [°C]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3204 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW0801 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1805 - Air (headspace) flow
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Temperature [Â°C];Temperature [Â°C];unknown-kept;ZHAW2025-CW3801 - Temperature [Â°C]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - DO [%];DO [%];rename;ZHAW2025-CW0903 - pO2 [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1806 - Total gas flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1807 - Base volume pumped [mL]
+ZHAW2025-CW3401;ZHAW2025-CW3401 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3401 - Acid flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1301;ZHAW25-CW1301 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1301 - CO2 flow [mL/min]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Phase;Phase;drop;ZHAW2025-CW1003 - Phase
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Foam sensor;Foam sensor;drop;ZHAW2025-CW0802 - Foam sensor
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3201 - Antifoam volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0902 - Feed#2 volume pumped [mL]
+ZHAW25-CW1903;ZHAW25-CW1903 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW25-CW1903 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW0801 - Antifoam flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1805 - Off-gas CO2%
+ZHAW2025-CW3204;ZHAW2025-CW3204 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3204 - Antifoam volume pumped [mL]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW2611 - Acid flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1202 - Feed#2 volume pumped [mL]
+ZHAW25-CW1901;ZHAW25-CW1901 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1901 - O2 flow [mL/min]
+ZHAW2025-CW2613;ZHAW2025-CW2613 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW2613 - O2 flow [mL/min]
+ZHAW25-CW1502;ZHAW25-CW1502 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW25-CW1502 - Acid volume pumped [mL]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW0903 - Antifoam flow rate [mL/h]
+ZHAW25-CW1201;ZHAW25-CW1201 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1201 - Total gas flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3202 - Acid flow rate [mL/h]
+ZHAW25-CW1401;ZHAW25-CW1401 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1401 - Air flow [mL/min]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW0902 - Off-gas O2%
+ZHAW2025-CW3404;ZHAW2025-CW3404 - pH;pH;rename;ZHAW2025-CW3404 - pH [-]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3203 - Acid volume pumped [mL]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - DO [%];DO [%];rename;ZHAW2025-CW2601 - pO2 [%]
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW2612 - Air flow [mL/min]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1808 - Inlet CO2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1806 - Inlet O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW0903 - Bioreactor pressure reading
+ZHAW25-CW1806;ZHAW25-CW1806 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1806 - Inlet O2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - pH;pH;rename;ZHAW2025-CW3202 - pH [-]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW3003 - Acid flow rate [mL/h]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW0902 - Acid volume pumped [mL]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW1002 - Total gas flow [mL/min]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW0801 - CO2 flow [mL/min]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW0902 - Off-gas CO2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1808 - Acid flow rate [mL/h]
+ZHAW2025-CW2501;ZHAW2025-CW2501 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW2501 - Stir speed [rpm]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - DO [%];DO [%];rename;ZHAW2025-CW3204 - pO2 [%]
+ZHAW25-CW1201;ZHAW25-CW1201 - DO [%];DO [%];rename;ZHAW25-CW1201 - pO2 [%]
+ZHAW25-CW1808;ZHAW25-CW1808 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1808 - Inlet O2%
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3202 - Inlet O2%
+ZHAW25-CW1808;ZHAW25-CW1808 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1808 - Air flow [mL/min]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - Base pump [%];Base pump [%];keep-known;ZHAW2025-CW2502 - Base pump [%]
+ZHAW25-CW1904;ZHAW25-CW1904 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1904 - Volume [mL]
+ZHAW2025-CW0802;ZHAW2025-CW0802 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0802 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - DO [%];DO [%];rename;ZHAW2025-CW3202 - pO2 [%]
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1806 - Off-gas O2%
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0903 - Air flow [mL/min]
+ZHAW25-CW1401;ZHAW25-CW1401 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1401 - Base volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1501;ZHAW25-CW1501 - pH;pH;rename;ZHAW25-CW1501 - pH [-]
+ZHAW25-CW1402;ZHAW25-CW1402 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1402 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3802;ZHAW2025-CW3802 - Phase;Phase;drop;ZHAW2025-CW3802 - Phase
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3202 - Off-gas O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW25-CW1806 - Off-gas O2%
+ZHAW25-CW1805;ZHAW25-CW1805 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1805 - Base volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Temperature [°C];Temperature [°C];keep-known;ZHAW25-CW1808 - Temperature [°C]
+ZHAW25-CW1401;ZHAW25-CW1401 - Inlet CO2%;Inlet CO2%;drop;ZHAW25-CW1401 - Inlet CO2%
+ZHAW2025-CW2612;ZHAW2025-CW2612 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW2025-CW2612 - Base flow rate [mL/h]
+ZHAW2025-CW3204;ZHAW2025-CW3204 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3204 - O2 flow [mL/min]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW2025-CW3201 - Air (headspace) flow
+ZHAW25-CW1903;ZHAW25-CW1903 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1903 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2802;ZHAW2025-CW2802 - Stirrer [1/min];Stirrer [1/min];rename;ZHAW2025-CW2802 - Stir speed [rpm]
+ZHAW25-CW1805;ZHAW25-CW1805 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1805 - Acid flow rate [mL/h]
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW2025-CW1001 - Acid flow rate [mL/h]
+ZHAW25-CW1502;ZHAW25-CW1502 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1502 - Acid flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW25-CW1805 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW0903 - Total gas flow [mL/min]
+ZHAW25-CW1805;ZHAW25-CW1805 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW25-CW1805 - Off-gas CO2%
+ZHAW25-CW1201;ZHAW25-CW1201 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1201 - Volume [mL]
+ZHAW25-CW1907;ZHAW25-CW1907 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1907 - Stir speed [rpm]
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW2025-CW1003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3202 - Inlet O2%
+ZHAW2025-CW0803;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h];Feed#2 flow rate [mL/h];keep-known;ZHAW2025-CW0803 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2614;ZHAW2025-CW2614 - Volume [mL];Volume [mL];keep-known;ZHAW2025-CW2614 - Volume [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1202 - Base flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Phase;Phase;drop;ZHAW25-CW1808 - Phase
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3404 - Acid volume pumped [mL]
+ZHAW2025-CW0901;ZHAW2025-CW0901 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW0901 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW2611 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - Feed pump [%];Feed pump [%];keep-known;ZHAW2025-CW2901 - Feed pump [%]
+ZHAW2025-CW2501;ZHAW2025-CW2501 - AirFlow [ml/min];AirFlow [ml/min];rename;ZHAW2025-CW2501 - Air flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3203 - Total gas flow [mL/min]
+ZHAW25-CW1904;ZHAW25-CW1904 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW25-CW1904 - Air flow [mL/min]
+ZHAW2025-CW3801;ZHAW2025-CW3801 - Balance [g];Balance [g];drop;ZHAW2025-CW3801 - Balance [g]
+ZHAW25-CW1903;ZHAW25-CW1903 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1903 - Volume [mL]
+ZHAW2025-CW2502;ZHAW2025-CW2502 - AF pump [%];AF pump [%];keep-known;ZHAW2025-CW2502 - AF pump [%]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW2025-CW3404 - Stir speed [rpm]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW2025-CW3003 - Bioreactor pressure reading
+ZHAW2025-CW3404;ZHAW2025-CW3404 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW3404 - Inlet O2%
+ZHAW25-CW1904;ZHAW25-CW1904 - DO [%];DO [%];rename;ZHAW25-CW1904 - pO2 [%]
+ZHAW25-CW1904;ZHAW25-CW1904 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1904 - Bioreactor pressure reading
+ZHAW2025-CW3204;ZHAW2025-CW3204 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3204 - O2 flow [mL/min]
+ZHAW25-CW1202;ZHAW25-CW1202 - pH;pH;rename;ZHAW25-CW1202 - pH [-]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW2025-CW3003 - Base volume pumped [mL]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Acid volume pumped [mL];Acid volume pumped [mL];keep-known;ZHAW2025-CW3203 - Acid volume pumped [mL]
+ZHAW25-CW1808;ZHAW25-CW1808 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1808 - Antifoam volume pumped [mL]
+ZHAW2025-CW3404;ZHAW2025-CW3404 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3404 - O2 flow [mL/min]
+ZHAW2025-CW3202;ZHAW2025-CW3202 - DO [%];DO [%];rename;ZHAW2025-CW3202 - pO2 [%]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3003 - Antifoam volume pumped [mL]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Off-gas O2%;Off-gas O2%;keep-known;ZHAW2025-CW3201 - Off-gas O2%
+ZHAW2025-CW1003;ZHAW2025-CW1003 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW1003 - Antifoam flow rate [mL/h]
+ZHAW25-CW1901;ZHAW25-CW1901 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1901 - O2 flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW3203 - O2 flow [mL/min]
+ZHAW2025-CW2902;ZHAW2025-CW2902 - TotalFlow [ml/min];TotalFlow [ml/min];rename;ZHAW2025-CW2902 - Total gas flow [mL/min]
+ZHAW25-CW1905;ZHAW25-CW1905 - Phase;Phase;drop;ZHAW25-CW1905 - Phase
+ZHAW2025-CW0903;ZHAW2025-CW0903 - pH;pH;rename;ZHAW2025-CW0903 - pH [-]
+ZHAW2025-CW2601;ZHAW2025-CW2601 - Temperature [°C];Temperature [°C];keep-known;ZHAW2025-CW2601 - Temperature [°C]
+ZHAW2025-CW3201;ZHAW2025-CW3201 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW3201 - Total gas flow [mL/min]
+ZHAW2025-CW2801;ZHAW2025-CW2801 - AnalogIO2 [%];AnalogIO2 [%];drop;ZHAW2025-CW2801 - AnalogIO2 [%]
+ZHAW2025-CW2901;ZHAW2025-CW2901 - CO2Flow [ml/min];CO2Flow [ml/min];drop;ZHAW2025-CW2901 - CO2Flow [ml/min]
+ZHAW25-CW1806;ZHAW25-CW1806 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1806 - Base flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Volume [mL];Volume [mL];keep-known;ZHAW25-CW1807 - Volume [mL]
+ZHAW25-CW1202;ZHAW25-CW1202 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1202 - Acid flow rate [mL/h]
+ZHAW25-CW1202;ZHAW25-CW1202 - Base flow rate [mL/h];Base flow rate [mL/h];keep-known;ZHAW25-CW1202 - Base flow rate [mL/h]
+ZHAW25-CW1807;ZHAW25-CW1807 - Stir speed [rpm];Stir speed [rpm];keep-known;ZHAW25-CW1807 - Stir speed [rpm]
+ZHAW25-CW1904;ZHAW25-CW1904 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1904 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0902;ZHAW2025-CW0902 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW0902 - Antifoam volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1401;ZHAW25-CW1401 - Inlet O2%;Inlet O2%;drop;ZHAW25-CW1401 - Inlet O2%
+ZHAW25-CW1806;ZHAW25-CW1806 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1806 - Air (headspace) flow
+ZHAW2025-CW1001;ZHAW2025-CW1001 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW2025-CW1001 - Total gas flow [mL/min]
+ZHAW25-CW1903;ZHAW25-CW1903 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1903 - Total gas flow [mL/min]
+ZHAW2025-CW3203;ZHAW2025-CW3203 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW2025-CW3203 - Antifoam volume pumped [mL]
+ZHAW25-CW1807;ZHAW25-CW1807 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW25-CW1807 - O2 flow [mL/min]
+ZHAW2025-CW3001;ZHAW2025-CW3001 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW3001 - Antifoam flow rate [mL/h]
+ZHAW25-CW1805;ZHAW25-CW1805 - Antifoam volume pumped [mL];Antifoam volume pumped [mL];keep-known;ZHAW25-CW1805 - Antifoam volume pumped [mL]
+ZHAW2025-CW3002;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h];Feed#1 flow rate [mL/h];keep-known;ZHAW2025-CW3002 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW3402 - Antifoam flow rate [mL/h]
+ZHAW25-CW1808;ZHAW25-CW1808 - Base volume pumped [mL];Base volume pumped [mL];keep-known;ZHAW25-CW1808 - Base volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW3003 - CO2 flow [mL/min]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW2025-CW3003 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3402;ZHAW2025-CW3402 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW3402 - Air flow [mL/min]
+ZHAW25-CW1202;ZHAW25-CW1202 - Feed#1 volume pumped [mL];Feed#1 volume pumped [mL];keep-known;ZHAW25-CW1202 - Feed#1 volume pumped [mL]
+ZHAW2025-CW1002;ZHAW2025-CW1002 - DO [%];DO [%];rename;ZHAW2025-CW1002 - pO2 [%]
+ZHAW2025-CW2611;ZHAW2025-CW2611 - CO2 flow [mL/min];CO2 flow [mL/min];drop;ZHAW2025-CW2611 - CO2 flow [mL/min]
+ZHAW25-CW1904;ZHAW25-CW1904 - Acid flow rate [mL/h];Acid flow rate [mL/h];keep-known;ZHAW25-CW1904 - Acid flow rate [mL/h]
+ZHAW25-CW1402;ZHAW25-CW1402 - Feed#2 volume pumped [mL];Feed#2 volume pumped [mL];keep-known;ZHAW25-CW1402 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3003;ZHAW2025-CW3003 - Off-gas CO2%;Off-gas CO2%;keep-known;ZHAW2025-CW3003 - Off-gas CO2%
+ZHAW25-CW1805;ZHAW25-CW1805 - Bioreactor pressure reading;Bioreactor pressure reading;keep-known;ZHAW25-CW1805 - Bioreactor pressure reading
+ZHAW2025-CW2611;ZHAW2025-CW2611 - O2 flow [mL/min];O2 flow [mL/min];keep-known;ZHAW2025-CW2611 - O2 flow [mL/min]
+ZHAW25-CW1907;ZHAW25-CW1907 - Air (headspace) flow;Air (headspace) flow;drop;ZHAW25-CW1907 - Air (headspace) flow
+ZHAW2025-CW0903;ZHAW2025-CW0903 - Air flow [mL/min];Air flow [mL/min];keep-known;ZHAW2025-CW0903 - Air flow [mL/min]
+ZHAW25-CW1807;ZHAW25-CW1807 - Total gas flow [mL/min];Total gas flow [mL/min];keep-known;ZHAW25-CW1807 - Total gas flow [mL/min]
+ZHAW2025-CW2602;ZHAW2025-CW2602 - Antifoam flow rate [mL/h];Antifoam flow rate [mL/h];keep-known;ZHAW2025-CW2602 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0801;ZHAW2025-CW0801 - Inlet O2%;Inlet O2%;drop;ZHAW2025-CW0801 - Inlet O2%

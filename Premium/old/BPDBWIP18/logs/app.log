@@ -1,0 +1,47 @@
+2026-01-08 11:33:31 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:43:36 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:46:20 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:19:18 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:21:47 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:23:10 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:25:58 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:28:01 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:30:40 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:32:15 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:50:25 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:58:32 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 08:33:36 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 08:35:03 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 11:47:32 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 12:15:32 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 14:52:27 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 14:54:41 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 14:58:12 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 15:09:01 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 15:12:21 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 15:12:42 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-13 11:17:00 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-13 11:48:52 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 09:48:14 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 09:59:50 | ERROR | ui.main_window | Failed to prepare file for append: C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_exp_re_imp.csv
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP18\ui\main_window.py", line 1318, in append_to_selected_experiment
+    df = prepare_df(raw, filename_hint=f)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP18\io_utils.py", line 70, in prepare_df
+    raise ValueError(
+ValueError: Missing required columns ['Process', 'Variable'] in file C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_exp_re_imp.csv. Required: ['Process', 'Source', 'Time [h]', 'Value', 'Variable']
+2026-01-27 10:00:49 | ERROR | ui.main_window | Failed to prepare file for import: C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_exp_re_imp.csv
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP18\ui\main_window.py", line 1251, in import_new_experiment
+    df = prepare_df(raw, filename_hint=f)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP18\io_utils.py", line 70, in prepare_df
+    raise ValueError(
+ValueError: Missing required columns ['Process', 'Variable'] in file C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_exp_re_imp.csv. Required: ['Process', 'Source', 'Time [h]', 'Value', 'Variable']
+2026-01-27 10:15:08 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 10:50:55 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 10:59:14 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 10:59:51 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 11:19:12 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 11:22:03 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 11:49:15 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-27 13:38:31 | INFO | __main__ | Starting BioprocessDataBank

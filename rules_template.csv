@@ -1,0 +1,113 @@
+﻿variable_clean;raw_count;raw_examples;can be removed;has to be renamed
+Feed#1 flow rate [mL/h];437619;Feed#1 flow rate [mL/h];False;
+Temperature [°C];436076;Temperature [C];False;
+Volume [mL];422699;Volume [mL];False;
+Acid volume pumped [mL];406254;Acid volume pumped [mL];False;
+Antifoam volume pumped [mL];406253;Antifoam volume pumped [mL];False;
+Air flow [mL/min];406137;Air flow [mL/min];False;
+Acid flow rate [mL/h];401257;Acid flow rate [mL/h];False;
+Base volume pumped [mL];398259;Base volume pumped [mL];False;
+Feed#1 volume pumped [mL];398258;Feed#1 volume pumped [mL];False;
+Total gas flow [mL/min];398144;Total gas flow [mL/min];False;
+O2 flow [mL/min];398142;O2 flow [mL/min];False;
+Off-gas CO2%;397263;Off-gas CO2%;False;
+Off-gas O2%;397263;Off-gas O2%;False;
+Stir speed [rpm];397263;Stir speed [rpm];False;
+pH;397263;pH;False;pH [-]
+DO [%];394885;DO [%];False;pO2 [%]
+Base flow rate [mL/h];393230;Base flow rate [mL/h];False;
+Bioreactor pressure reading;329501;Bioreactor pressure reading;False;
+Antifoam flow rate [mL/h];308887;Antifoam flow rate [mL/h];False;
+Feed#2 flow rate [mL/h];279407;Feed#2 flow rate [mL/h];False;
+Feed#2 volume pumped [mL];258956;Feed#2 volume pumped [mL];False;
+AF pump [%];34576;AF pump [%];False;
+AF vol. pumped [-];34576;AF vol. pumped [-];False;
+Acid pump [%];34576;Acid pump [%];False;
+Acid vol. pumped [-];34576;Acid vol. pumped [-];False;
+AirFlow [ml/min];34576;AirFlow [ml/min];False;Air flow [mL/min]
+Base pump [%];34576;Base pump [%];False;
+Base vol. pumped [-];34576;Base vol. pumped [-];False;
+Feed pump [%];34576;Feed pump [%];False;
+Feed vol. pumped [-];34576;Feed vol. pumped [-];False;
+Foam [-];34576;Foam [-];True;
+GasMix;34576;GasMix;False;
+O2Flow [ml/min];34576;O2Flow [ml/min];False;O2 flow [mL/min]
+Stirrer [1/min];34576;Stirrer [1/min];False;Stir speed [rpm]
+TotalFlow [ml/min];34576;TotalFlow [ml/min];False;Total gas flow [mL/min]
+Turbidity [-];34576;Turbidity [-];False;
+pH [-];34576;pH [-];False;
+pO2 [%];34576;pO2 [%];False;
+Acetate [mg/L];510;Acetate [mg/L];False;
+Glucose [g/L];510;Glucose [g/L];False;
+Mean diameter [m];510;Mean diameter [m];False;Mean diameter [um]
+NH3 [mM];510;NH3 [mM];False;
+OD [-];510;OD [-];False;
+Osm [mOsm/kg];510;Osm [mOsm/kg];False;
+Peak diameter [m];510;Peak diameter [m];False;Peak diameter [um]
+OD_calibrated;469;OD_calibrated;False;
+turbidity_AU;469;turbidity_AU;False;
+IgG [mg/L];420;IgG [mg/L];False;
+Cellcount [Cells/mL];343;Cellcount [Cells/mL];False;Cellcount [cells/mL]
+Amphasys [cells/mL];145;Amphasys [cells/mL];False;Cellcount [cells/mL]
+Casy [cells/mL];114;Casy [cells/mL];False;Cellcount [cells/mL]
+Cellcount [cells/mL];91;Cellcount [cells/mL];False;Cellcount [cells/mL]
+Fab [mg/L];90;Fab [mg/L];False;
+(Amphasys);60;(Amphasys);False;Cellcount [cells/mL]
+qP_OD;54;qP_OD;False;
+qP_VCC [fg/cell/h];42;qP_VCC [fg/cell/h];False;
+qP_IOD [g/(OD*h)];30;qP_IOD [g/(OD*h)];False;
+qP_IVCC [fg/(cell*h)];24;qP_IVCC [fg/(cell*h)];False;
+F1 Median A;9;F1 Median A;False;
+Phase;457274;Phase;True;
+Inlet O2%;392434;Inlet O2%;True;
+Inlet CO2%;387316;Inlet CO2%;True;
+CO2 flow [mL/min];334752;CO2 flow [mL/min];True;
+Air (headspace) flow;289017;Air (headspace) flow;True;
+Foam sensor;127848;Foam sensor;True;
+AirHeadspace [ml/min];34576;AirHeadspace [ml/min];True;
+AnalogIO1 [%];34576;AnalogIO1 [%];True;
+AnalogIO2 [%];34576;AnalogIO2 [%];True;
+Balance [g];34576;Balance [g];True;
+Batch Time (since inoc.) [sec];34576;Batch Time (since inoc.) [sec];True;
+Batch Time [sec];34576;Batch Time [sec];True;
+CO2Flow [ml/min];34576;CO2Flow [ml/min];True;
+Date Local Time;34576;Date Local Time;True;
+GenericGasAnalyser.ExitCO2 [%];34576;GenericGasAnalyser.ExitCO2 [%];True;
+GenericGasAnalyser.ExitO2 [%];34576;GenericGasAnalyser.ExitO2 [%];True;
+N2Flow [ml/min];34576;N2Flow [ml/min];True;
+Phase Time [sec];34576;Phase Time [sec];True;
+Feed#1 volume since reset;22180;Feed#1 volume since reset;True;
+Contifeed flow rate [mL/h];19844;Contifeed flow rate [mL/h];True;
+Audit;8027;Audit;True;
+CC measured;510;CC measured;True;
+Dilution CC;510;Dilution CC;True;
+OD dilution;510;OD dilution;True;
+OD measure;510;OD measure;True;
+OD pred;509;OD pred;True;
+td.1;509;td.1;True;
+µ (OD);509;(OD);True;
+td;506;td;True;
+CC pred;505;CC pred;True;
+Date/time;498;Date/time;True;
+ACE form. Rate;450;ACE form. Rate;True;
+ACE form. Rate.1;450;ACE form. Rate.1;True;
+Glc uptake rate;450;Glc uptake rate;True;
+Glc uptake rate.1;450;Glc uptake rate.1;True;
+NH3 form. Rate;450;NH3 form. Rate;True;
+NH3 form. Rate.1;450;NH3 form. Rate.1;True;
+µ (Cellcount);438;(Cellcount);True;
+IgG/OD;360;IgG/OD;True;
+Sampling events;356;Sampling events;True;
+Comments;352;Comments;True;
+Glc feeded;350;Glc feeded;True;
+Condition 1;169;Condition 1;True;
+Condition 2;168;Condition 2;True;
+Value Condition 1;168;Value Condition 1;True;
+Value Condition 2;168;Value Condition 2;True;
+Fab/OD;90;Fab/OD;True;
+µ (Casy);8;(Casy);True;
+Temperature [Â°C];;;FALSE;Temperature [°C]
+Temperature [ÃÂÂ°C];;;FALSE;Temperature [°C]
+Mean diameter [Âµm];;;FALSE;Mean diameter [µm]
+Peak diameter [Âµm];;;FALSE;Peak diameter [µm]
+µ (Amphasys);;;FALSE;µ (Casy)

@@ -1,0 +1,114 @@
+variable_clean;total_rows;can be removed;has to be renamed
+ACE form. Rate;360;TRUE;
+ACE form. Rate.1;360;TRUE;
+AF pump [%];34576;;
+AF vol. pumped [-];34576;;
+Acetate [mg/L];420;;
+Acid flow rate [mL/h];348093;;
+Acid pump [%];34576;;
+Acid vol. pumped [-];34576;;
+Acid volume pumped [mL];353092;;
+Air (headspace) flow;235855;TRUE;
+Air flow [mL/min];352975;;
+AirFlow [ml/min];34576;;Air flow [mL/min]
+AirHeadspace [ml/min];34576;TRUE;
+Amphasys [cells/mL];55;;Cellcount [Cells/mL]
+AnalogIO1 [%];34576;TRUE;
+AnalogIO2 [%];34576;TRUE;
+Antifoam flow rate [mL/h];308887;;
+Antifoam volume pumped [mL];353091;;
+Audit;89;TRUE;
+Balance [g];34576;TRUE;
+Base flow rate [mL/h];348004;;
+Base pump [%];34576;;
+Base vol. pumped [-];34576;;
+Base volume pumped [mL];353035;;
+Batch Time (since inoc.) [sec];34576;TRUE;
+Batch Time [sec];34576;TRUE;
+Bioreactor pressure reading;284277;;
+CC measured;420;TRUE;
+CC pred;415;TRUE;
+CO2 flow [mL/min];289528;;
+CO2Flow [ml/min];34576;;CO2 flow [mL/min]
+Casy [cells/mL];54;;Cellcount [Cells/mL]
+Cellcount [Cells/mL];343;;
+Cellcount [cells/mL];61;;Cellcount [Cells/mL]
+Comments;262;TRUE;
+Condition 1;139;TRUE;
+Condition 2;138;TRUE;
+Contifeed flow rate [mL/h];19844;;
+DO [%];352013;;
+Date Local Time;34576;TRUE;
+Date/time;374;TRUE;
+Dilution CC;420;TRUE;
+F1 Median A;9;;
+Feed pump [%];34576;;
+Feed vol. pumped [-];34576;;
+Feed#1 flow rate [mL/h];377439;;
+Feed#1 volume pumped [mL];353034;;
+Feed#1 volume since reset;22180;;
+Feed#2 flow rate [mL/h];234181;;
+Feed#2 volume pumped [mL];213732;;
+Foam [-];34576;TRUE;
+Foam sensor;127848;TRUE;
+GasMix;34576;;
+GenericGasAnalyser.ExitCO2 [%];34576;TRUE;
+GenericGasAnalyser.ExitO2 [%];34576;TRUE;
+Glc feeded;260;TRUE;
+Glc uptake rate;360;TRUE;
+Glc uptake rate.1;360;TRUE;
+Glucose [g/L];420;;
+IgG [mg/L];420;;
+IgG/OD;360;;
+Inlet CO2%;344876;;
+Inlet O2%;349994;;
+Mean diameter [µm];386;;
+Mean diameter [Âµm];34;Mean diameter [µm];
+N2Flow [ml/min];34576;TRUE;
+NH3 [mM];420;;
+NH3 form. Rate;360;TRUE;
+NH3 form. Rate.1;360;TRUE;
+O2 flow [mL/min];352918;;
+O2Flow [ml/min];34576;;O2 flow [mL/min]
+OD [-];420;;
+OD dilution;420;TRUE;
+OD measure;420;TRUE;
+OD pred;419;TRUE;
+OD_calibrated;469;;
+Off-gas CO2%;352571;;
+Off-gas O2%;352571;;
+Osm [mOsm/kg];420;;
+Peak diameter [µm];386;;
+Peak diameter [Âµm];34;;Peak diameter [µm]
+Phase;412048;TRUE;
+Phase Time [sec];34576;TRUE;
+Sampling events;310;TRUE;
+Stir speed [rpm];352571;;
+Stirrer [1/min];34576;;Stir speed [rpm]
+Temperature [°C];387143;;
+Temperature [Ã°C];4241;;Temperature [°C]
+Total gas flow [mL/min];352918;;
+TotalFlow [ml/min];34576;;Total gas flow [mL/min]
+Turbidity [-];34576;;
+Value Condition 1;138;TRUE;
+Value Condition 2;138;TRUE;
+Volume [mL];377473;;
+pH;352571;;pH [-]
+pH [-];34576;;
+pO2 [%];34576;;DO [%]
+td;416;TRUE;
+td.1;419;TRUE;
+turbidity_AU;469;;
+µ (Casy);8;TRUE;
+µ (Cellcount);374;TRUE;
+µ (OD);385;TRUE;
+Âµ (Cellcount);34;TRUE;
+Âµ (OD);34;TRUE;
+ï»¿Date/time;34;TRUE;
+Fab [mg/L];;;
+Fab/OD;;TRUE;
+qP_OD;;;
+qP_VCC [fg/cell/h];;;
+� (Amphasys);;TRUE;
+Temperature [ðC];;TRUE;
+﻿Date/time;;TRUE;

@@ -1,0 +1,52 @@
+2026-02-26 14:38:23 | INFO | __main__ | Starting BioprocessDataBank
+2026-02-26 14:51:49 | INFO | __main__ | Starting BioprocessDataBank
+2026-02-26 14:51:50 | ERROR | __main__ | Fatal error during startup
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 190, in main
+    window = DataBankApp(store)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 167, in __init__
+    self.initUI()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 816, in initUI
+    self.btn_export_data.clicked.connect(self.open_export_dialog)
+AttributeError: 'DataBankApp' object has no attribute 'btn_export_data'
+2026-02-26 14:51:58 | ERROR | __main__ | Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 235, in <module>
+    main()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 190, in main
+    window = DataBankApp(store)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 167, in __init__
+    self.initUI()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 816, in initUI
+    self.btn_export_data.clicked.connect(self.open_export_dialog)
+AttributeError: 'DataBankApp' object has no attribute 'btn_export_data'
+2026-02-26 14:52:26 | INFO | __main__ | Starting BioprocessDataBank
+2026-02-26 14:52:27 | ERROR | __main__ | Fatal error during startup
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 190, in main
+    window = DataBankApp(store)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 167, in __init__
+    self.initUI()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 816, in initUI
+    self.btn_export_data.clicked.connect(self.open_export_dialog)
+AttributeError: 'DataBankApp' object has no attribute 'btn_export_data'
+2026-02-26 14:52:39 | ERROR | __main__ | Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 235, in <module>
+    main()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\main.py", line 190, in main
+    window = DataBankApp(store)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 167, in __init__
+    self.initUI()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 816, in initUI
+    self.btn_export_data.clicked.connect(self.open_export_dialog)
+AttributeError: 'DataBankApp' object has no attribute 'btn_export_data'
+2026-02-26 15:00:02 | INFO | __main__ | Starting BioprocessDataBank
+2026-02-26 15:07:57 | ERROR | ui.main_window | Failed to prepare file for import: C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_csv.csv
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\ui\main_window.py", line 1493, in import_new_experiment
+    df = prepare_df(raw, filename_hint=f)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP24\io_utils.py", line 148, in prepare_df
+    raise ValueError(
+ValueError: Missing required columns ['Process', 'Variable'] in file C:/Users/dutb/OneDrive - ZHAW/GlycoEra/PythonScripts/Premium/export tests/Test_csv.csv. Required: ['Process', 'Time [h]', 'Value', 'Variable']
+2026-02-27 16:04:22 | INFO | __main__ | Starting BioprocessDataBank

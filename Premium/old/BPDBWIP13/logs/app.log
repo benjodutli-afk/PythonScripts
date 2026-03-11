@@ -1,0 +1,37 @@
+2026-01-08 11:33:31 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:43:36 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:46:20 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:19:18 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:21:47 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:23:10 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:25:58 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:28:01 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:30:40 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:32:15 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:50:25 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:58:32 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 08:33:36 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 08:35:03 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 10:33:39 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 10:33:39 | CRITICAL | __main__ | Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\main.py", line 63, in <module>
+    main()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\main.py", line 54, in main
+    window = DataBankApp(store)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\ui\main_window.py", line 148, in __init__
+    self.initUI()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\ui\main_window.py", line 730, in initUI
+    lw.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
+NameError: name 'QAbstractItemView' is not defined
+2026-01-09 10:36:57 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-09 10:37:17 | CRITICAL | __main__ | Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\ui\main_window.py", line 209, in refresh_variables_for_checked_runs
+    self.filterVarList(self.varSearch.text() or "")
+TypeError: DataBankApp.filterVarList() takes 1 positional argument but 2 were given
+2026-01-09 10:37:21 | CRITICAL | __main__ | Uncaught exception
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP13\ui\main_window.py", line 209, in refresh_variables_for_checked_runs
+    self.filterVarList(self.varSearch.text() or "")
+TypeError: DataBankApp.filterVarList() takes 1 positional argument but 2 were given

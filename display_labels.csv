@@ -1,0 +1,2679 @@
+Process;variable_clean;display_label
+ZHAW2025-CW0801;ACE form. Rate;ZHAW2025-CW0801 - ACE form. Rate
+ZHAW2025-CW0801;ACE form. Rate.1;ZHAW2025-CW0801 - ACE form. Rate.1
+ZHAW2025-CW0801;Acetate [mg/L];ZHAW2025-CW0801 - Acetate [mg/L]
+ZHAW2025-CW0801;Acid volume pumped [mL];ZHAW2025-CW0801 - Acid volume pumped [mL]
+ZHAW2025-CW0801;Air (headspace) flow;ZHAW2025-CW0801 - Air (headspace) flow
+ZHAW2025-CW0801;Air flow [mL/min];ZHAW2025-CW0801 - Air flow [mL/min]
+ZHAW2025-CW0801;Antifoam flow rate [mL/h];ZHAW2025-CW0801 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0801;Antifoam volume pumped [mL];ZHAW2025-CW0801 - Antifoam volume pumped [mL]
+ZHAW2025-CW0801;Base volume pumped [mL];ZHAW2025-CW0801 - Base volume pumped [mL]
+ZHAW2025-CW0801;Bioreactor pressure reading;ZHAW2025-CW0801 - Bioreactor pressure reading
+ZHAW2025-CW0801;CC measured;ZHAW2025-CW0801 - CC measured
+ZHAW2025-CW0801;CC pred;ZHAW2025-CW0801 - CC pred
+ZHAW2025-CW0801;CO2 flow [mL/min];ZHAW2025-CW0801 - CO2 flow [mL/min]
+ZHAW2025-CW0801;Cellcount [Cells/mL];ZHAW2025-CW0801 - Cellcount [Cells/mL]
+ZHAW2025-CW0801;DO [%];ZHAW2025-CW0801 - DO [%]
+ZHAW2025-CW0801;Dilution CC;ZHAW2025-CW0801 - Dilution CC
+ZHAW2025-CW0801;Feed#1 flow rate [mL/h];ZHAW2025-CW0801 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0801;Feed#1 volume pumped [mL];ZHAW2025-CW0801 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0801;Feed#2 flow rate [mL/h];ZHAW2025-CW0801 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0801;Feed#2 volume pumped [mL];ZHAW2025-CW0801 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0801;Foam sensor;ZHAW2025-CW0801 - Foam sensor
+ZHAW2025-CW0801;Glc uptake rate;ZHAW2025-CW0801 - Glc uptake rate
+ZHAW2025-CW0801;Glc uptake rate.1;ZHAW2025-CW0801 - Glc uptake rate.1
+ZHAW2025-CW0801;Glucose [g/L];ZHAW2025-CW0801 - Glucose [g/L]
+ZHAW2025-CW0801;IgG [mg/L];ZHAW2025-CW0801 - IgG [mg/L]
+ZHAW2025-CW0801;IgG/OD;ZHAW2025-CW0801 - IgG/OD
+ZHAW2025-CW0801;Inlet CO2%;ZHAW2025-CW0801 - Inlet CO2%
+ZHAW2025-CW0801;Inlet O2%;ZHAW2025-CW0801 - Inlet O2%
+ZHAW2025-CW0801;Mean diameter [Âµm];ZHAW2025-CW0801 - Mean diameter [Âµm]
+ZHAW2025-CW0801;NH3 [mM];ZHAW2025-CW0801 - NH3 [mM]
+ZHAW2025-CW0801;NH3 form. Rate;ZHAW2025-CW0801 - NH3 form. Rate
+ZHAW2025-CW0801;NH3 form. Rate.1;ZHAW2025-CW0801 - NH3 form. Rate.1
+ZHAW2025-CW0801;O2 flow [mL/min];ZHAW2025-CW0801 - O2 flow [mL/min]
+ZHAW2025-CW0801;OD [-];ZHAW2025-CW0801 - OD [-]
+ZHAW2025-CW0801;OD dilution;ZHAW2025-CW0801 - OD dilution
+ZHAW2025-CW0801;OD measure;ZHAW2025-CW0801 - OD measure
+ZHAW2025-CW0801;OD pred;ZHAW2025-CW0801 - OD pred
+ZHAW2025-CW0801;Off-gas CO2%;ZHAW2025-CW0801 - Off-gas CO2%
+ZHAW2025-CW0801;Off-gas O2%;ZHAW2025-CW0801 - Off-gas O2%
+ZHAW2025-CW0801;Osm [mOsm/kg];ZHAW2025-CW0801 - Osm [mOsm/kg]
+ZHAW2025-CW0801;Peak diameter [Âµm];ZHAW2025-CW0801 - Peak diameter [Âµm]
+ZHAW2025-CW0801;Phase;ZHAW2025-CW0801 - Phase
+ZHAW2025-CW0801;Sampling events;ZHAW2025-CW0801 - Sampling events
+ZHAW2025-CW0801;Stir speed [rpm];ZHAW2025-CW0801 - Stir speed [rpm]
+ZHAW2025-CW0801;Temperature [°C];ZHAW2025-CW0801 - Temperature [°C]
+ZHAW2025-CW0801;Total gas flow [mL/min];ZHAW2025-CW0801 - Total gas flow [mL/min]
+ZHAW2025-CW0801;Volume [mL];ZHAW2025-CW0801 - Volume [mL]
+ZHAW2025-CW0801;pH;ZHAW2025-CW0801 - pH
+ZHAW2025-CW0801;td;ZHAW2025-CW0801 - td
+ZHAW2025-CW0801;td.1;ZHAW2025-CW0801 - td.1
+ZHAW2025-CW0801;Âµ (Cellcount);ZHAW2025-CW0801 - Âµ (Cellcount)
+ZHAW2025-CW0801;Âµ (OD);ZHAW2025-CW0801 - Âµ (OD)
+ZHAW2025-CW0801;ï»¿Date/time;ZHAW2025-CW0801 - ï»¿Date/time
+ZHAW2025-CW0802;ACE form. Rate;ZHAW2025-CW0802 - ACE form. Rate
+ZHAW2025-CW0802;ACE form. Rate.1;ZHAW2025-CW0802 - ACE form. Rate.1
+ZHAW2025-CW0802;Acetate [mg/L];ZHAW2025-CW0802 - Acetate [mg/L]
+ZHAW2025-CW0802;Acid volume pumped [mL];ZHAW2025-CW0802 - Acid volume pumped [mL]
+ZHAW2025-CW0802;Air (headspace) flow;ZHAW2025-CW0802 - Air (headspace) flow
+ZHAW2025-CW0802;Air flow [mL/min];ZHAW2025-CW0802 - Air flow [mL/min]
+ZHAW2025-CW0802;Antifoam flow rate [mL/h];ZHAW2025-CW0802 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0802;Antifoam volume pumped [mL];ZHAW2025-CW0802 - Antifoam volume pumped [mL]
+ZHAW2025-CW0802;Base volume pumped [mL];ZHAW2025-CW0802 - Base volume pumped [mL]
+ZHAW2025-CW0802;Bioreactor pressure reading;ZHAW2025-CW0802 - Bioreactor pressure reading
+ZHAW2025-CW0802;CC measured;ZHAW2025-CW0802 - CC measured
+ZHAW2025-CW0802;CC pred;ZHAW2025-CW0802 - CC pred
+ZHAW2025-CW0802;CO2 flow [mL/min];ZHAW2025-CW0802 - CO2 flow [mL/min]
+ZHAW2025-CW0802;Cellcount [Cells/mL];ZHAW2025-CW0802 - Cellcount [Cells/mL]
+ZHAW2025-CW0802;DO [%];ZHAW2025-CW0802 - DO [%]
+ZHAW2025-CW0802;Dilution CC;ZHAW2025-CW0802 - Dilution CC
+ZHAW2025-CW0802;Feed#1 flow rate [mL/h];ZHAW2025-CW0802 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0802;Feed#1 volume pumped [mL];ZHAW2025-CW0802 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0802;Feed#2 flow rate [mL/h];ZHAW2025-CW0802 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0802;Feed#2 volume pumped [mL];ZHAW2025-CW0802 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0802;Foam sensor;ZHAW2025-CW0802 - Foam sensor
+ZHAW2025-CW0802;Glc uptake rate;ZHAW2025-CW0802 - Glc uptake rate
+ZHAW2025-CW0802;Glc uptake rate.1;ZHAW2025-CW0802 - Glc uptake rate.1
+ZHAW2025-CW0802;Glucose [g/L];ZHAW2025-CW0802 - Glucose [g/L]
+ZHAW2025-CW0802;IgG [mg/L];ZHAW2025-CW0802 - IgG [mg/L]
+ZHAW2025-CW0802;IgG/OD;ZHAW2025-CW0802 - IgG/OD
+ZHAW2025-CW0802;Inlet CO2%;ZHAW2025-CW0802 - Inlet CO2%
+ZHAW2025-CW0802;Inlet O2%;ZHAW2025-CW0802 - Inlet O2%
+ZHAW2025-CW0802;Mean diameter [Âµm];ZHAW2025-CW0802 - Mean diameter [Âµm]
+ZHAW2025-CW0802;NH3 [mM];ZHAW2025-CW0802 - NH3 [mM]
+ZHAW2025-CW0802;NH3 form. Rate;ZHAW2025-CW0802 - NH3 form. Rate
+ZHAW2025-CW0802;NH3 form. Rate.1;ZHAW2025-CW0802 - NH3 form. Rate.1
+ZHAW2025-CW0802;O2 flow [mL/min];ZHAW2025-CW0802 - O2 flow [mL/min]
+ZHAW2025-CW0802;OD [-];ZHAW2025-CW0802 - OD [-]
+ZHAW2025-CW0802;OD dilution;ZHAW2025-CW0802 - OD dilution
+ZHAW2025-CW0802;OD measure;ZHAW2025-CW0802 - OD measure
+ZHAW2025-CW0802;OD pred;ZHAW2025-CW0802 - OD pred
+ZHAW2025-CW0802;Off-gas CO2%;ZHAW2025-CW0802 - Off-gas CO2%
+ZHAW2025-CW0802;Off-gas O2%;ZHAW2025-CW0802 - Off-gas O2%
+ZHAW2025-CW0802;Osm [mOsm/kg];ZHAW2025-CW0802 - Osm [mOsm/kg]
+ZHAW2025-CW0802;Peak diameter [Âµm];ZHAW2025-CW0802 - Peak diameter [Âµm]
+ZHAW2025-CW0802;Phase;ZHAW2025-CW0802 - Phase
+ZHAW2025-CW0802;Sampling events;ZHAW2025-CW0802 - Sampling events
+ZHAW2025-CW0802;Stir speed [rpm];ZHAW2025-CW0802 - Stir speed [rpm]
+ZHAW2025-CW0802;Temperature [°C];ZHAW2025-CW0802 - Temperature [°C]
+ZHAW2025-CW0802;Total gas flow [mL/min];ZHAW2025-CW0802 - Total gas flow [mL/min]
+ZHAW2025-CW0802;Volume [mL];ZHAW2025-CW0802 - Volume [mL]
+ZHAW2025-CW0802;pH;ZHAW2025-CW0802 - pH
+ZHAW2025-CW0802;td;ZHAW2025-CW0802 - td
+ZHAW2025-CW0802;td.1;ZHAW2025-CW0802 - td.1
+ZHAW2025-CW0802;Âµ (Cellcount);ZHAW2025-CW0802 - Âµ (Cellcount)
+ZHAW2025-CW0802;Âµ (OD);ZHAW2025-CW0802 - Âµ (OD)
+ZHAW2025-CW0802;ï»¿Date/time;ZHAW2025-CW0802 - ï»¿Date/time
+ZHAW2025-CW0803;ACE form. Rate;ZHAW2025-CW0803 - ACE form. Rate
+ZHAW2025-CW0803;ACE form. Rate.1;ZHAW2025-CW0803 - ACE form. Rate.1
+ZHAW2025-CW0803;Acetate [mg/L];ZHAW2025-CW0803 - Acetate [mg/L]
+ZHAW2025-CW0803;Acid volume pumped [mL];ZHAW2025-CW0803 - Acid volume pumped [mL]
+ZHAW2025-CW0803;Air (headspace) flow;ZHAW2025-CW0803 - Air (headspace) flow
+ZHAW2025-CW0803;Air flow [mL/min];ZHAW2025-CW0803 - Air flow [mL/min]
+ZHAW2025-CW0803;Antifoam flow rate [mL/h];ZHAW2025-CW0803 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0803;Antifoam volume pumped [mL];ZHAW2025-CW0803 - Antifoam volume pumped [mL]
+ZHAW2025-CW0803;Base volume pumped [mL];ZHAW2025-CW0803 - Base volume pumped [mL]
+ZHAW2025-CW0803;Bioreactor pressure reading;ZHAW2025-CW0803 - Bioreactor pressure reading
+ZHAW2025-CW0803;CC measured;ZHAW2025-CW0803 - CC measured
+ZHAW2025-CW0803;CC pred;ZHAW2025-CW0803 - CC pred
+ZHAW2025-CW0803;CO2 flow [mL/min];ZHAW2025-CW0803 - CO2 flow [mL/min]
+ZHAW2025-CW0803;Cellcount [Cells/mL];ZHAW2025-CW0803 - Cellcount [Cells/mL]
+ZHAW2025-CW0803;DO [%];ZHAW2025-CW0803 - DO [%]
+ZHAW2025-CW0803;Dilution CC;ZHAW2025-CW0803 - Dilution CC
+ZHAW2025-CW0803;Feed#1 flow rate [mL/h];ZHAW2025-CW0803 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0803;Feed#1 volume pumped [mL];ZHAW2025-CW0803 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0803;Feed#2 flow rate [mL/h];ZHAW2025-CW0803 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0803;Feed#2 volume pumped [mL];ZHAW2025-CW0803 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0803;Foam sensor;ZHAW2025-CW0803 - Foam sensor
+ZHAW2025-CW0803;Glc uptake rate;ZHAW2025-CW0803 - Glc uptake rate
+ZHAW2025-CW0803;Glc uptake rate.1;ZHAW2025-CW0803 - Glc uptake rate.1
+ZHAW2025-CW0803;Glucose [g/L];ZHAW2025-CW0803 - Glucose [g/L]
+ZHAW2025-CW0803;IgG [mg/L];ZHAW2025-CW0803 - IgG [mg/L]
+ZHAW2025-CW0803;IgG/OD;ZHAW2025-CW0803 - IgG/OD
+ZHAW2025-CW0803;Inlet CO2%;ZHAW2025-CW0803 - Inlet CO2%
+ZHAW2025-CW0803;Inlet O2%;ZHAW2025-CW0803 - Inlet O2%
+ZHAW2025-CW0803;Mean diameter [Âµm];ZHAW2025-CW0803 - Mean diameter [Âµm]
+ZHAW2025-CW0803;NH3 [mM];ZHAW2025-CW0803 - NH3 [mM]
+ZHAW2025-CW0803;NH3 form. Rate;ZHAW2025-CW0803 - NH3 form. Rate
+ZHAW2025-CW0803;NH3 form. Rate.1;ZHAW2025-CW0803 - NH3 form. Rate.1
+ZHAW2025-CW0803;O2 flow [mL/min];ZHAW2025-CW0803 - O2 flow [mL/min]
+ZHAW2025-CW0803;OD [-];ZHAW2025-CW0803 - OD [-]
+ZHAW2025-CW0803;OD dilution;ZHAW2025-CW0803 - OD dilution
+ZHAW2025-CW0803;OD measure;ZHAW2025-CW0803 - OD measure
+ZHAW2025-CW0803;OD pred;ZHAW2025-CW0803 - OD pred
+ZHAW2025-CW0803;Off-gas CO2%;ZHAW2025-CW0803 - Off-gas CO2%
+ZHAW2025-CW0803;Off-gas O2%;ZHAW2025-CW0803 - Off-gas O2%
+ZHAW2025-CW0803;Osm [mOsm/kg];ZHAW2025-CW0803 - Osm [mOsm/kg]
+ZHAW2025-CW0803;Peak diameter [Âµm];ZHAW2025-CW0803 - Peak diameter [Âµm]
+ZHAW2025-CW0803;Phase;ZHAW2025-CW0803 - Phase
+ZHAW2025-CW0803;Sampling events;ZHAW2025-CW0803 - Sampling events
+ZHAW2025-CW0803;Stir speed [rpm];ZHAW2025-CW0803 - Stir speed [rpm]
+ZHAW2025-CW0803;Temperature [°C];ZHAW2025-CW0803 - Temperature [°C]
+ZHAW2025-CW0803;Total gas flow [mL/min];ZHAW2025-CW0803 - Total gas flow [mL/min]
+ZHAW2025-CW0803;Volume [mL];ZHAW2025-CW0803 - Volume [mL]
+ZHAW2025-CW0803;pH;ZHAW2025-CW0803 - pH
+ZHAW2025-CW0803;td;ZHAW2025-CW0803 - td
+ZHAW2025-CW0803;td.1;ZHAW2025-CW0803 - td.1
+ZHAW2025-CW0803;Âµ (Cellcount);ZHAW2025-CW0803 - Âµ (Cellcount)
+ZHAW2025-CW0803;Âµ (OD);ZHAW2025-CW0803 - Âµ (OD)
+ZHAW2025-CW0803;ï»¿Date/time;ZHAW2025-CW0803 - ï»¿Date/time
+ZHAW2025-CW0901;ACE form. Rate;ZHAW2025-CW0901 - ACE form. Rate
+ZHAW2025-CW0901;ACE form. Rate.1;ZHAW2025-CW0901 - ACE form. Rate.1
+ZHAW2025-CW0901;Acetate [mg/L];ZHAW2025-CW0901 - Acetate [mg/L]
+ZHAW2025-CW0901;Acid flow rate [mL/h];ZHAW2025-CW0901 - Acid flow rate [mL/h]
+ZHAW2025-CW0901;Acid volume pumped [mL];ZHAW2025-CW0901 - Acid volume pumped [mL]
+ZHAW2025-CW0901;Air flow [mL/min];ZHAW2025-CW0901 - Air flow [mL/min]
+ZHAW2025-CW0901;Antifoam flow rate [mL/h];ZHAW2025-CW0901 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0901;Antifoam volume pumped [mL];ZHAW2025-CW0901 - Antifoam volume pumped [mL]
+ZHAW2025-CW0901;Base flow rate [mL/h];ZHAW2025-CW0901 - Base flow rate [mL/h]
+ZHAW2025-CW0901;Base volume pumped [mL];ZHAW2025-CW0901 - Base volume pumped [mL]
+ZHAW2025-CW0901;Bioreactor pressure reading;ZHAW2025-CW0901 - Bioreactor pressure reading
+ZHAW2025-CW0901;CC measured;ZHAW2025-CW0901 - CC measured
+ZHAW2025-CW0901;CC pred;ZHAW2025-CW0901 - CC pred
+ZHAW2025-CW0901;CO2 flow [mL/min];ZHAW2025-CW0901 - CO2 flow [mL/min]
+ZHAW2025-CW0901;Cellcount [Cells/mL];ZHAW2025-CW0901 - Cellcount [Cells/mL]
+ZHAW2025-CW0901;Contifeed flow rate [mL/h];ZHAW2025-CW0901 - Contifeed flow rate [mL/h]
+ZHAW2025-CW0901;DO [%];ZHAW2025-CW0901 - DO [%]
+ZHAW2025-CW0901;Date/time;ZHAW2025-CW0901 - Date/time
+ZHAW2025-CW0901;Dilution CC;ZHAW2025-CW0901 - Dilution CC
+ZHAW2025-CW0901;Feed#1 flow rate [mL/h];ZHAW2025-CW0901 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0901;Feed#1 volume pumped [mL];ZHAW2025-CW0901 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0901;Feed#2 flow rate [mL/h];ZHAW2025-CW0901 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0901;Feed#2 volume pumped [mL];ZHAW2025-CW0901 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0901;Glc uptake rate;ZHAW2025-CW0901 - Glc uptake rate
+ZHAW2025-CW0901;Glc uptake rate.1;ZHAW2025-CW0901 - Glc uptake rate.1
+ZHAW2025-CW0901;Glucose [g/L];ZHAW2025-CW0901 - Glucose [g/L]
+ZHAW2025-CW0901;IgG [mg/L];ZHAW2025-CW0901 - IgG [mg/L]
+ZHAW2025-CW0901;IgG/OD;ZHAW2025-CW0901 - IgG/OD
+ZHAW2025-CW0901;Inlet CO2%;ZHAW2025-CW0901 - Inlet CO2%
+ZHAW2025-CW0901;Inlet O2%;ZHAW2025-CW0901 - Inlet O2%
+ZHAW2025-CW0901;Mean diameter [µm];ZHAW2025-CW0901 - Mean diameter [µm]
+ZHAW2025-CW0901;NH3 [mM];ZHAW2025-CW0901 - NH3 [mM]
+ZHAW2025-CW0901;NH3 form. Rate;ZHAW2025-CW0901 - NH3 form. Rate
+ZHAW2025-CW0901;NH3 form. Rate.1;ZHAW2025-CW0901 - NH3 form. Rate.1
+ZHAW2025-CW0901;O2 flow [mL/min];ZHAW2025-CW0901 - O2 flow [mL/min]
+ZHAW2025-CW0901;OD [-];ZHAW2025-CW0901 - OD [-]
+ZHAW2025-CW0901;OD dilution;ZHAW2025-CW0901 - OD dilution
+ZHAW2025-CW0901;OD measure;ZHAW2025-CW0901 - OD measure
+ZHAW2025-CW0901;OD pred;ZHAW2025-CW0901 - OD pred
+ZHAW2025-CW0901;Off-gas CO2%;ZHAW2025-CW0901 - Off-gas CO2%
+ZHAW2025-CW0901;Off-gas O2%;ZHAW2025-CW0901 - Off-gas O2%
+ZHAW2025-CW0901;Osm [mOsm/kg];ZHAW2025-CW0901 - Osm [mOsm/kg]
+ZHAW2025-CW0901;Peak diameter [µm];ZHAW2025-CW0901 - Peak diameter [µm]
+ZHAW2025-CW0901;Phase;ZHAW2025-CW0901 - Phase
+ZHAW2025-CW0901;Sampling events;ZHAW2025-CW0901 - Sampling events
+ZHAW2025-CW0901;Stir speed [rpm];ZHAW2025-CW0901 - Stir speed [rpm]
+ZHAW2025-CW0901;Temperature [°C];ZHAW2025-CW0901 - Temperature [°C]
+ZHAW2025-CW0901;Total gas flow [mL/min];ZHAW2025-CW0901 - Total gas flow [mL/min]
+ZHAW2025-CW0901;Volume [mL];ZHAW2025-CW0901 - Volume [mL]
+ZHAW2025-CW0901;pH;ZHAW2025-CW0901 - pH
+ZHAW2025-CW0901;td;ZHAW2025-CW0901 - td
+ZHAW2025-CW0901;td.1;ZHAW2025-CW0901 - td.1
+ZHAW2025-CW0901;µ (Cellcount);ZHAW2025-CW0901 - µ (Cellcount)
+ZHAW2025-CW0901;µ (OD);ZHAW2025-CW0901 - µ (OD)
+ZHAW2025-CW0902;ACE form. Rate;ZHAW2025-CW0902 - ACE form. Rate
+ZHAW2025-CW0902;ACE form. Rate.1;ZHAW2025-CW0902 - ACE form. Rate.1
+ZHAW2025-CW0902;Acetate [mg/L];ZHAW2025-CW0902 - Acetate [mg/L]
+ZHAW2025-CW0902;Acid flow rate [mL/h];ZHAW2025-CW0902 - Acid flow rate [mL/h]
+ZHAW2025-CW0902;Acid volume pumped [mL];ZHAW2025-CW0902 - Acid volume pumped [mL]
+ZHAW2025-CW0902;Air flow [mL/min];ZHAW2025-CW0902 - Air flow [mL/min]
+ZHAW2025-CW0902;Antifoam flow rate [mL/h];ZHAW2025-CW0902 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0902;Antifoam volume pumped [mL];ZHAW2025-CW0902 - Antifoam volume pumped [mL]
+ZHAW2025-CW0902;Base flow rate [mL/h];ZHAW2025-CW0902 - Base flow rate [mL/h]
+ZHAW2025-CW0902;Base volume pumped [mL];ZHAW2025-CW0902 - Base volume pumped [mL]
+ZHAW2025-CW0902;Bioreactor pressure reading;ZHAW2025-CW0902 - Bioreactor pressure reading
+ZHAW2025-CW0902;CC measured;ZHAW2025-CW0902 - CC measured
+ZHAW2025-CW0902;CC pred;ZHAW2025-CW0902 - CC pred
+ZHAW2025-CW0902;CO2 flow [mL/min];ZHAW2025-CW0902 - CO2 flow [mL/min]
+ZHAW2025-CW0902;Cellcount [Cells/mL];ZHAW2025-CW0902 - Cellcount [Cells/mL]
+ZHAW2025-CW0902;DO [%];ZHAW2025-CW0902 - DO [%]
+ZHAW2025-CW0902;Date/time;ZHAW2025-CW0902 - Date/time
+ZHAW2025-CW0902;Dilution CC;ZHAW2025-CW0902 - Dilution CC
+ZHAW2025-CW0902;Feed#1 flow rate [mL/h];ZHAW2025-CW0902 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0902;Feed#1 volume pumped [mL];ZHAW2025-CW0902 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0902;Feed#2 flow rate [mL/h];ZHAW2025-CW0902 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0902;Feed#2 volume pumped [mL];ZHAW2025-CW0902 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0902;Glc uptake rate;ZHAW2025-CW0902 - Glc uptake rate
+ZHAW2025-CW0902;Glc uptake rate.1;ZHAW2025-CW0902 - Glc uptake rate.1
+ZHAW2025-CW0902;Glucose [g/L];ZHAW2025-CW0902 - Glucose [g/L]
+ZHAW2025-CW0902;IgG [mg/L];ZHAW2025-CW0902 - IgG [mg/L]
+ZHAW2025-CW0902;IgG/OD;ZHAW2025-CW0902 - IgG/OD
+ZHAW2025-CW0902;Inlet CO2%;ZHAW2025-CW0902 - Inlet CO2%
+ZHAW2025-CW0902;Inlet O2%;ZHAW2025-CW0902 - Inlet O2%
+ZHAW2025-CW0902;Mean diameter [µm];ZHAW2025-CW0902 - Mean diameter [µm]
+ZHAW2025-CW0902;NH3 [mM];ZHAW2025-CW0902 - NH3 [mM]
+ZHAW2025-CW0902;NH3 form. Rate;ZHAW2025-CW0902 - NH3 form. Rate
+ZHAW2025-CW0902;NH3 form. Rate.1;ZHAW2025-CW0902 - NH3 form. Rate.1
+ZHAW2025-CW0902;O2 flow [mL/min];ZHAW2025-CW0902 - O2 flow [mL/min]
+ZHAW2025-CW0902;OD [-];ZHAW2025-CW0902 - OD [-]
+ZHAW2025-CW0902;OD dilution;ZHAW2025-CW0902 - OD dilution
+ZHAW2025-CW0902;OD measure;ZHAW2025-CW0902 - OD measure
+ZHAW2025-CW0902;OD pred;ZHAW2025-CW0902 - OD pred
+ZHAW2025-CW0902;Off-gas CO2%;ZHAW2025-CW0902 - Off-gas CO2%
+ZHAW2025-CW0902;Off-gas O2%;ZHAW2025-CW0902 - Off-gas O2%
+ZHAW2025-CW0902;Osm [mOsm/kg];ZHAW2025-CW0902 - Osm [mOsm/kg]
+ZHAW2025-CW0902;Peak diameter [µm];ZHAW2025-CW0902 - Peak diameter [µm]
+ZHAW2025-CW0902;Phase;ZHAW2025-CW0902 - Phase
+ZHAW2025-CW0902;Sampling events;ZHAW2025-CW0902 - Sampling events
+ZHAW2025-CW0902;Stir speed [rpm];ZHAW2025-CW0902 - Stir speed [rpm]
+ZHAW2025-CW0902;Temperature [°C];ZHAW2025-CW0902 - Temperature [°C]
+ZHAW2025-CW0902;Total gas flow [mL/min];ZHAW2025-CW0902 - Total gas flow [mL/min]
+ZHAW2025-CW0902;Volume [mL];ZHAW2025-CW0902 - Volume [mL]
+ZHAW2025-CW0902;pH;ZHAW2025-CW0902 - pH
+ZHAW2025-CW0902;td;ZHAW2025-CW0902 - td
+ZHAW2025-CW0902;td.1;ZHAW2025-CW0902 - td.1
+ZHAW2025-CW0902;µ (Cellcount);ZHAW2025-CW0902 - µ (Cellcount)
+ZHAW2025-CW0902;µ (OD);ZHAW2025-CW0902 - µ (OD)
+ZHAW2025-CW0903;ACE form. Rate;ZHAW2025-CW0903 - ACE form. Rate
+ZHAW2025-CW0903;ACE form. Rate.1;ZHAW2025-CW0903 - ACE form. Rate.1
+ZHAW2025-CW0903;Acetate [mg/L];ZHAW2025-CW0903 - Acetate [mg/L]
+ZHAW2025-CW0903;Acid flow rate [mL/h];ZHAW2025-CW0903 - Acid flow rate [mL/h]
+ZHAW2025-CW0903;Acid volume pumped [mL];ZHAW2025-CW0903 - Acid volume pumped [mL]
+ZHAW2025-CW0903;Air flow [mL/min];ZHAW2025-CW0903 - Air flow [mL/min]
+ZHAW2025-CW0903;Antifoam flow rate [mL/h];ZHAW2025-CW0903 - Antifoam flow rate [mL/h]
+ZHAW2025-CW0903;Antifoam volume pumped [mL];ZHAW2025-CW0903 - Antifoam volume pumped [mL]
+ZHAW2025-CW0903;Base flow rate [mL/h];ZHAW2025-CW0903 - Base flow rate [mL/h]
+ZHAW2025-CW0903;Base volume pumped [mL];ZHAW2025-CW0903 - Base volume pumped [mL]
+ZHAW2025-CW0903;Bioreactor pressure reading;ZHAW2025-CW0903 - Bioreactor pressure reading
+ZHAW2025-CW0903;CC measured;ZHAW2025-CW0903 - CC measured
+ZHAW2025-CW0903;CC pred;ZHAW2025-CW0903 - CC pred
+ZHAW2025-CW0903;CO2 flow [mL/min];ZHAW2025-CW0903 - CO2 flow [mL/min]
+ZHAW2025-CW0903;Cellcount [Cells/mL];ZHAW2025-CW0903 - Cellcount [Cells/mL]
+ZHAW2025-CW0903;Contifeed flow rate [mL/h];ZHAW2025-CW0903 - Contifeed flow rate [mL/h]
+ZHAW2025-CW0903;DO [%];ZHAW2025-CW0903 - DO [%]
+ZHAW2025-CW0903;Date/time;ZHAW2025-CW0903 - Date/time
+ZHAW2025-CW0903;Dilution CC;ZHAW2025-CW0903 - Dilution CC
+ZHAW2025-CW0903;Feed#1 flow rate [mL/h];ZHAW2025-CW0903 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW0903;Feed#1 volume pumped [mL];ZHAW2025-CW0903 - Feed#1 volume pumped [mL]
+ZHAW2025-CW0903;Feed#2 flow rate [mL/h];ZHAW2025-CW0903 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW0903;Feed#2 volume pumped [mL];ZHAW2025-CW0903 - Feed#2 volume pumped [mL]
+ZHAW2025-CW0903;Glc uptake rate;ZHAW2025-CW0903 - Glc uptake rate
+ZHAW2025-CW0903;Glc uptake rate.1;ZHAW2025-CW0903 - Glc uptake rate.1
+ZHAW2025-CW0903;Glucose [g/L];ZHAW2025-CW0903 - Glucose [g/L]
+ZHAW2025-CW0903;IgG [mg/L];ZHAW2025-CW0903 - IgG [mg/L]
+ZHAW2025-CW0903;IgG/OD;ZHAW2025-CW0903 - IgG/OD
+ZHAW2025-CW0903;Inlet CO2%;ZHAW2025-CW0903 - Inlet CO2%
+ZHAW2025-CW0903;Inlet O2%;ZHAW2025-CW0903 - Inlet O2%
+ZHAW2025-CW0903;Mean diameter [µm];ZHAW2025-CW0903 - Mean diameter [µm]
+ZHAW2025-CW0903;NH3 [mM];ZHAW2025-CW0903 - NH3 [mM]
+ZHAW2025-CW0903;NH3 form. Rate;ZHAW2025-CW0903 - NH3 form. Rate
+ZHAW2025-CW0903;NH3 form. Rate.1;ZHAW2025-CW0903 - NH3 form. Rate.1
+ZHAW2025-CW0903;O2 flow [mL/min];ZHAW2025-CW0903 - O2 flow [mL/min]
+ZHAW2025-CW0903;OD [-];ZHAW2025-CW0903 - OD [-]
+ZHAW2025-CW0903;OD dilution;ZHAW2025-CW0903 - OD dilution
+ZHAW2025-CW0903;OD measure;ZHAW2025-CW0903 - OD measure
+ZHAW2025-CW0903;OD pred;ZHAW2025-CW0903 - OD pred
+ZHAW2025-CW0903;Off-gas CO2%;ZHAW2025-CW0903 - Off-gas CO2%
+ZHAW2025-CW0903;Off-gas O2%;ZHAW2025-CW0903 - Off-gas O2%
+ZHAW2025-CW0903;Osm [mOsm/kg];ZHAW2025-CW0903 - Osm [mOsm/kg]
+ZHAW2025-CW0903;Peak diameter [µm];ZHAW2025-CW0903 - Peak diameter [µm]
+ZHAW2025-CW0903;Phase;ZHAW2025-CW0903 - Phase
+ZHAW2025-CW0903;Sampling events;ZHAW2025-CW0903 - Sampling events
+ZHAW2025-CW0903;Stir speed [rpm];ZHAW2025-CW0903 - Stir speed [rpm]
+ZHAW2025-CW0903;Temperature [°C];ZHAW2025-CW0903 - Temperature [°C]
+ZHAW2025-CW0903;Total gas flow [mL/min];ZHAW2025-CW0903 - Total gas flow [mL/min]
+ZHAW2025-CW0903;Volume [mL];ZHAW2025-CW0903 - Volume [mL]
+ZHAW2025-CW0903;pH;ZHAW2025-CW0903 - pH
+ZHAW2025-CW0903;td;ZHAW2025-CW0903 - td
+ZHAW2025-CW0903;td.1;ZHAW2025-CW0903 - td.1
+ZHAW2025-CW0903;µ (Cellcount);ZHAW2025-CW0903 - µ (Cellcount)
+ZHAW2025-CW0903;µ (OD);ZHAW2025-CW0903 - µ (OD)
+ZHAW2025-CW1001;ACE form. Rate;ZHAW2025-CW1001 - ACE form. Rate
+ZHAW2025-CW1001;ACE form. Rate.1;ZHAW2025-CW1001 - ACE form. Rate.1
+ZHAW2025-CW1001;Acetate [mg/L];ZHAW2025-CW1001 - Acetate [mg/L]
+ZHAW2025-CW1001;Acid flow rate [mL/h];ZHAW2025-CW1001 - Acid flow rate [mL/h]
+ZHAW2025-CW1001;Acid volume pumped [mL];ZHAW2025-CW1001 - Acid volume pumped [mL]
+ZHAW2025-CW1001;Air (headspace) flow;ZHAW2025-CW1001 - Air (headspace) flow
+ZHAW2025-CW1001;Air flow [mL/min];ZHAW2025-CW1001 - Air flow [mL/min]
+ZHAW2025-CW1001;Antifoam flow rate [mL/h];ZHAW2025-CW1001 - Antifoam flow rate [mL/h]
+ZHAW2025-CW1001;Antifoam volume pumped [mL];ZHAW2025-CW1001 - Antifoam volume pumped [mL]
+ZHAW2025-CW1001;Audit;ZHAW2025-CW1001 - Audit
+ZHAW2025-CW1001;Base flow rate [mL/h];ZHAW2025-CW1001 - Base flow rate [mL/h]
+ZHAW2025-CW1001;Base volume pumped [mL];ZHAW2025-CW1001 - Base volume pumped [mL]
+ZHAW2025-CW1001;Bioreactor pressure reading;ZHAW2025-CW1001 - Bioreactor pressure reading
+ZHAW2025-CW1001;CC measured;ZHAW2025-CW1001 - CC measured
+ZHAW2025-CW1001;CC pred;ZHAW2025-CW1001 - CC pred
+ZHAW2025-CW1001;CO2 flow [mL/min];ZHAW2025-CW1001 - CO2 flow [mL/min]
+ZHAW2025-CW1001;Cellcount [Cells/mL];ZHAW2025-CW1001 - Cellcount [Cells/mL]
+ZHAW2025-CW1001;DO [%];ZHAW2025-CW1001 - DO [%]
+ZHAW2025-CW1001;Date/time;ZHAW2025-CW1001 - Date/time
+ZHAW2025-CW1001;Dilution CC;ZHAW2025-CW1001 - Dilution CC
+ZHAW2025-CW1001;Feed#1 flow rate [mL/h];ZHAW2025-CW1001 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW1001;Feed#1 volume pumped [mL];ZHAW2025-CW1001 - Feed#1 volume pumped [mL]
+ZHAW2025-CW1001;Foam sensor;ZHAW2025-CW1001 - Foam sensor
+ZHAW2025-CW1001;Glc uptake rate;ZHAW2025-CW1001 - Glc uptake rate
+ZHAW2025-CW1001;Glc uptake rate.1;ZHAW2025-CW1001 - Glc uptake rate.1
+ZHAW2025-CW1001;Glucose [g/L];ZHAW2025-CW1001 - Glucose [g/L]
+ZHAW2025-CW1001;IgG [mg/L];ZHAW2025-CW1001 - IgG [mg/L]
+ZHAW2025-CW1001;IgG/OD;ZHAW2025-CW1001 - IgG/OD
+ZHAW2025-CW1001;Inlet CO2%;ZHAW2025-CW1001 - Inlet CO2%
+ZHAW2025-CW1001;Inlet O2%;ZHAW2025-CW1001 - Inlet O2%
+ZHAW2025-CW1001;Mean diameter [µm];ZHAW2025-CW1001 - Mean diameter [µm]
+ZHAW2025-CW1001;NH3 [mM];ZHAW2025-CW1001 - NH3 [mM]
+ZHAW2025-CW1001;NH3 form. Rate;ZHAW2025-CW1001 - NH3 form. Rate
+ZHAW2025-CW1001;NH3 form. Rate.1;ZHAW2025-CW1001 - NH3 form. Rate.1
+ZHAW2025-CW1001;O2 flow [mL/min];ZHAW2025-CW1001 - O2 flow [mL/min]
+ZHAW2025-CW1001;OD [-];ZHAW2025-CW1001 - OD [-]
+ZHAW2025-CW1001;OD dilution;ZHAW2025-CW1001 - OD dilution
+ZHAW2025-CW1001;OD measure;ZHAW2025-CW1001 - OD measure
+ZHAW2025-CW1001;OD pred;ZHAW2025-CW1001 - OD pred
+ZHAW2025-CW1001;Off-gas CO2%;ZHAW2025-CW1001 - Off-gas CO2%
+ZHAW2025-CW1001;Off-gas O2%;ZHAW2025-CW1001 - Off-gas O2%
+ZHAW2025-CW1001;Osm [mOsm/kg];ZHAW2025-CW1001 - Osm [mOsm/kg]
+ZHAW2025-CW1001;Peak diameter [µm];ZHAW2025-CW1001 - Peak diameter [µm]
+ZHAW2025-CW1001;Phase;ZHAW2025-CW1001 - Phase
+ZHAW2025-CW1001;Sampling events;ZHAW2025-CW1001 - Sampling events
+ZHAW2025-CW1001;Stir speed [rpm];ZHAW2025-CW1001 - Stir speed [rpm]
+ZHAW2025-CW1001;Temperature [°C];ZHAW2025-CW1001 - Temperature [°C]
+ZHAW2025-CW1001;Total gas flow [mL/min];ZHAW2025-CW1001 - Total gas flow [mL/min]
+ZHAW2025-CW1001;Volume [mL];ZHAW2025-CW1001 - Volume [mL]
+ZHAW2025-CW1001;pH;ZHAW2025-CW1001 - pH
+ZHAW2025-CW1001;td;ZHAW2025-CW1001 - td
+ZHAW2025-CW1001;td.1;ZHAW2025-CW1001 - td.1
+ZHAW2025-CW1001;µ (Cellcount);ZHAW2025-CW1001 - µ (Cellcount)
+ZHAW2025-CW1001;µ (OD);ZHAW2025-CW1001 - µ (OD)
+ZHAW2025-CW1002;ACE form. Rate;ZHAW2025-CW1002 - ACE form. Rate
+ZHAW2025-CW1002;ACE form. Rate.1;ZHAW2025-CW1002 - ACE form. Rate.1
+ZHAW2025-CW1002;Acetate [mg/L];ZHAW2025-CW1002 - Acetate [mg/L]
+ZHAW2025-CW1002;Acid flow rate [mL/h];ZHAW2025-CW1002 - Acid flow rate [mL/h]
+ZHAW2025-CW1002;Acid volume pumped [mL];ZHAW2025-CW1002 - Acid volume pumped [mL]
+ZHAW2025-CW1002;Air (headspace) flow;ZHAW2025-CW1002 - Air (headspace) flow
+ZHAW2025-CW1002;Air flow [mL/min];ZHAW2025-CW1002 - Air flow [mL/min]
+ZHAW2025-CW1002;Antifoam flow rate [mL/h];ZHAW2025-CW1002 - Antifoam flow rate [mL/h]
+ZHAW2025-CW1002;Antifoam volume pumped [mL];ZHAW2025-CW1002 - Antifoam volume pumped [mL]
+ZHAW2025-CW1002;Audit;ZHAW2025-CW1002 - Audit
+ZHAW2025-CW1002;Base flow rate [mL/h];ZHAW2025-CW1002 - Base flow rate [mL/h]
+ZHAW2025-CW1002;Base volume pumped [mL];ZHAW2025-CW1002 - Base volume pumped [mL]
+ZHAW2025-CW1002;Bioreactor pressure reading;ZHAW2025-CW1002 - Bioreactor pressure reading
+ZHAW2025-CW1002;CC measured;ZHAW2025-CW1002 - CC measured
+ZHAW2025-CW1002;CC pred;ZHAW2025-CW1002 - CC pred
+ZHAW2025-CW1002;CO2 flow [mL/min];ZHAW2025-CW1002 - CO2 flow [mL/min]
+ZHAW2025-CW1002;Cellcount [Cells/mL];ZHAW2025-CW1002 - Cellcount [Cells/mL]
+ZHAW2025-CW1002;DO [%];ZHAW2025-CW1002 - DO [%]
+ZHAW2025-CW1002;Date/time;ZHAW2025-CW1002 - Date/time
+ZHAW2025-CW1002;Dilution CC;ZHAW2025-CW1002 - Dilution CC
+ZHAW2025-CW1002;Feed#1 flow rate [mL/h];ZHAW2025-CW1002 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW1002;Feed#1 volume pumped [mL];ZHAW2025-CW1002 - Feed#1 volume pumped [mL]
+ZHAW2025-CW1002;Foam sensor;ZHAW2025-CW1002 - Foam sensor
+ZHAW2025-CW1002;Glc uptake rate;ZHAW2025-CW1002 - Glc uptake rate
+ZHAW2025-CW1002;Glc uptake rate.1;ZHAW2025-CW1002 - Glc uptake rate.1
+ZHAW2025-CW1002;Glucose [g/L];ZHAW2025-CW1002 - Glucose [g/L]
+ZHAW2025-CW1002;IgG [mg/L];ZHAW2025-CW1002 - IgG [mg/L]
+ZHAW2025-CW1002;IgG/OD;ZHAW2025-CW1002 - IgG/OD
+ZHAW2025-CW1002;Inlet CO2%;ZHAW2025-CW1002 - Inlet CO2%
+ZHAW2025-CW1002;Inlet O2%;ZHAW2025-CW1002 - Inlet O2%
+ZHAW2025-CW1002;Mean diameter [µm];ZHAW2025-CW1002 - Mean diameter [µm]
+ZHAW2025-CW1002;NH3 [mM];ZHAW2025-CW1002 - NH3 [mM]
+ZHAW2025-CW1002;NH3 form. Rate;ZHAW2025-CW1002 - NH3 form. Rate
+ZHAW2025-CW1002;NH3 form. Rate.1;ZHAW2025-CW1002 - NH3 form. Rate.1
+ZHAW2025-CW1002;O2 flow [mL/min];ZHAW2025-CW1002 - O2 flow [mL/min]
+ZHAW2025-CW1002;OD [-];ZHAW2025-CW1002 - OD [-]
+ZHAW2025-CW1002;OD dilution;ZHAW2025-CW1002 - OD dilution
+ZHAW2025-CW1002;OD measure;ZHAW2025-CW1002 - OD measure
+ZHAW2025-CW1002;OD pred;ZHAW2025-CW1002 - OD pred
+ZHAW2025-CW1002;Off-gas CO2%;ZHAW2025-CW1002 - Off-gas CO2%
+ZHAW2025-CW1002;Off-gas O2%;ZHAW2025-CW1002 - Off-gas O2%
+ZHAW2025-CW1002;Osm [mOsm/kg];ZHAW2025-CW1002 - Osm [mOsm/kg]
+ZHAW2025-CW1002;Peak diameter [µm];ZHAW2025-CW1002 - Peak diameter [µm]
+ZHAW2025-CW1002;Phase;ZHAW2025-CW1002 - Phase
+ZHAW2025-CW1002;Sampling events;ZHAW2025-CW1002 - Sampling events
+ZHAW2025-CW1002;Stir speed [rpm];ZHAW2025-CW1002 - Stir speed [rpm]
+ZHAW2025-CW1002;Temperature [°C];ZHAW2025-CW1002 - Temperature [°C]
+ZHAW2025-CW1002;Total gas flow [mL/min];ZHAW2025-CW1002 - Total gas flow [mL/min]
+ZHAW2025-CW1002;Volume [mL];ZHAW2025-CW1002 - Volume [mL]
+ZHAW2025-CW1002;pH;ZHAW2025-CW1002 - pH
+ZHAW2025-CW1002;td;ZHAW2025-CW1002 - td
+ZHAW2025-CW1002;td.1;ZHAW2025-CW1002 - td.1
+ZHAW2025-CW1002;µ (Cellcount);ZHAW2025-CW1002 - µ (Cellcount)
+ZHAW2025-CW1002;µ (OD);ZHAW2025-CW1002 - µ (OD)
+ZHAW2025-CW1003;ACE form. Rate;ZHAW2025-CW1003 - ACE form. Rate
+ZHAW2025-CW1003;ACE form. Rate.1;ZHAW2025-CW1003 - ACE form. Rate.1
+ZHAW2025-CW1003;Acetate [mg/L];ZHAW2025-CW1003 - Acetate [mg/L]
+ZHAW2025-CW1003;Acid flow rate [mL/h];ZHAW2025-CW1003 - Acid flow rate [mL/h]
+ZHAW2025-CW1003;Acid volume pumped [mL];ZHAW2025-CW1003 - Acid volume pumped [mL]
+ZHAW2025-CW1003;Air (headspace) flow;ZHAW2025-CW1003 - Air (headspace) flow
+ZHAW2025-CW1003;Air flow [mL/min];ZHAW2025-CW1003 - Air flow [mL/min]
+ZHAW2025-CW1003;Antifoam flow rate [mL/h];ZHAW2025-CW1003 - Antifoam flow rate [mL/h]
+ZHAW2025-CW1003;Antifoam volume pumped [mL];ZHAW2025-CW1003 - Antifoam volume pumped [mL]
+ZHAW2025-CW1003;Base flow rate [mL/h];ZHAW2025-CW1003 - Base flow rate [mL/h]
+ZHAW2025-CW1003;Base volume pumped [mL];ZHAW2025-CW1003 - Base volume pumped [mL]
+ZHAW2025-CW1003;Bioreactor pressure reading;ZHAW2025-CW1003 - Bioreactor pressure reading
+ZHAW2025-CW1003;CC measured;ZHAW2025-CW1003 - CC measured
+ZHAW2025-CW1003;CC pred;ZHAW2025-CW1003 - CC pred
+ZHAW2025-CW1003;CO2 flow [mL/min];ZHAW2025-CW1003 - CO2 flow [mL/min]
+ZHAW2025-CW1003;Cellcount [Cells/mL];ZHAW2025-CW1003 - Cellcount [Cells/mL]
+ZHAW2025-CW1003;DO [%];ZHAW2025-CW1003 - DO [%]
+ZHAW2025-CW1003;Date/time;ZHAW2025-CW1003 - Date/time
+ZHAW2025-CW1003;Dilution CC;ZHAW2025-CW1003 - Dilution CC
+ZHAW2025-CW1003;Feed#1 flow rate [mL/h];ZHAW2025-CW1003 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW1003;Feed#1 volume pumped [mL];ZHAW2025-CW1003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW1003;Foam sensor;ZHAW2025-CW1003 - Foam sensor
+ZHAW2025-CW1003;Glc uptake rate;ZHAW2025-CW1003 - Glc uptake rate
+ZHAW2025-CW1003;Glc uptake rate.1;ZHAW2025-CW1003 - Glc uptake rate.1
+ZHAW2025-CW1003;Glucose [g/L];ZHAW2025-CW1003 - Glucose [g/L]
+ZHAW2025-CW1003;IgG [mg/L];ZHAW2025-CW1003 - IgG [mg/L]
+ZHAW2025-CW1003;IgG/OD;ZHAW2025-CW1003 - IgG/OD
+ZHAW2025-CW1003;Inlet CO2%;ZHAW2025-CW1003 - Inlet CO2%
+ZHAW2025-CW1003;Inlet O2%;ZHAW2025-CW1003 - Inlet O2%
+ZHAW2025-CW1003;Mean diameter [µm];ZHAW2025-CW1003 - Mean diameter [µm]
+ZHAW2025-CW1003;NH3 [mM];ZHAW2025-CW1003 - NH3 [mM]
+ZHAW2025-CW1003;NH3 form. Rate;ZHAW2025-CW1003 - NH3 form. Rate
+ZHAW2025-CW1003;NH3 form. Rate.1;ZHAW2025-CW1003 - NH3 form. Rate.1
+ZHAW2025-CW1003;O2 flow [mL/min];ZHAW2025-CW1003 - O2 flow [mL/min]
+ZHAW2025-CW1003;OD [-];ZHAW2025-CW1003 - OD [-]
+ZHAW2025-CW1003;OD dilution;ZHAW2025-CW1003 - OD dilution
+ZHAW2025-CW1003;OD measure;ZHAW2025-CW1003 - OD measure
+ZHAW2025-CW1003;OD pred;ZHAW2025-CW1003 - OD pred
+ZHAW2025-CW1003;Off-gas CO2%;ZHAW2025-CW1003 - Off-gas CO2%
+ZHAW2025-CW1003;Off-gas O2%;ZHAW2025-CW1003 - Off-gas O2%
+ZHAW2025-CW1003;Osm [mOsm/kg];ZHAW2025-CW1003 - Osm [mOsm/kg]
+ZHAW2025-CW1003;Peak diameter [µm];ZHAW2025-CW1003 - Peak diameter [µm]
+ZHAW2025-CW1003;Phase;ZHAW2025-CW1003 - Phase
+ZHAW2025-CW1003;Stir speed [rpm];ZHAW2025-CW1003 - Stir speed [rpm]
+ZHAW2025-CW1003;Temperature [°C];ZHAW2025-CW1003 - Temperature [°C]
+ZHAW2025-CW1003;Total gas flow [mL/min];ZHAW2025-CW1003 - Total gas flow [mL/min]
+ZHAW2025-CW1003;Volume [mL];ZHAW2025-CW1003 - Volume [mL]
+ZHAW2025-CW1003;pH;ZHAW2025-CW1003 - pH
+ZHAW2025-CW1003;td;ZHAW2025-CW1003 - td
+ZHAW2025-CW1003;td.1;ZHAW2025-CW1003 - td.1
+ZHAW2025-CW1003;µ (Cellcount);ZHAW2025-CW1003 - µ (Cellcount)
+ZHAW2025-CW1003;µ (OD);ZHAW2025-CW1003 - µ (OD)
+ZHAW2025-CW2501;AF pump [%];ZHAW2025-CW2501 - AF pump [%]
+ZHAW2025-CW2501;AF vol. pumped [-];ZHAW2025-CW2501 - AF vol. pumped [-]
+ZHAW2025-CW2501;Acetate [mg/L];ZHAW2025-CW2501 - Acetate [mg/L]
+ZHAW2025-CW2501;Acid pump [%];ZHAW2025-CW2501 - Acid pump [%]
+ZHAW2025-CW2501;Acid vol. pumped [-];ZHAW2025-CW2501 - Acid vol. pumped [-]
+ZHAW2025-CW2501;AirFlow [ml/min];ZHAW2025-CW2501 - AirFlow [ml/min]
+ZHAW2025-CW2501;AirHeadspace [ml/min];ZHAW2025-CW2501 - AirHeadspace [ml/min]
+ZHAW2025-CW2501;AnalogIO1 [%];ZHAW2025-CW2501 - AnalogIO1 [%]
+ZHAW2025-CW2501;AnalogIO2 [%];ZHAW2025-CW2501 - AnalogIO2 [%]
+ZHAW2025-CW2501;Balance [g];ZHAW2025-CW2501 - Balance [g]
+ZHAW2025-CW2501;Base pump [%];ZHAW2025-CW2501 - Base pump [%]
+ZHAW2025-CW2501;Base vol. pumped [-];ZHAW2025-CW2501 - Base vol. pumped [-]
+ZHAW2025-CW2501;Batch Time (since inoc.) [sec];ZHAW2025-CW2501 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2501;Batch Time [sec];ZHAW2025-CW2501 - Batch Time [sec]
+ZHAW2025-CW2501;CC measured;ZHAW2025-CW2501 - CC measured
+ZHAW2025-CW2501;CC pred;ZHAW2025-CW2501 - CC pred
+ZHAW2025-CW2501;CO2Flow [ml/min];ZHAW2025-CW2501 - CO2Flow [ml/min]
+ZHAW2025-CW2501;Cellcount [Cells/mL];ZHAW2025-CW2501 - Cellcount [Cells/mL]
+ZHAW2025-CW2501;Date Local Time;ZHAW2025-CW2501 - Date Local Time
+ZHAW2025-CW2501;Date/time;ZHAW2025-CW2501 - Date/time
+ZHAW2025-CW2501;Dilution CC;ZHAW2025-CW2501 - Dilution CC
+ZHAW2025-CW2501;Feed pump [%];ZHAW2025-CW2501 - Feed pump [%]
+ZHAW2025-CW2501;Feed vol. pumped [-];ZHAW2025-CW2501 - Feed vol. pumped [-]
+ZHAW2025-CW2501;Foam [-];ZHAW2025-CW2501 - Foam [-]
+ZHAW2025-CW2501;GasMix;ZHAW2025-CW2501 - GasMix
+ZHAW2025-CW2501;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2501 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2501;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2501 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2501;Glucose [g/L];ZHAW2025-CW2501 - Glucose [g/L]
+ZHAW2025-CW2501;IgG [mg/L];ZHAW2025-CW2501 - IgG [mg/L]
+ZHAW2025-CW2501;Mean diameter [µm];ZHAW2025-CW2501 - Mean diameter [µm]
+ZHAW2025-CW2501;N2Flow [ml/min];ZHAW2025-CW2501 - N2Flow [ml/min]
+ZHAW2025-CW2501;NH3 [mM];ZHAW2025-CW2501 - NH3 [mM]
+ZHAW2025-CW2501;O2Flow [ml/min];ZHAW2025-CW2501 - O2Flow [ml/min]
+ZHAW2025-CW2501;OD [-];ZHAW2025-CW2501 - OD [-]
+ZHAW2025-CW2501;OD dilution;ZHAW2025-CW2501 - OD dilution
+ZHAW2025-CW2501;OD measure;ZHAW2025-CW2501 - OD measure
+ZHAW2025-CW2501;OD pred;ZHAW2025-CW2501 - OD pred
+ZHAW2025-CW2501;Osm [mOsm/kg];ZHAW2025-CW2501 - Osm [mOsm/kg]
+ZHAW2025-CW2501;Peak diameter [µm];ZHAW2025-CW2501 - Peak diameter [µm]
+ZHAW2025-CW2501;Phase;ZHAW2025-CW2501 - Phase
+ZHAW2025-CW2501;Phase Time [sec];ZHAW2025-CW2501 - Phase Time [sec]
+ZHAW2025-CW2501;Stirrer [1/min];ZHAW2025-CW2501 - Stirrer [1/min]
+ZHAW2025-CW2501;Temperature [°C];ZHAW2025-CW2501 - Temperature [°C]
+ZHAW2025-CW2501;TotalFlow [ml/min];ZHAW2025-CW2501 - TotalFlow [ml/min]
+ZHAW2025-CW2501;Turbidity [-];ZHAW2025-CW2501 - Turbidity [-]
+ZHAW2025-CW2501;pH [-];ZHAW2025-CW2501 - pH [-]
+ZHAW2025-CW2501;pO2 [%];ZHAW2025-CW2501 - pO2 [%]
+ZHAW2025-CW2501;td;ZHAW2025-CW2501 - td
+ZHAW2025-CW2501;td.1;ZHAW2025-CW2501 - td.1
+ZHAW2025-CW2501;µ (Cellcount);ZHAW2025-CW2501 - µ (Cellcount)
+ZHAW2025-CW2501;µ (OD);ZHAW2025-CW2501 - µ (OD)
+ZHAW2025-CW2502;AF pump [%];ZHAW2025-CW2502 - AF pump [%]
+ZHAW2025-CW2502;AF vol. pumped [-];ZHAW2025-CW2502 - AF vol. pumped [-]
+ZHAW2025-CW2502;Acetate [mg/L];ZHAW2025-CW2502 - Acetate [mg/L]
+ZHAW2025-CW2502;Acid pump [%];ZHAW2025-CW2502 - Acid pump [%]
+ZHAW2025-CW2502;Acid vol. pumped [-];ZHAW2025-CW2502 - Acid vol. pumped [-]
+ZHAW2025-CW2502;AirFlow [ml/min];ZHAW2025-CW2502 - AirFlow [ml/min]
+ZHAW2025-CW2502;AirHeadspace [ml/min];ZHAW2025-CW2502 - AirHeadspace [ml/min]
+ZHAW2025-CW2502;AnalogIO1 [%];ZHAW2025-CW2502 - AnalogIO1 [%]
+ZHAW2025-CW2502;AnalogIO2 [%];ZHAW2025-CW2502 - AnalogIO2 [%]
+ZHAW2025-CW2502;Balance [g];ZHAW2025-CW2502 - Balance [g]
+ZHAW2025-CW2502;Base pump [%];ZHAW2025-CW2502 - Base pump [%]
+ZHAW2025-CW2502;Base vol. pumped [-];ZHAW2025-CW2502 - Base vol. pumped [-]
+ZHAW2025-CW2502;Batch Time (since inoc.) [sec];ZHAW2025-CW2502 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2502;Batch Time [sec];ZHAW2025-CW2502 - Batch Time [sec]
+ZHAW2025-CW2502;CC measured;ZHAW2025-CW2502 - CC measured
+ZHAW2025-CW2502;CC pred;ZHAW2025-CW2502 - CC pred
+ZHAW2025-CW2502;CO2Flow [ml/min];ZHAW2025-CW2502 - CO2Flow [ml/min]
+ZHAW2025-CW2502;Cellcount [Cells/mL];ZHAW2025-CW2502 - Cellcount [Cells/mL]
+ZHAW2025-CW2502;Date Local Time;ZHAW2025-CW2502 - Date Local Time
+ZHAW2025-CW2502;Date/time;ZHAW2025-CW2502 - Date/time
+ZHAW2025-CW2502;Dilution CC;ZHAW2025-CW2502 - Dilution CC
+ZHAW2025-CW2502;Feed pump [%];ZHAW2025-CW2502 - Feed pump [%]
+ZHAW2025-CW2502;Feed vol. pumped [-];ZHAW2025-CW2502 - Feed vol. pumped [-]
+ZHAW2025-CW2502;Foam [-];ZHAW2025-CW2502 - Foam [-]
+ZHAW2025-CW2502;GasMix;ZHAW2025-CW2502 - GasMix
+ZHAW2025-CW2502;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2502 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2502;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2502 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2502;Glucose [g/L];ZHAW2025-CW2502 - Glucose [g/L]
+ZHAW2025-CW2502;IgG [mg/L];ZHAW2025-CW2502 - IgG [mg/L]
+ZHAW2025-CW2502;Mean diameter [µm];ZHAW2025-CW2502 - Mean diameter [µm]
+ZHAW2025-CW2502;N2Flow [ml/min];ZHAW2025-CW2502 - N2Flow [ml/min]
+ZHAW2025-CW2502;NH3 [mM];ZHAW2025-CW2502 - NH3 [mM]
+ZHAW2025-CW2502;O2Flow [ml/min];ZHAW2025-CW2502 - O2Flow [ml/min]
+ZHAW2025-CW2502;OD [-];ZHAW2025-CW2502 - OD [-]
+ZHAW2025-CW2502;OD dilution;ZHAW2025-CW2502 - OD dilution
+ZHAW2025-CW2502;OD measure;ZHAW2025-CW2502 - OD measure
+ZHAW2025-CW2502;OD pred;ZHAW2025-CW2502 - OD pred
+ZHAW2025-CW2502;OD_calibrated;ZHAW2025-CW2502 - OD_calibrated
+ZHAW2025-CW2502;Osm [mOsm/kg];ZHAW2025-CW2502 - Osm [mOsm/kg]
+ZHAW2025-CW2502;Peak diameter [µm];ZHAW2025-CW2502 - Peak diameter [µm]
+ZHAW2025-CW2502;Phase;ZHAW2025-CW2502 - Phase
+ZHAW2025-CW2502;Phase Time [sec];ZHAW2025-CW2502 - Phase Time [sec]
+ZHAW2025-CW2502;Stirrer [1/min];ZHAW2025-CW2502 - Stirrer [1/min]
+ZHAW2025-CW2502;Temperature [°C];ZHAW2025-CW2502 - Temperature [°C]
+ZHAW2025-CW2502;Temperature [Ã°C];ZHAW2025-CW2502 - Temperature [Ã°C]
+ZHAW2025-CW2502;TotalFlow [ml/min];ZHAW2025-CW2502 - TotalFlow [ml/min]
+ZHAW2025-CW2502;Turbidity [-];ZHAW2025-CW2502 - Turbidity [-]
+ZHAW2025-CW2502;pH [-];ZHAW2025-CW2502 - pH [-]
+ZHAW2025-CW2502;pO2 [%];ZHAW2025-CW2502 - pO2 [%]
+ZHAW2025-CW2502;td;ZHAW2025-CW2502 - td
+ZHAW2025-CW2502;td.1;ZHAW2025-CW2502 - td.1
+ZHAW2025-CW2502;turbidity_AU;ZHAW2025-CW2502 - turbidity_AU
+ZHAW2025-CW2502;µ (Cellcount);ZHAW2025-CW2502 - µ (Cellcount)
+ZHAW2025-CW2502;µ (OD);ZHAW2025-CW2502 - µ (OD)
+ZHAW2025-CW2601;ACE form. Rate;ZHAW2025-CW2601 - ACE form. Rate
+ZHAW2025-CW2601;ACE form. Rate.1;ZHAW2025-CW2601 - ACE form. Rate.1
+ZHAW2025-CW2601;Acetate [mg/L];ZHAW2025-CW2601 - Acetate [mg/L]
+ZHAW2025-CW2601;Acid flow rate [mL/h];ZHAW2025-CW2601 - Acid flow rate [mL/h]
+ZHAW2025-CW2601;Acid volume pumped [mL];ZHAW2025-CW2601 - Acid volume pumped [mL]
+ZHAW2025-CW2601;Air (headspace) flow;ZHAW2025-CW2601 - Air (headspace) flow
+ZHAW2025-CW2601;Air flow [mL/min];ZHAW2025-CW2601 - Air flow [mL/min]
+ZHAW2025-CW2601;Amphasys [cells/mL];ZHAW2025-CW2601 - Amphasys [cells/mL]
+ZHAW2025-CW2601;Antifoam flow rate [mL/h];ZHAW2025-CW2601 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2601;Antifoam volume pumped [mL];ZHAW2025-CW2601 - Antifoam volume pumped [mL]
+ZHAW2025-CW2601;Base flow rate [mL/h];ZHAW2025-CW2601 - Base flow rate [mL/h]
+ZHAW2025-CW2601;Base volume pumped [mL];ZHAW2025-CW2601 - Base volume pumped [mL]
+ZHAW2025-CW2601;Bioreactor pressure reading;ZHAW2025-CW2601 - Bioreactor pressure reading
+ZHAW2025-CW2601;CC measured;ZHAW2025-CW2601 - CC measured
+ZHAW2025-CW2601;CC pred;ZHAW2025-CW2601 - CC pred
+ZHAW2025-CW2601;CO2 flow [mL/min];ZHAW2025-CW2601 - CO2 flow [mL/min]
+ZHAW2025-CW2601;Casy [cells/mL];ZHAW2025-CW2601 - Casy [cells/mL]
+ZHAW2025-CW2601;Comments;ZHAW2025-CW2601 - Comments
+ZHAW2025-CW2601;DO [%];ZHAW2025-CW2601 - DO [%]
+ZHAW2025-CW2601;Date/time;ZHAW2025-CW2601 - Date/time
+ZHAW2025-CW2601;Dilution CC;ZHAW2025-CW2601 - Dilution CC
+ZHAW2025-CW2601;Feed#1 flow rate [mL/h];ZHAW2025-CW2601 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2601;Feed#1 volume pumped [mL];ZHAW2025-CW2601 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2601;Feed#2 flow rate [mL/h];ZHAW2025-CW2601 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2601;Feed#2 volume pumped [mL];ZHAW2025-CW2601 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2601;Foam sensor;ZHAW2025-CW2601 - Foam sensor
+ZHAW2025-CW2601;Glc feeded;ZHAW2025-CW2601 - Glc feeded
+ZHAW2025-CW2601;Glc uptake rate;ZHAW2025-CW2601 - Glc uptake rate
+ZHAW2025-CW2601;Glc uptake rate.1;ZHAW2025-CW2601 - Glc uptake rate.1
+ZHAW2025-CW2601;Glucose [g/L];ZHAW2025-CW2601 - Glucose [g/L]
+ZHAW2025-CW2601;IgG [mg/L];ZHAW2025-CW2601 - IgG [mg/L]
+ZHAW2025-CW2601;IgG/OD;ZHAW2025-CW2601 - IgG/OD
+ZHAW2025-CW2601;Inlet CO2%;ZHAW2025-CW2601 - Inlet CO2%
+ZHAW2025-CW2601;Inlet O2%;ZHAW2025-CW2601 - Inlet O2%
+ZHAW2025-CW2601;Mean diameter [µm];ZHAW2025-CW2601 - Mean diameter [µm]
+ZHAW2025-CW2601;NH3 [mM];ZHAW2025-CW2601 - NH3 [mM]
+ZHAW2025-CW2601;NH3 form. Rate;ZHAW2025-CW2601 - NH3 form. Rate
+ZHAW2025-CW2601;NH3 form. Rate.1;ZHAW2025-CW2601 - NH3 form. Rate.1
+ZHAW2025-CW2601;O2 flow [mL/min];ZHAW2025-CW2601 - O2 flow [mL/min]
+ZHAW2025-CW2601;OD [-];ZHAW2025-CW2601 - OD [-]
+ZHAW2025-CW2601;OD dilution;ZHAW2025-CW2601 - OD dilution
+ZHAW2025-CW2601;OD measure;ZHAW2025-CW2601 - OD measure
+ZHAW2025-CW2601;OD pred;ZHAW2025-CW2601 - OD pred
+ZHAW2025-CW2601;Off-gas CO2%;ZHAW2025-CW2601 - Off-gas CO2%
+ZHAW2025-CW2601;Off-gas O2%;ZHAW2025-CW2601 - Off-gas O2%
+ZHAW2025-CW2601;Osm [mOsm/kg];ZHAW2025-CW2601 - Osm [mOsm/kg]
+ZHAW2025-CW2601;Peak diameter [µm];ZHAW2025-CW2601 - Peak diameter [µm]
+ZHAW2025-CW2601;Phase;ZHAW2025-CW2601 - Phase
+ZHAW2025-CW2601;Sampling events;ZHAW2025-CW2601 - Sampling events
+ZHAW2025-CW2601;Stir speed [rpm];ZHAW2025-CW2601 - Stir speed [rpm]
+ZHAW2025-CW2601;Temperature [°C];ZHAW2025-CW2601 - Temperature [°C]
+ZHAW2025-CW2601;Total gas flow [mL/min];ZHAW2025-CW2601 - Total gas flow [mL/min]
+ZHAW2025-CW2601;Volume [mL];ZHAW2025-CW2601 - Volume [mL]
+ZHAW2025-CW2601;pH;ZHAW2025-CW2601 - pH
+ZHAW2025-CW2601;td;ZHAW2025-CW2601 - td
+ZHAW2025-CW2601;td.1;ZHAW2025-CW2601 - td.1
+ZHAW2025-CW2601;µ (Cellcount);ZHAW2025-CW2601 - µ (Cellcount)
+ZHAW2025-CW2601;µ (OD);ZHAW2025-CW2601 - µ (OD)
+ZHAW2025-CW2602;ACE form. Rate;ZHAW2025-CW2602 - ACE form. Rate
+ZHAW2025-CW2602;ACE form. Rate.1;ZHAW2025-CW2602 - ACE form. Rate.1
+ZHAW2025-CW2602;Acetate [mg/L];ZHAW2025-CW2602 - Acetate [mg/L]
+ZHAW2025-CW2602;Acid flow rate [mL/h];ZHAW2025-CW2602 - Acid flow rate [mL/h]
+ZHAW2025-CW2602;Acid volume pumped [mL];ZHAW2025-CW2602 - Acid volume pumped [mL]
+ZHAW2025-CW2602;Air (headspace) flow;ZHAW2025-CW2602 - Air (headspace) flow
+ZHAW2025-CW2602;Air flow [mL/min];ZHAW2025-CW2602 - Air flow [mL/min]
+ZHAW2025-CW2602;Amphasys [cells/mL];ZHAW2025-CW2602 - Amphasys [cells/mL]
+ZHAW2025-CW2602;Antifoam flow rate [mL/h];ZHAW2025-CW2602 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2602;Antifoam volume pumped [mL];ZHAW2025-CW2602 - Antifoam volume pumped [mL]
+ZHAW2025-CW2602;Base flow rate [mL/h];ZHAW2025-CW2602 - Base flow rate [mL/h]
+ZHAW2025-CW2602;Base volume pumped [mL];ZHAW2025-CW2602 - Base volume pumped [mL]
+ZHAW2025-CW2602;Bioreactor pressure reading;ZHAW2025-CW2602 - Bioreactor pressure reading
+ZHAW2025-CW2602;CC measured;ZHAW2025-CW2602 - CC measured
+ZHAW2025-CW2602;CC pred;ZHAW2025-CW2602 - CC pred
+ZHAW2025-CW2602;CO2 flow [mL/min];ZHAW2025-CW2602 - CO2 flow [mL/min]
+ZHAW2025-CW2602;Casy [cells/mL];ZHAW2025-CW2602 - Casy [cells/mL]
+ZHAW2025-CW2602;Comments;ZHAW2025-CW2602 - Comments
+ZHAW2025-CW2602;Condition 1;ZHAW2025-CW2602 - Condition 1
+ZHAW2025-CW2602;Condition 2;ZHAW2025-CW2602 - Condition 2
+ZHAW2025-CW2602;DO [%];ZHAW2025-CW2602 - DO [%]
+ZHAW2025-CW2602;Date/time;ZHAW2025-CW2602 - Date/time
+ZHAW2025-CW2602;Dilution CC;ZHAW2025-CW2602 - Dilution CC
+ZHAW2025-CW2602;Feed#1 flow rate [mL/h];ZHAW2025-CW2602 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2602;Feed#1 volume pumped [mL];ZHAW2025-CW2602 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2602;Feed#2 flow rate [mL/h];ZHAW2025-CW2602 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2602;Feed#2 volume pumped [mL];ZHAW2025-CW2602 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2602;Foam sensor;ZHAW2025-CW2602 - Foam sensor
+ZHAW2025-CW2602;Glc feeded;ZHAW2025-CW2602 - Glc feeded
+ZHAW2025-CW2602;Glc uptake rate;ZHAW2025-CW2602 - Glc uptake rate
+ZHAW2025-CW2602;Glc uptake rate.1;ZHAW2025-CW2602 - Glc uptake rate.1
+ZHAW2025-CW2602;Glucose [g/L];ZHAW2025-CW2602 - Glucose [g/L]
+ZHAW2025-CW2602;IgG [mg/L];ZHAW2025-CW2602 - IgG [mg/L]
+ZHAW2025-CW2602;IgG/OD;ZHAW2025-CW2602 - IgG/OD
+ZHAW2025-CW2602;Inlet CO2%;ZHAW2025-CW2602 - Inlet CO2%
+ZHAW2025-CW2602;Inlet O2%;ZHAW2025-CW2602 - Inlet O2%
+ZHAW2025-CW2602;Mean diameter [µm];ZHAW2025-CW2602 - Mean diameter [µm]
+ZHAW2025-CW2602;NH3 [mM];ZHAW2025-CW2602 - NH3 [mM]
+ZHAW2025-CW2602;NH3 form. Rate;ZHAW2025-CW2602 - NH3 form. Rate
+ZHAW2025-CW2602;NH3 form. Rate.1;ZHAW2025-CW2602 - NH3 form. Rate.1
+ZHAW2025-CW2602;O2 flow [mL/min];ZHAW2025-CW2602 - O2 flow [mL/min]
+ZHAW2025-CW2602;OD [-];ZHAW2025-CW2602 - OD [-]
+ZHAW2025-CW2602;OD dilution;ZHAW2025-CW2602 - OD dilution
+ZHAW2025-CW2602;OD measure;ZHAW2025-CW2602 - OD measure
+ZHAW2025-CW2602;OD pred;ZHAW2025-CW2602 - OD pred
+ZHAW2025-CW2602;Off-gas CO2%;ZHAW2025-CW2602 - Off-gas CO2%
+ZHAW2025-CW2602;Off-gas O2%;ZHAW2025-CW2602 - Off-gas O2%
+ZHAW2025-CW2602;Osm [mOsm/kg];ZHAW2025-CW2602 - Osm [mOsm/kg]
+ZHAW2025-CW2602;Peak diameter [µm];ZHAW2025-CW2602 - Peak diameter [µm]
+ZHAW2025-CW2602;Phase;ZHAW2025-CW2602 - Phase
+ZHAW2025-CW2602;Sampling events;ZHAW2025-CW2602 - Sampling events
+ZHAW2025-CW2602;Stir speed [rpm];ZHAW2025-CW2602 - Stir speed [rpm]
+ZHAW2025-CW2602;Temperature [°C];ZHAW2025-CW2602 - Temperature [°C]
+ZHAW2025-CW2602;Total gas flow [mL/min];ZHAW2025-CW2602 - Total gas flow [mL/min]
+ZHAW2025-CW2602;Value Condition 1;ZHAW2025-CW2602 - Value Condition 1
+ZHAW2025-CW2602;Value Condition 2;ZHAW2025-CW2602 - Value Condition 2
+ZHAW2025-CW2602;Volume [mL];ZHAW2025-CW2602 - Volume [mL]
+ZHAW2025-CW2602;pH;ZHAW2025-CW2602 - pH
+ZHAW2025-CW2602;td;ZHAW2025-CW2602 - td
+ZHAW2025-CW2602;td.1;ZHAW2025-CW2602 - td.1
+ZHAW2025-CW2602;µ (Casy);ZHAW2025-CW2602 - µ (Casy)
+ZHAW2025-CW2602;µ (OD);ZHAW2025-CW2602 - µ (OD)
+ZHAW2025-CW2611;ACE form. Rate;ZHAW2025-CW2611 - ACE form. Rate
+ZHAW2025-CW2611;ACE form. Rate.1;ZHAW2025-CW2611 - ACE form. Rate.1
+ZHAW2025-CW2611;Acetate [mg/L];ZHAW2025-CW2611 - Acetate [mg/L]
+ZHAW2025-CW2611;Acid flow rate [mL/h];ZHAW2025-CW2611 - Acid flow rate [mL/h]
+ZHAW2025-CW2611;Acid volume pumped [mL];ZHAW2025-CW2611 - Acid volume pumped [mL]
+ZHAW2025-CW2611;Air (headspace) flow;ZHAW2025-CW2611 - Air (headspace) flow
+ZHAW2025-CW2611;Air flow [mL/min];ZHAW2025-CW2611 - Air flow [mL/min]
+ZHAW2025-CW2611;Antifoam flow rate [mL/h];ZHAW2025-CW2611 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2611;Antifoam volume pumped [mL];ZHAW2025-CW2611 - Antifoam volume pumped [mL]
+ZHAW2025-CW2611;Base flow rate [mL/h];ZHAW2025-CW2611 - Base flow rate [mL/h]
+ZHAW2025-CW2611;Base volume pumped [mL];ZHAW2025-CW2611 - Base volume pumped [mL]
+ZHAW2025-CW2611;Bioreactor pressure reading;ZHAW2025-CW2611 - Bioreactor pressure reading
+ZHAW2025-CW2611;CC measured;ZHAW2025-CW2611 - CC measured
+ZHAW2025-CW2611;CC pred;ZHAW2025-CW2611 - CC pred
+ZHAW2025-CW2611;CO2 flow [mL/min];ZHAW2025-CW2611 - CO2 flow [mL/min]
+ZHAW2025-CW2611;Cellcount [Cells/mL];ZHAW2025-CW2611 - Cellcount [Cells/mL]
+ZHAW2025-CW2611;Comments;ZHAW2025-CW2611 - Comments
+ZHAW2025-CW2611;DO [%];ZHAW2025-CW2611 - DO [%]
+ZHAW2025-CW2611;Date/time;ZHAW2025-CW2611 - Date/time
+ZHAW2025-CW2611;Dilution CC;ZHAW2025-CW2611 - Dilution CC
+ZHAW2025-CW2611;Feed#1 flow rate [mL/h];ZHAW2025-CW2611 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2611;Feed#1 volume pumped [mL];ZHAW2025-CW2611 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2611;Feed#2 flow rate [mL/h];ZHAW2025-CW2611 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2611;Feed#2 volume pumped [mL];ZHAW2025-CW2611 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2611;Foam sensor;ZHAW2025-CW2611 - Foam sensor
+ZHAW2025-CW2611;Glc feeded;ZHAW2025-CW2611 - Glc feeded
+ZHAW2025-CW2611;Glc uptake rate;ZHAW2025-CW2611 - Glc uptake rate
+ZHAW2025-CW2611;Glc uptake rate.1;ZHAW2025-CW2611 - Glc uptake rate.1
+ZHAW2025-CW2611;Glucose [g/L];ZHAW2025-CW2611 - Glucose [g/L]
+ZHAW2025-CW2611;IgG [mg/L];ZHAW2025-CW2611 - IgG [mg/L]
+ZHAW2025-CW2611;IgG/OD;ZHAW2025-CW2611 - IgG/OD
+ZHAW2025-CW2611;Inlet CO2%;ZHAW2025-CW2611 - Inlet CO2%
+ZHAW2025-CW2611;Inlet O2%;ZHAW2025-CW2611 - Inlet O2%
+ZHAW2025-CW2611;Mean diameter [µm];ZHAW2025-CW2611 - Mean diameter [µm]
+ZHAW2025-CW2611;NH3 [mM];ZHAW2025-CW2611 - NH3 [mM]
+ZHAW2025-CW2611;NH3 form. Rate;ZHAW2025-CW2611 - NH3 form. Rate
+ZHAW2025-CW2611;NH3 form. Rate.1;ZHAW2025-CW2611 - NH3 form. Rate.1
+ZHAW2025-CW2611;O2 flow [mL/min];ZHAW2025-CW2611 - O2 flow [mL/min]
+ZHAW2025-CW2611;OD [-];ZHAW2025-CW2611 - OD [-]
+ZHAW2025-CW2611;OD dilution;ZHAW2025-CW2611 - OD dilution
+ZHAW2025-CW2611;OD measure;ZHAW2025-CW2611 - OD measure
+ZHAW2025-CW2611;OD pred;ZHAW2025-CW2611 - OD pred
+ZHAW2025-CW2611;Off-gas CO2%;ZHAW2025-CW2611 - Off-gas CO2%
+ZHAW2025-CW2611;Off-gas O2%;ZHAW2025-CW2611 - Off-gas O2%
+ZHAW2025-CW2611;Osm [mOsm/kg];ZHAW2025-CW2611 - Osm [mOsm/kg]
+ZHAW2025-CW2611;Peak diameter [µm];ZHAW2025-CW2611 - Peak diameter [µm]
+ZHAW2025-CW2611;Phase;ZHAW2025-CW2611 - Phase
+ZHAW2025-CW2611;Sampling events;ZHAW2025-CW2611 - Sampling events
+ZHAW2025-CW2611;Stir speed [rpm];ZHAW2025-CW2611 - Stir speed [rpm]
+ZHAW2025-CW2611;Temperature [°C];ZHAW2025-CW2611 - Temperature [°C]
+ZHAW2025-CW2611;Total gas flow [mL/min];ZHAW2025-CW2611 - Total gas flow [mL/min]
+ZHAW2025-CW2611;Volume [mL];ZHAW2025-CW2611 - Volume [mL]
+ZHAW2025-CW2611;pH;ZHAW2025-CW2611 - pH
+ZHAW2025-CW2611;td;ZHAW2025-CW2611 - td
+ZHAW2025-CW2611;td.1;ZHAW2025-CW2611 - td.1
+ZHAW2025-CW2611;µ (Cellcount);ZHAW2025-CW2611 - µ (Cellcount)
+ZHAW2025-CW2611;µ (OD);ZHAW2025-CW2611 - µ (OD)
+ZHAW2025-CW2612;ACE form. Rate;ZHAW2025-CW2612 - ACE form. Rate
+ZHAW2025-CW2612;ACE form. Rate.1;ZHAW2025-CW2612 - ACE form. Rate.1
+ZHAW2025-CW2612;Acetate [mg/L];ZHAW2025-CW2612 - Acetate [mg/L]
+ZHAW2025-CW2612;Acid flow rate [mL/h];ZHAW2025-CW2612 - Acid flow rate [mL/h]
+ZHAW2025-CW2612;Acid volume pumped [mL];ZHAW2025-CW2612 - Acid volume pumped [mL]
+ZHAW2025-CW2612;Air (headspace) flow;ZHAW2025-CW2612 - Air (headspace) flow
+ZHAW2025-CW2612;Air flow [mL/min];ZHAW2025-CW2612 - Air flow [mL/min]
+ZHAW2025-CW2612;Antifoam flow rate [mL/h];ZHAW2025-CW2612 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2612;Antifoam volume pumped [mL];ZHAW2025-CW2612 - Antifoam volume pumped [mL]
+ZHAW2025-CW2612;Base flow rate [mL/h];ZHAW2025-CW2612 - Base flow rate [mL/h]
+ZHAW2025-CW2612;Base volume pumped [mL];ZHAW2025-CW2612 - Base volume pumped [mL]
+ZHAW2025-CW2612;Bioreactor pressure reading;ZHAW2025-CW2612 - Bioreactor pressure reading
+ZHAW2025-CW2612;CC measured;ZHAW2025-CW2612 - CC measured
+ZHAW2025-CW2612;CC pred;ZHAW2025-CW2612 - CC pred
+ZHAW2025-CW2612;CO2 flow [mL/min];ZHAW2025-CW2612 - CO2 flow [mL/min]
+ZHAW2025-CW2612;Cellcount [Cells/mL];ZHAW2025-CW2612 - Cellcount [Cells/mL]
+ZHAW2025-CW2612;Comments;ZHAW2025-CW2612 - Comments
+ZHAW2025-CW2612;DO [%];ZHAW2025-CW2612 - DO [%]
+ZHAW2025-CW2612;Date/time;ZHAW2025-CW2612 - Date/time
+ZHAW2025-CW2612;Dilution CC;ZHAW2025-CW2612 - Dilution CC
+ZHAW2025-CW2612;Feed#1 flow rate [mL/h];ZHAW2025-CW2612 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2612;Feed#1 volume pumped [mL];ZHAW2025-CW2612 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2612;Feed#2 flow rate [mL/h];ZHAW2025-CW2612 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2612;Feed#2 volume pumped [mL];ZHAW2025-CW2612 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2612;Foam sensor;ZHAW2025-CW2612 - Foam sensor
+ZHAW2025-CW2612;Glc feeded;ZHAW2025-CW2612 - Glc feeded
+ZHAW2025-CW2612;Glc uptake rate;ZHAW2025-CW2612 - Glc uptake rate
+ZHAW2025-CW2612;Glc uptake rate.1;ZHAW2025-CW2612 - Glc uptake rate.1
+ZHAW2025-CW2612;Glucose [g/L];ZHAW2025-CW2612 - Glucose [g/L]
+ZHAW2025-CW2612;IgG [mg/L];ZHAW2025-CW2612 - IgG [mg/L]
+ZHAW2025-CW2612;IgG/OD;ZHAW2025-CW2612 - IgG/OD
+ZHAW2025-CW2612;Inlet CO2%;ZHAW2025-CW2612 - Inlet CO2%
+ZHAW2025-CW2612;Inlet O2%;ZHAW2025-CW2612 - Inlet O2%
+ZHAW2025-CW2612;Mean diameter [µm];ZHAW2025-CW2612 - Mean diameter [µm]
+ZHAW2025-CW2612;NH3 [mM];ZHAW2025-CW2612 - NH3 [mM]
+ZHAW2025-CW2612;NH3 form. Rate;ZHAW2025-CW2612 - NH3 form. Rate
+ZHAW2025-CW2612;NH3 form. Rate.1;ZHAW2025-CW2612 - NH3 form. Rate.1
+ZHAW2025-CW2612;O2 flow [mL/min];ZHAW2025-CW2612 - O2 flow [mL/min]
+ZHAW2025-CW2612;OD [-];ZHAW2025-CW2612 - OD [-]
+ZHAW2025-CW2612;OD dilution;ZHAW2025-CW2612 - OD dilution
+ZHAW2025-CW2612;OD measure;ZHAW2025-CW2612 - OD measure
+ZHAW2025-CW2612;OD pred;ZHAW2025-CW2612 - OD pred
+ZHAW2025-CW2612;Off-gas CO2%;ZHAW2025-CW2612 - Off-gas CO2%
+ZHAW2025-CW2612;Off-gas O2%;ZHAW2025-CW2612 - Off-gas O2%
+ZHAW2025-CW2612;Osm [mOsm/kg];ZHAW2025-CW2612 - Osm [mOsm/kg]
+ZHAW2025-CW2612;Peak diameter [µm];ZHAW2025-CW2612 - Peak diameter [µm]
+ZHAW2025-CW2612;Phase;ZHAW2025-CW2612 - Phase
+ZHAW2025-CW2612;Sampling events;ZHAW2025-CW2612 - Sampling events
+ZHAW2025-CW2612;Stir speed [rpm];ZHAW2025-CW2612 - Stir speed [rpm]
+ZHAW2025-CW2612;Temperature [°C];ZHAW2025-CW2612 - Temperature [°C]
+ZHAW2025-CW2612;Total gas flow [mL/min];ZHAW2025-CW2612 - Total gas flow [mL/min]
+ZHAW2025-CW2612;Volume [mL];ZHAW2025-CW2612 - Volume [mL]
+ZHAW2025-CW2612;pH;ZHAW2025-CW2612 - pH
+ZHAW2025-CW2612;td;ZHAW2025-CW2612 - td
+ZHAW2025-CW2612;td.1;ZHAW2025-CW2612 - td.1
+ZHAW2025-CW2612;µ (Cellcount);ZHAW2025-CW2612 - µ (Cellcount)
+ZHAW2025-CW2612;µ (OD);ZHAW2025-CW2612 - µ (OD)
+ZHAW2025-CW2613;ACE form. Rate;ZHAW2025-CW2613 - ACE form. Rate
+ZHAW2025-CW2613;ACE form. Rate.1;ZHAW2025-CW2613 - ACE form. Rate.1
+ZHAW2025-CW2613;Acetate [mg/L];ZHAW2025-CW2613 - Acetate [mg/L]
+ZHAW2025-CW2613;Acid flow rate [mL/h];ZHAW2025-CW2613 - Acid flow rate [mL/h]
+ZHAW2025-CW2613;Acid volume pumped [mL];ZHAW2025-CW2613 - Acid volume pumped [mL]
+ZHAW2025-CW2613;Air (headspace) flow;ZHAW2025-CW2613 - Air (headspace) flow
+ZHAW2025-CW2613;Air flow [mL/min];ZHAW2025-CW2613 - Air flow [mL/min]
+ZHAW2025-CW2613;Antifoam flow rate [mL/h];ZHAW2025-CW2613 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2613;Antifoam volume pumped [mL];ZHAW2025-CW2613 - Antifoam volume pumped [mL]
+ZHAW2025-CW2613;Base flow rate [mL/h];ZHAW2025-CW2613 - Base flow rate [mL/h]
+ZHAW2025-CW2613;Base volume pumped [mL];ZHAW2025-CW2613 - Base volume pumped [mL]
+ZHAW2025-CW2613;Bioreactor pressure reading;ZHAW2025-CW2613 - Bioreactor pressure reading
+ZHAW2025-CW2613;CC measured;ZHAW2025-CW2613 - CC measured
+ZHAW2025-CW2613;CC pred;ZHAW2025-CW2613 - CC pred
+ZHAW2025-CW2613;CO2 flow [mL/min];ZHAW2025-CW2613 - CO2 flow [mL/min]
+ZHAW2025-CW2613;Cellcount [Cells/mL];ZHAW2025-CW2613 - Cellcount [Cells/mL]
+ZHAW2025-CW2613;Comments;ZHAW2025-CW2613 - Comments
+ZHAW2025-CW2613;Condition 1;ZHAW2025-CW2613 - Condition 1
+ZHAW2025-CW2613;Condition 2;ZHAW2025-CW2613 - Condition 2
+ZHAW2025-CW2613;DO [%];ZHAW2025-CW2613 - DO [%]
+ZHAW2025-CW2613;Date/time;ZHAW2025-CW2613 - Date/time
+ZHAW2025-CW2613;Dilution CC;ZHAW2025-CW2613 - Dilution CC
+ZHAW2025-CW2613;Feed#1 flow rate [mL/h];ZHAW2025-CW2613 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2613;Feed#1 volume pumped [mL];ZHAW2025-CW2613 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2613;Feed#2 flow rate [mL/h];ZHAW2025-CW2613 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2613;Feed#2 volume pumped [mL];ZHAW2025-CW2613 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2613;Foam sensor;ZHAW2025-CW2613 - Foam sensor
+ZHAW2025-CW2613;Glc feeded;ZHAW2025-CW2613 - Glc feeded
+ZHAW2025-CW2613;Glc uptake rate;ZHAW2025-CW2613 - Glc uptake rate
+ZHAW2025-CW2613;Glc uptake rate.1;ZHAW2025-CW2613 - Glc uptake rate.1
+ZHAW2025-CW2613;Glucose [g/L];ZHAW2025-CW2613 - Glucose [g/L]
+ZHAW2025-CW2613;IgG [mg/L];ZHAW2025-CW2613 - IgG [mg/L]
+ZHAW2025-CW2613;IgG/OD;ZHAW2025-CW2613 - IgG/OD
+ZHAW2025-CW2613;Inlet CO2%;ZHAW2025-CW2613 - Inlet CO2%
+ZHAW2025-CW2613;Inlet O2%;ZHAW2025-CW2613 - Inlet O2%
+ZHAW2025-CW2613;Mean diameter [µm];ZHAW2025-CW2613 - Mean diameter [µm]
+ZHAW2025-CW2613;NH3 [mM];ZHAW2025-CW2613 - NH3 [mM]
+ZHAW2025-CW2613;NH3 form. Rate;ZHAW2025-CW2613 - NH3 form. Rate
+ZHAW2025-CW2613;NH3 form. Rate.1;ZHAW2025-CW2613 - NH3 form. Rate.1
+ZHAW2025-CW2613;O2 flow [mL/min];ZHAW2025-CW2613 - O2 flow [mL/min]
+ZHAW2025-CW2613;OD [-];ZHAW2025-CW2613 - OD [-]
+ZHAW2025-CW2613;OD dilution;ZHAW2025-CW2613 - OD dilution
+ZHAW2025-CW2613;OD measure;ZHAW2025-CW2613 - OD measure
+ZHAW2025-CW2613;OD pred;ZHAW2025-CW2613 - OD pred
+ZHAW2025-CW2613;Off-gas CO2%;ZHAW2025-CW2613 - Off-gas CO2%
+ZHAW2025-CW2613;Off-gas O2%;ZHAW2025-CW2613 - Off-gas O2%
+ZHAW2025-CW2613;Osm [mOsm/kg];ZHAW2025-CW2613 - Osm [mOsm/kg]
+ZHAW2025-CW2613;Peak diameter [µm];ZHAW2025-CW2613 - Peak diameter [µm]
+ZHAW2025-CW2613;Phase;ZHAW2025-CW2613 - Phase
+ZHAW2025-CW2613;Sampling events;ZHAW2025-CW2613 - Sampling events
+ZHAW2025-CW2613;Stir speed [rpm];ZHAW2025-CW2613 - Stir speed [rpm]
+ZHAW2025-CW2613;Temperature [°C];ZHAW2025-CW2613 - Temperature [°C]
+ZHAW2025-CW2613;Total gas flow [mL/min];ZHAW2025-CW2613 - Total gas flow [mL/min]
+ZHAW2025-CW2613;Value Condition 1;ZHAW2025-CW2613 - Value Condition 1
+ZHAW2025-CW2613;Value Condition 2;ZHAW2025-CW2613 - Value Condition 2
+ZHAW2025-CW2613;Volume [mL];ZHAW2025-CW2613 - Volume [mL]
+ZHAW2025-CW2613;pH;ZHAW2025-CW2613 - pH
+ZHAW2025-CW2613;td;ZHAW2025-CW2613 - td
+ZHAW2025-CW2613;td.1;ZHAW2025-CW2613 - td.1
+ZHAW2025-CW2613;µ (Cellcount);ZHAW2025-CW2613 - µ (Cellcount)
+ZHAW2025-CW2613;µ (OD);ZHAW2025-CW2613 - µ (OD)
+ZHAW2025-CW2614;ACE form. Rate;ZHAW2025-CW2614 - ACE form. Rate
+ZHAW2025-CW2614;ACE form. Rate.1;ZHAW2025-CW2614 - ACE form. Rate.1
+ZHAW2025-CW2614;Acetate [mg/L];ZHAW2025-CW2614 - Acetate [mg/L]
+ZHAW2025-CW2614;Acid flow rate [mL/h];ZHAW2025-CW2614 - Acid flow rate [mL/h]
+ZHAW2025-CW2614;Acid volume pumped [mL];ZHAW2025-CW2614 - Acid volume pumped [mL]
+ZHAW2025-CW2614;Air (headspace) flow;ZHAW2025-CW2614 - Air (headspace) flow
+ZHAW2025-CW2614;Air flow [mL/min];ZHAW2025-CW2614 - Air flow [mL/min]
+ZHAW2025-CW2614;Antifoam flow rate [mL/h];ZHAW2025-CW2614 - Antifoam flow rate [mL/h]
+ZHAW2025-CW2614;Antifoam volume pumped [mL];ZHAW2025-CW2614 - Antifoam volume pumped [mL]
+ZHAW2025-CW2614;Base flow rate [mL/h];ZHAW2025-CW2614 - Base flow rate [mL/h]
+ZHAW2025-CW2614;Base volume pumped [mL];ZHAW2025-CW2614 - Base volume pumped [mL]
+ZHAW2025-CW2614;Bioreactor pressure reading;ZHAW2025-CW2614 - Bioreactor pressure reading
+ZHAW2025-CW2614;CC measured;ZHAW2025-CW2614 - CC measured
+ZHAW2025-CW2614;CC pred;ZHAW2025-CW2614 - CC pred
+ZHAW2025-CW2614;CO2 flow [mL/min];ZHAW2025-CW2614 - CO2 flow [mL/min]
+ZHAW2025-CW2614;Cellcount [Cells/mL];ZHAW2025-CW2614 - Cellcount [Cells/mL]
+ZHAW2025-CW2614;Comments;ZHAW2025-CW2614 - Comments
+ZHAW2025-CW2614;Condition 1;ZHAW2025-CW2614 - Condition 1
+ZHAW2025-CW2614;Condition 2;ZHAW2025-CW2614 - Condition 2
+ZHAW2025-CW2614;DO [%];ZHAW2025-CW2614 - DO [%]
+ZHAW2025-CW2614;Date/time;ZHAW2025-CW2614 - Date/time
+ZHAW2025-CW2614;Dilution CC;ZHAW2025-CW2614 - Dilution CC
+ZHAW2025-CW2614;Feed#1 flow rate [mL/h];ZHAW2025-CW2614 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW2614;Feed#1 volume pumped [mL];ZHAW2025-CW2614 - Feed#1 volume pumped [mL]
+ZHAW2025-CW2614;Feed#2 flow rate [mL/h];ZHAW2025-CW2614 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW2614;Feed#2 volume pumped [mL];ZHAW2025-CW2614 - Feed#2 volume pumped [mL]
+ZHAW2025-CW2614;Foam sensor;ZHAW2025-CW2614 - Foam sensor
+ZHAW2025-CW2614;Glc feeded;ZHAW2025-CW2614 - Glc feeded
+ZHAW2025-CW2614;Glc uptake rate;ZHAW2025-CW2614 - Glc uptake rate
+ZHAW2025-CW2614;Glc uptake rate.1;ZHAW2025-CW2614 - Glc uptake rate.1
+ZHAW2025-CW2614;Glucose [g/L];ZHAW2025-CW2614 - Glucose [g/L]
+ZHAW2025-CW2614;IgG [mg/L];ZHAW2025-CW2614 - IgG [mg/L]
+ZHAW2025-CW2614;IgG/OD;ZHAW2025-CW2614 - IgG/OD
+ZHAW2025-CW2614;Inlet CO2%;ZHAW2025-CW2614 - Inlet CO2%
+ZHAW2025-CW2614;Inlet O2%;ZHAW2025-CW2614 - Inlet O2%
+ZHAW2025-CW2614;Mean diameter [µm];ZHAW2025-CW2614 - Mean diameter [µm]
+ZHAW2025-CW2614;NH3 [mM];ZHAW2025-CW2614 - NH3 [mM]
+ZHAW2025-CW2614;NH3 form. Rate;ZHAW2025-CW2614 - NH3 form. Rate
+ZHAW2025-CW2614;NH3 form. Rate.1;ZHAW2025-CW2614 - NH3 form. Rate.1
+ZHAW2025-CW2614;O2 flow [mL/min];ZHAW2025-CW2614 - O2 flow [mL/min]
+ZHAW2025-CW2614;OD [-];ZHAW2025-CW2614 - OD [-]
+ZHAW2025-CW2614;OD dilution;ZHAW2025-CW2614 - OD dilution
+ZHAW2025-CW2614;OD measure;ZHAW2025-CW2614 - OD measure
+ZHAW2025-CW2614;OD pred;ZHAW2025-CW2614 - OD pred
+ZHAW2025-CW2614;Off-gas CO2%;ZHAW2025-CW2614 - Off-gas CO2%
+ZHAW2025-CW2614;Off-gas O2%;ZHAW2025-CW2614 - Off-gas O2%
+ZHAW2025-CW2614;Osm [mOsm/kg];ZHAW2025-CW2614 - Osm [mOsm/kg]
+ZHAW2025-CW2614;Peak diameter [µm];ZHAW2025-CW2614 - Peak diameter [µm]
+ZHAW2025-CW2614;Phase;ZHAW2025-CW2614 - Phase
+ZHAW2025-CW2614;Sampling events;ZHAW2025-CW2614 - Sampling events
+ZHAW2025-CW2614;Stir speed [rpm];ZHAW2025-CW2614 - Stir speed [rpm]
+ZHAW2025-CW2614;Temperature [°C];ZHAW2025-CW2614 - Temperature [°C]
+ZHAW2025-CW2614;Total gas flow [mL/min];ZHAW2025-CW2614 - Total gas flow [mL/min]
+ZHAW2025-CW2614;Value Condition 1;ZHAW2025-CW2614 - Value Condition 1
+ZHAW2025-CW2614;Value Condition 2;ZHAW2025-CW2614 - Value Condition 2
+ZHAW2025-CW2614;Volume [mL];ZHAW2025-CW2614 - Volume [mL]
+ZHAW2025-CW2614;pH;ZHAW2025-CW2614 - pH
+ZHAW2025-CW2614;td;ZHAW2025-CW2614 - td
+ZHAW2025-CW2614;td.1;ZHAW2025-CW2614 - td.1
+ZHAW2025-CW2614;µ (Cellcount);ZHAW2025-CW2614 - µ (Cellcount)
+ZHAW2025-CW2614;µ (OD);ZHAW2025-CW2614 - µ (OD)
+ZHAW2025-CW2801;AF pump [%];ZHAW2025-CW2801 - AF pump [%]
+ZHAW2025-CW2801;AF vol. pumped [-];ZHAW2025-CW2801 - AF vol. pumped [-]
+ZHAW2025-CW2801;Acetate [mg/L];ZHAW2025-CW2801 - Acetate [mg/L]
+ZHAW2025-CW2801;Acid pump [%];ZHAW2025-CW2801 - Acid pump [%]
+ZHAW2025-CW2801;Acid vol. pumped [-];ZHAW2025-CW2801 - Acid vol. pumped [-]
+ZHAW2025-CW2801;AirFlow [ml/min];ZHAW2025-CW2801 - AirFlow [ml/min]
+ZHAW2025-CW2801;AirHeadspace [ml/min];ZHAW2025-CW2801 - AirHeadspace [ml/min]
+ZHAW2025-CW2801;AnalogIO1 [%];ZHAW2025-CW2801 - AnalogIO1 [%]
+ZHAW2025-CW2801;AnalogIO2 [%];ZHAW2025-CW2801 - AnalogIO2 [%]
+ZHAW2025-CW2801;Balance [g];ZHAW2025-CW2801 - Balance [g]
+ZHAW2025-CW2801;Base pump [%];ZHAW2025-CW2801 - Base pump [%]
+ZHAW2025-CW2801;Base vol. pumped [-];ZHAW2025-CW2801 - Base vol. pumped [-]
+ZHAW2025-CW2801;Batch Time (since inoc.) [sec];ZHAW2025-CW2801 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2801;Batch Time [sec];ZHAW2025-CW2801 - Batch Time [sec]
+ZHAW2025-CW2801;CC measured;ZHAW2025-CW2801 - CC measured
+ZHAW2025-CW2801;CC pred;ZHAW2025-CW2801 - CC pred
+ZHAW2025-CW2801;CO2Flow [ml/min];ZHAW2025-CW2801 - CO2Flow [ml/min]
+ZHAW2025-CW2801;Cellcount [Cells/mL];ZHAW2025-CW2801 - Cellcount [Cells/mL]
+ZHAW2025-CW2801;Date Local Time;ZHAW2025-CW2801 - Date Local Time
+ZHAW2025-CW2801;Date/time;ZHAW2025-CW2801 - Date/time
+ZHAW2025-CW2801;Dilution CC;ZHAW2025-CW2801 - Dilution CC
+ZHAW2025-CW2801;Feed pump [%];ZHAW2025-CW2801 - Feed pump [%]
+ZHAW2025-CW2801;Feed vol. pumped [-];ZHAW2025-CW2801 - Feed vol. pumped [-]
+ZHAW2025-CW2801;Foam [-];ZHAW2025-CW2801 - Foam [-]
+ZHAW2025-CW2801;GasMix;ZHAW2025-CW2801 - GasMix
+ZHAW2025-CW2801;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2801 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2801;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2801 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2801;Glucose [g/L];ZHAW2025-CW2801 - Glucose [g/L]
+ZHAW2025-CW2801;IgG [mg/L];ZHAW2025-CW2801 - IgG [mg/L]
+ZHAW2025-CW2801;Mean diameter [µm];ZHAW2025-CW2801 - Mean diameter [µm]
+ZHAW2025-CW2801;N2Flow [ml/min];ZHAW2025-CW2801 - N2Flow [ml/min]
+ZHAW2025-CW2801;NH3 [mM];ZHAW2025-CW2801 - NH3 [mM]
+ZHAW2025-CW2801;O2Flow [ml/min];ZHAW2025-CW2801 - O2Flow [ml/min]
+ZHAW2025-CW2801;OD [-];ZHAW2025-CW2801 - OD [-]
+ZHAW2025-CW2801;OD dilution;ZHAW2025-CW2801 - OD dilution
+ZHAW2025-CW2801;OD measure;ZHAW2025-CW2801 - OD measure
+ZHAW2025-CW2801;OD pred;ZHAW2025-CW2801 - OD pred
+ZHAW2025-CW2801;OD_calibrated;ZHAW2025-CW2801 - OD_calibrated
+ZHAW2025-CW2801;Osm [mOsm/kg];ZHAW2025-CW2801 - Osm [mOsm/kg]
+ZHAW2025-CW2801;Peak diameter [µm];ZHAW2025-CW2801 - Peak diameter [µm]
+ZHAW2025-CW2801;Phase;ZHAW2025-CW2801 - Phase
+ZHAW2025-CW2801;Phase Time [sec];ZHAW2025-CW2801 - Phase Time [sec]
+ZHAW2025-CW2801;Stirrer [1/min];ZHAW2025-CW2801 - Stirrer [1/min]
+ZHAW2025-CW2801;Temperature [°C];ZHAW2025-CW2801 - Temperature [°C]
+ZHAW2025-CW2801;TotalFlow [ml/min];ZHAW2025-CW2801 - TotalFlow [ml/min]
+ZHAW2025-CW2801;Turbidity [-];ZHAW2025-CW2801 - Turbidity [-]
+ZHAW2025-CW2801;pH [-];ZHAW2025-CW2801 - pH [-]
+ZHAW2025-CW2801;pO2 [%];ZHAW2025-CW2801 - pO2 [%]
+ZHAW2025-CW2801;td;ZHAW2025-CW2801 - td
+ZHAW2025-CW2801;td.1;ZHAW2025-CW2801 - td.1
+ZHAW2025-CW2801;turbidity_AU;ZHAW2025-CW2801 - turbidity_AU
+ZHAW2025-CW2801;µ (Cellcount);ZHAW2025-CW2801 - µ (Cellcount)
+ZHAW2025-CW2801;µ (OD);ZHAW2025-CW2801 - µ (OD)
+ZHAW2025-CW2802;AF pump [%];ZHAW2025-CW2802 - AF pump [%]
+ZHAW2025-CW2802;AF vol. pumped [-];ZHAW2025-CW2802 - AF vol. pumped [-]
+ZHAW2025-CW2802;Acetate [mg/L];ZHAW2025-CW2802 - Acetate [mg/L]
+ZHAW2025-CW2802;Acid pump [%];ZHAW2025-CW2802 - Acid pump [%]
+ZHAW2025-CW2802;Acid vol. pumped [-];ZHAW2025-CW2802 - Acid vol. pumped [-]
+ZHAW2025-CW2802;AirFlow [ml/min];ZHAW2025-CW2802 - AirFlow [ml/min]
+ZHAW2025-CW2802;AirHeadspace [ml/min];ZHAW2025-CW2802 - AirHeadspace [ml/min]
+ZHAW2025-CW2802;AnalogIO1 [%];ZHAW2025-CW2802 - AnalogIO1 [%]
+ZHAW2025-CW2802;AnalogIO2 [%];ZHAW2025-CW2802 - AnalogIO2 [%]
+ZHAW2025-CW2802;Balance [g];ZHAW2025-CW2802 - Balance [g]
+ZHAW2025-CW2802;Base pump [%];ZHAW2025-CW2802 - Base pump [%]
+ZHAW2025-CW2802;Base vol. pumped [-];ZHAW2025-CW2802 - Base vol. pumped [-]
+ZHAW2025-CW2802;Batch Time (since inoc.) [sec];ZHAW2025-CW2802 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2802;Batch Time [sec];ZHAW2025-CW2802 - Batch Time [sec]
+ZHAW2025-CW2802;CC measured;ZHAW2025-CW2802 - CC measured
+ZHAW2025-CW2802;CC pred;ZHAW2025-CW2802 - CC pred
+ZHAW2025-CW2802;CO2Flow [ml/min];ZHAW2025-CW2802 - CO2Flow [ml/min]
+ZHAW2025-CW2802;Cellcount [Cells/mL];ZHAW2025-CW2802 - Cellcount [Cells/mL]
+ZHAW2025-CW2802;Date Local Time;ZHAW2025-CW2802 - Date Local Time
+ZHAW2025-CW2802;Date/time;ZHAW2025-CW2802 - Date/time
+ZHAW2025-CW2802;Dilution CC;ZHAW2025-CW2802 - Dilution CC
+ZHAW2025-CW2802;Feed pump [%];ZHAW2025-CW2802 - Feed pump [%]
+ZHAW2025-CW2802;Feed vol. pumped [-];ZHAW2025-CW2802 - Feed vol. pumped [-]
+ZHAW2025-CW2802;Foam [-];ZHAW2025-CW2802 - Foam [-]
+ZHAW2025-CW2802;GasMix;ZHAW2025-CW2802 - GasMix
+ZHAW2025-CW2802;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2802 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2802;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2802 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2802;Glucose [g/L];ZHAW2025-CW2802 - Glucose [g/L]
+ZHAW2025-CW2802;IgG [mg/L];ZHAW2025-CW2802 - IgG [mg/L]
+ZHAW2025-CW2802;Mean diameter [µm];ZHAW2025-CW2802 - Mean diameter [µm]
+ZHAW2025-CW2802;N2Flow [ml/min];ZHAW2025-CW2802 - N2Flow [ml/min]
+ZHAW2025-CW2802;NH3 [mM];ZHAW2025-CW2802 - NH3 [mM]
+ZHAW2025-CW2802;O2Flow [ml/min];ZHAW2025-CW2802 - O2Flow [ml/min]
+ZHAW2025-CW2802;OD [-];ZHAW2025-CW2802 - OD [-]
+ZHAW2025-CW2802;OD dilution;ZHAW2025-CW2802 - OD dilution
+ZHAW2025-CW2802;OD measure;ZHAW2025-CW2802 - OD measure
+ZHAW2025-CW2802;OD pred;ZHAW2025-CW2802 - OD pred
+ZHAW2025-CW2802;OD_calibrated;ZHAW2025-CW2802 - OD_calibrated
+ZHAW2025-CW2802;Osm [mOsm/kg];ZHAW2025-CW2802 - Osm [mOsm/kg]
+ZHAW2025-CW2802;Peak diameter [µm];ZHAW2025-CW2802 - Peak diameter [µm]
+ZHAW2025-CW2802;Phase;ZHAW2025-CW2802 - Phase
+ZHAW2025-CW2802;Phase Time [sec];ZHAW2025-CW2802 - Phase Time [sec]
+ZHAW2025-CW2802;Stirrer [1/min];ZHAW2025-CW2802 - Stirrer [1/min]
+ZHAW2025-CW2802;Temperature [°C];ZHAW2025-CW2802 - Temperature [°C]
+ZHAW2025-CW2802;TotalFlow [ml/min];ZHAW2025-CW2802 - TotalFlow [ml/min]
+ZHAW2025-CW2802;Turbidity [-];ZHAW2025-CW2802 - Turbidity [-]
+ZHAW2025-CW2802;pH [-];ZHAW2025-CW2802 - pH [-]
+ZHAW2025-CW2802;pO2 [%];ZHAW2025-CW2802 - pO2 [%]
+ZHAW2025-CW2802;td;ZHAW2025-CW2802 - td
+ZHAW2025-CW2802;td.1;ZHAW2025-CW2802 - td.1
+ZHAW2025-CW2802;turbidity_AU;ZHAW2025-CW2802 - turbidity_AU
+ZHAW2025-CW2802;µ (Cellcount);ZHAW2025-CW2802 - µ (Cellcount)
+ZHAW2025-CW2802;µ (OD);ZHAW2025-CW2802 - µ (OD)
+ZHAW2025-CW2901;AF pump [%];ZHAW2025-CW2901 - AF pump [%]
+ZHAW2025-CW2901;AF vol. pumped [-];ZHAW2025-CW2901 - AF vol. pumped [-]
+ZHAW2025-CW2901;Acetate [mg/L];ZHAW2025-CW2901 - Acetate [mg/L]
+ZHAW2025-CW2901;Acid pump [%];ZHAW2025-CW2901 - Acid pump [%]
+ZHAW2025-CW2901;Acid vol. pumped [-];ZHAW2025-CW2901 - Acid vol. pumped [-]
+ZHAW2025-CW2901;AirFlow [ml/min];ZHAW2025-CW2901 - AirFlow [ml/min]
+ZHAW2025-CW2901;AirHeadspace [ml/min];ZHAW2025-CW2901 - AirHeadspace [ml/min]
+ZHAW2025-CW2901;AnalogIO1 [%];ZHAW2025-CW2901 - AnalogIO1 [%]
+ZHAW2025-CW2901;AnalogIO2 [%];ZHAW2025-CW2901 - AnalogIO2 [%]
+ZHAW2025-CW2901;Balance [g];ZHAW2025-CW2901 - Balance [g]
+ZHAW2025-CW2901;Base pump [%];ZHAW2025-CW2901 - Base pump [%]
+ZHAW2025-CW2901;Base vol. pumped [-];ZHAW2025-CW2901 - Base vol. pumped [-]
+ZHAW2025-CW2901;Batch Time (since inoc.) [sec];ZHAW2025-CW2901 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2901;Batch Time [sec];ZHAW2025-CW2901 - Batch Time [sec]
+ZHAW2025-CW2901;CC measured;ZHAW2025-CW2901 - CC measured
+ZHAW2025-CW2901;CC pred;ZHAW2025-CW2901 - CC pred
+ZHAW2025-CW2901;CO2Flow [ml/min];ZHAW2025-CW2901 - CO2Flow [ml/min]
+ZHAW2025-CW2901;Cellcount [Cells/mL];ZHAW2025-CW2901 - Cellcount [Cells/mL]
+ZHAW2025-CW2901;Date Local Time;ZHAW2025-CW2901 - Date Local Time
+ZHAW2025-CW2901;Date/time;ZHAW2025-CW2901 - Date/time
+ZHAW2025-CW2901;Dilution CC;ZHAW2025-CW2901 - Dilution CC
+ZHAW2025-CW2901;Feed pump [%];ZHAW2025-CW2901 - Feed pump [%]
+ZHAW2025-CW2901;Feed vol. pumped [-];ZHAW2025-CW2901 - Feed vol. pumped [-]
+ZHAW2025-CW2901;Foam [-];ZHAW2025-CW2901 - Foam [-]
+ZHAW2025-CW2901;GasMix;ZHAW2025-CW2901 - GasMix
+ZHAW2025-CW2901;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2901 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2901;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2901 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2901;Glucose [g/L];ZHAW2025-CW2901 - Glucose [g/L]
+ZHAW2025-CW2901;IgG [mg/L];ZHAW2025-CW2901 - IgG [mg/L]
+ZHAW2025-CW2901;Mean diameter [µm];ZHAW2025-CW2901 - Mean diameter [µm]
+ZHAW2025-CW2901;N2Flow [ml/min];ZHAW2025-CW2901 - N2Flow [ml/min]
+ZHAW2025-CW2901;NH3 [mM];ZHAW2025-CW2901 - NH3 [mM]
+ZHAW2025-CW2901;O2Flow [ml/min];ZHAW2025-CW2901 - O2Flow [ml/min]
+ZHAW2025-CW2901;OD [-];ZHAW2025-CW2901 - OD [-]
+ZHAW2025-CW2901;OD dilution;ZHAW2025-CW2901 - OD dilution
+ZHAW2025-CW2901;OD measure;ZHAW2025-CW2901 - OD measure
+ZHAW2025-CW2901;OD pred;ZHAW2025-CW2901 - OD pred
+ZHAW2025-CW2901;OD_calibrated;ZHAW2025-CW2901 - OD_calibrated
+ZHAW2025-CW2901;Osm [mOsm/kg];ZHAW2025-CW2901 - Osm [mOsm/kg]
+ZHAW2025-CW2901;Peak diameter [µm];ZHAW2025-CW2901 - Peak diameter [µm]
+ZHAW2025-CW2901;Phase;ZHAW2025-CW2901 - Phase
+ZHAW2025-CW2901;Phase Time [sec];ZHAW2025-CW2901 - Phase Time [sec]
+ZHAW2025-CW2901;Stirrer [1/min];ZHAW2025-CW2901 - Stirrer [1/min]
+ZHAW2025-CW2901;Temperature [°C];ZHAW2025-CW2901 - Temperature [°C]
+ZHAW2025-CW2901;TotalFlow [ml/min];ZHAW2025-CW2901 - TotalFlow [ml/min]
+ZHAW2025-CW2901;Turbidity [-];ZHAW2025-CW2901 - Turbidity [-]
+ZHAW2025-CW2901;pH [-];ZHAW2025-CW2901 - pH [-]
+ZHAW2025-CW2901;pO2 [%];ZHAW2025-CW2901 - pO2 [%]
+ZHAW2025-CW2901;td;ZHAW2025-CW2901 - td
+ZHAW2025-CW2901;td.1;ZHAW2025-CW2901 - td.1
+ZHAW2025-CW2901;turbidity_AU;ZHAW2025-CW2901 - turbidity_AU
+ZHAW2025-CW2901;µ (Cellcount);ZHAW2025-CW2901 - µ (Cellcount)
+ZHAW2025-CW2901;µ (OD);ZHAW2025-CW2901 - µ (OD)
+ZHAW2025-CW2902;AF pump [%];ZHAW2025-CW2902 - AF pump [%]
+ZHAW2025-CW2902;AF vol. pumped [-];ZHAW2025-CW2902 - AF vol. pumped [-]
+ZHAW2025-CW2902;Acetate [mg/L];ZHAW2025-CW2902 - Acetate [mg/L]
+ZHAW2025-CW2902;Acid pump [%];ZHAW2025-CW2902 - Acid pump [%]
+ZHAW2025-CW2902;Acid vol. pumped [-];ZHAW2025-CW2902 - Acid vol. pumped [-]
+ZHAW2025-CW2902;AirFlow [ml/min];ZHAW2025-CW2902 - AirFlow [ml/min]
+ZHAW2025-CW2902;AirHeadspace [ml/min];ZHAW2025-CW2902 - AirHeadspace [ml/min]
+ZHAW2025-CW2902;AnalogIO1 [%];ZHAW2025-CW2902 - AnalogIO1 [%]
+ZHAW2025-CW2902;AnalogIO2 [%];ZHAW2025-CW2902 - AnalogIO2 [%]
+ZHAW2025-CW2902;Balance [g];ZHAW2025-CW2902 - Balance [g]
+ZHAW2025-CW2902;Base pump [%];ZHAW2025-CW2902 - Base pump [%]
+ZHAW2025-CW2902;Base vol. pumped [-];ZHAW2025-CW2902 - Base vol. pumped [-]
+ZHAW2025-CW2902;Batch Time (since inoc.) [sec];ZHAW2025-CW2902 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW2902;Batch Time [sec];ZHAW2025-CW2902 - Batch Time [sec]
+ZHAW2025-CW2902;CC measured;ZHAW2025-CW2902 - CC measured
+ZHAW2025-CW2902;CC pred;ZHAW2025-CW2902 - CC pred
+ZHAW2025-CW2902;CO2Flow [ml/min];ZHAW2025-CW2902 - CO2Flow [ml/min]
+ZHAW2025-CW2902;Cellcount [Cells/mL];ZHAW2025-CW2902 - Cellcount [Cells/mL]
+ZHAW2025-CW2902;Date Local Time;ZHAW2025-CW2902 - Date Local Time
+ZHAW2025-CW2902;Date/time;ZHAW2025-CW2902 - Date/time
+ZHAW2025-CW2902;Dilution CC;ZHAW2025-CW2902 - Dilution CC
+ZHAW2025-CW2902;Feed pump [%];ZHAW2025-CW2902 - Feed pump [%]
+ZHAW2025-CW2902;Feed vol. pumped [-];ZHAW2025-CW2902 - Feed vol. pumped [-]
+ZHAW2025-CW2902;Foam [-];ZHAW2025-CW2902 - Foam [-]
+ZHAW2025-CW2902;GasMix;ZHAW2025-CW2902 - GasMix
+ZHAW2025-CW2902;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2902 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW2902;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2902 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW2902;Glucose [g/L];ZHAW2025-CW2902 - Glucose [g/L]
+ZHAW2025-CW2902;IgG [mg/L];ZHAW2025-CW2902 - IgG [mg/L]
+ZHAW2025-CW2902;Mean diameter [µm];ZHAW2025-CW2902 - Mean diameter [µm]
+ZHAW2025-CW2902;N2Flow [ml/min];ZHAW2025-CW2902 - N2Flow [ml/min]
+ZHAW2025-CW2902;NH3 [mM];ZHAW2025-CW2902 - NH3 [mM]
+ZHAW2025-CW2902;O2Flow [ml/min];ZHAW2025-CW2902 - O2Flow [ml/min]
+ZHAW2025-CW2902;OD [-];ZHAW2025-CW2902 - OD [-]
+ZHAW2025-CW2902;OD dilution;ZHAW2025-CW2902 - OD dilution
+ZHAW2025-CW2902;OD measure;ZHAW2025-CW2902 - OD measure
+ZHAW2025-CW2902;OD pred;ZHAW2025-CW2902 - OD pred
+ZHAW2025-CW2902;OD_calibrated;ZHAW2025-CW2902 - OD_calibrated
+ZHAW2025-CW2902;Osm [mOsm/kg];ZHAW2025-CW2902 - Osm [mOsm/kg]
+ZHAW2025-CW2902;Peak diameter [µm];ZHAW2025-CW2902 - Peak diameter [µm]
+ZHAW2025-CW2902;Phase;ZHAW2025-CW2902 - Phase
+ZHAW2025-CW2902;Phase Time [sec];ZHAW2025-CW2902 - Phase Time [sec]
+ZHAW2025-CW2902;Stirrer [1/min];ZHAW2025-CW2902 - Stirrer [1/min]
+ZHAW2025-CW2902;Temperature [°C];ZHAW2025-CW2902 - Temperature [°C]
+ZHAW2025-CW2902;TotalFlow [ml/min];ZHAW2025-CW2902 - TotalFlow [ml/min]
+ZHAW2025-CW2902;Turbidity [-];ZHAW2025-CW2902 - Turbidity [-]
+ZHAW2025-CW2902;pH [-];ZHAW2025-CW2902 - pH [-]
+ZHAW2025-CW2902;pO2 [%];ZHAW2025-CW2902 - pO2 [%]
+ZHAW2025-CW2902;td;ZHAW2025-CW2902 - td
+ZHAW2025-CW2902;td.1;ZHAW2025-CW2902 - td.1
+ZHAW2025-CW2902;turbidity_AU;ZHAW2025-CW2902 - turbidity_AU
+ZHAW2025-CW2902;µ (Cellcount);ZHAW2025-CW2902 - µ (Cellcount)
+ZHAW2025-CW2902;µ (OD);ZHAW2025-CW2902 - µ (OD)
+ZHAW2025-CW3001;Acid flow rate [mL/h];ZHAW2025-CW3001 - Acid flow rate [mL/h]
+ZHAW2025-CW3001;Acid volume pumped [mL];ZHAW2025-CW3001 - Acid volume pumped [mL]
+ZHAW2025-CW3001;Air flow [mL/min];ZHAW2025-CW3001 - Air flow [mL/min]
+ZHAW2025-CW3001;Antifoam flow rate [mL/h];ZHAW2025-CW3001 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3001;Antifoam volume pumped [mL];ZHAW2025-CW3001 - Antifoam volume pumped [mL]
+ZHAW2025-CW3001;Base flow rate [mL/h];ZHAW2025-CW3001 - Base flow rate [mL/h]
+ZHAW2025-CW3001;Base volume pumped [mL];ZHAW2025-CW3001 - Base volume pumped [mL]
+ZHAW2025-CW3001;Bioreactor pressure reading;ZHAW2025-CW3001 - Bioreactor pressure reading
+ZHAW2025-CW3001;CO2 flow [mL/min];ZHAW2025-CW3001 - CO2 flow [mL/min]
+ZHAW2025-CW3001;DO [%];ZHAW2025-CW3001 - DO [%]
+ZHAW2025-CW3001;Feed#1 flow rate [mL/h];ZHAW2025-CW3001 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3001;Feed#1 volume pumped [mL];ZHAW2025-CW3001 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3001;Feed#2 flow rate [mL/h];ZHAW2025-CW3001 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3001;Feed#2 volume pumped [mL];ZHAW2025-CW3001 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3001;Foam sensor;ZHAW2025-CW3001 - Foam sensor
+ZHAW2025-CW3001;Inlet CO2%;ZHAW2025-CW3001 - Inlet CO2%
+ZHAW2025-CW3001;Inlet O2%;ZHAW2025-CW3001 - Inlet O2%
+ZHAW2025-CW3001;O2 flow [mL/min];ZHAW2025-CW3001 - O2 flow [mL/min]
+ZHAW2025-CW3001;Off-gas CO2%;ZHAW2025-CW3001 - Off-gas CO2%
+ZHAW2025-CW3001;Off-gas O2%;ZHAW2025-CW3001 - Off-gas O2%
+ZHAW2025-CW3001;Phase;ZHAW2025-CW3001 - Phase
+ZHAW2025-CW3001;Sampling events;ZHAW2025-CW3001 - Sampling events
+ZHAW2025-CW3001;Stir speed [rpm];ZHAW2025-CW3001 - Stir speed [rpm]
+ZHAW2025-CW3001;Temperature [°C];ZHAW2025-CW3001 - Temperature [°C]
+ZHAW2025-CW3001;Total gas flow [mL/min];ZHAW2025-CW3001 - Total gas flow [mL/min]
+ZHAW2025-CW3001;Volume [mL];ZHAW2025-CW3001 - Volume [mL]
+ZHAW2025-CW3001;pH;ZHAW2025-CW3001 - pH
+ZHAW2025-CW3002;Acid flow rate [mL/h];ZHAW2025-CW3002 - Acid flow rate [mL/h]
+ZHAW2025-CW3002;Acid volume pumped [mL];ZHAW2025-CW3002 - Acid volume pumped [mL]
+ZHAW2025-CW3002;Air flow [mL/min];ZHAW2025-CW3002 - Air flow [mL/min]
+ZHAW2025-CW3002;Antifoam flow rate [mL/h];ZHAW2025-CW3002 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3002;Antifoam volume pumped [mL];ZHAW2025-CW3002 - Antifoam volume pumped [mL]
+ZHAW2025-CW3002;Base flow rate [mL/h];ZHAW2025-CW3002 - Base flow rate [mL/h]
+ZHAW2025-CW3002;Base volume pumped [mL];ZHAW2025-CW3002 - Base volume pumped [mL]
+ZHAW2025-CW3002;Bioreactor pressure reading;ZHAW2025-CW3002 - Bioreactor pressure reading
+ZHAW2025-CW3002;CO2 flow [mL/min];ZHAW2025-CW3002 - CO2 flow [mL/min]
+ZHAW2025-CW3002;DO [%];ZHAW2025-CW3002 - DO [%]
+ZHAW2025-CW3002;Feed#1 flow rate [mL/h];ZHAW2025-CW3002 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3002;Feed#1 volume pumped [mL];ZHAW2025-CW3002 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3002;Feed#2 flow rate [mL/h];ZHAW2025-CW3002 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3002;Feed#2 volume pumped [mL];ZHAW2025-CW3002 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3002;Foam sensor;ZHAW2025-CW3002 - Foam sensor
+ZHAW2025-CW3002;Inlet CO2%;ZHAW2025-CW3002 - Inlet CO2%
+ZHAW2025-CW3002;Inlet O2%;ZHAW2025-CW3002 - Inlet O2%
+ZHAW2025-CW3002;O2 flow [mL/min];ZHAW2025-CW3002 - O2 flow [mL/min]
+ZHAW2025-CW3002;Off-gas CO2%;ZHAW2025-CW3002 - Off-gas CO2%
+ZHAW2025-CW3002;Off-gas O2%;ZHAW2025-CW3002 - Off-gas O2%
+ZHAW2025-CW3002;Phase;ZHAW2025-CW3002 - Phase
+ZHAW2025-CW3002;Sampling events;ZHAW2025-CW3002 - Sampling events
+ZHAW2025-CW3002;Stir speed [rpm];ZHAW2025-CW3002 - Stir speed [rpm]
+ZHAW2025-CW3002;Temperature [°C];ZHAW2025-CW3002 - Temperature [°C]
+ZHAW2025-CW3002;Total gas flow [mL/min];ZHAW2025-CW3002 - Total gas flow [mL/min]
+ZHAW2025-CW3002;Volume [mL];ZHAW2025-CW3002 - Volume [mL]
+ZHAW2025-CW3002;pH;ZHAW2025-CW3002 - pH
+ZHAW2025-CW3003;ACE form. Rate;ZHAW2025-CW3003 - ACE form. Rate
+ZHAW2025-CW3003;ACE form. Rate.1;ZHAW2025-CW3003 - ACE form. Rate.1
+ZHAW2025-CW3003;Acetate [mg/L];ZHAW2025-CW3003 - Acetate [mg/L]
+ZHAW2025-CW3003;Acid flow rate [mL/h];ZHAW2025-CW3003 - Acid flow rate [mL/h]
+ZHAW2025-CW3003;Acid volume pumped [mL];ZHAW2025-CW3003 - Acid volume pumped [mL]
+ZHAW2025-CW3003;Air flow [mL/min];ZHAW2025-CW3003 - Air flow [mL/min]
+ZHAW2025-CW3003;Amphasys [cells/mL];ZHAW2025-CW3003 - Amphasys [cells/mL]
+ZHAW2025-CW3003;Antifoam flow rate [mL/h];ZHAW2025-CW3003 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3003;Antifoam volume pumped [mL];ZHAW2025-CW3003 - Antifoam volume pumped [mL]
+ZHAW2025-CW3003;Base flow rate [mL/h];ZHAW2025-CW3003 - Base flow rate [mL/h]
+ZHAW2025-CW3003;Base volume pumped [mL];ZHAW2025-CW3003 - Base volume pumped [mL]
+ZHAW2025-CW3003;Bioreactor pressure reading;ZHAW2025-CW3003 - Bioreactor pressure reading
+ZHAW2025-CW3003;CC measured;ZHAW2025-CW3003 - CC measured
+ZHAW2025-CW3003;CC pred;ZHAW2025-CW3003 - CC pred
+ZHAW2025-CW3003;CO2 flow [mL/min];ZHAW2025-CW3003 - CO2 flow [mL/min]
+ZHAW2025-CW3003;Cellcount [cells/mL];ZHAW2025-CW3003 - Cellcount [cells/mL]
+ZHAW2025-CW3003;Comments;ZHAW2025-CW3003 - Comments
+ZHAW2025-CW3003;Condition 1;ZHAW2025-CW3003 - Condition 1
+ZHAW2025-CW3003;Condition 2;ZHAW2025-CW3003 - Condition 2
+ZHAW2025-CW3003;DO [%];ZHAW2025-CW3003 - DO [%]
+ZHAW2025-CW3003;Date/time;ZHAW2025-CW3003 - Date/time
+ZHAW2025-CW3003;Dilution CC;ZHAW2025-CW3003 - Dilution CC
+ZHAW2025-CW3003;Feed#1 flow rate [mL/h];ZHAW2025-CW3003 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3003;Feed#1 volume pumped [mL];ZHAW2025-CW3003 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3003;Feed#2 flow rate [mL/h];ZHAW2025-CW3003 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3003;Feed#2 volume pumped [mL];ZHAW2025-CW3003 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3003;Foam sensor;ZHAW2025-CW3003 - Foam sensor
+ZHAW2025-CW3003;Glc feeded;ZHAW2025-CW3003 - Glc feeded
+ZHAW2025-CW3003;Glc uptake rate;ZHAW2025-CW3003 - Glc uptake rate
+ZHAW2025-CW3003;Glc uptake rate.1;ZHAW2025-CW3003 - Glc uptake rate.1
+ZHAW2025-CW3003;Glucose [g/L];ZHAW2025-CW3003 - Glucose [g/L]
+ZHAW2025-CW3003;IgG [mg/L];ZHAW2025-CW3003 - IgG [mg/L]
+ZHAW2025-CW3003;IgG/OD;ZHAW2025-CW3003 - IgG/OD
+ZHAW2025-CW3003;Inlet CO2%;ZHAW2025-CW3003 - Inlet CO2%
+ZHAW2025-CW3003;Inlet O2%;ZHAW2025-CW3003 - Inlet O2%
+ZHAW2025-CW3003;Mean diameter [µm];ZHAW2025-CW3003 - Mean diameter [µm]
+ZHAW2025-CW3003;NH3 [mM];ZHAW2025-CW3003 - NH3 [mM]
+ZHAW2025-CW3003;NH3 form. Rate;ZHAW2025-CW3003 - NH3 form. Rate
+ZHAW2025-CW3003;NH3 form. Rate.1;ZHAW2025-CW3003 - NH3 form. Rate.1
+ZHAW2025-CW3003;O2 flow [mL/min];ZHAW2025-CW3003 - O2 flow [mL/min]
+ZHAW2025-CW3003;OD [-];ZHAW2025-CW3003 - OD [-]
+ZHAW2025-CW3003;OD dilution;ZHAW2025-CW3003 - OD dilution
+ZHAW2025-CW3003;OD measure;ZHAW2025-CW3003 - OD measure
+ZHAW2025-CW3003;OD pred;ZHAW2025-CW3003 - OD pred
+ZHAW2025-CW3003;Off-gas CO2%;ZHAW2025-CW3003 - Off-gas CO2%
+ZHAW2025-CW3003;Off-gas O2%;ZHAW2025-CW3003 - Off-gas O2%
+ZHAW2025-CW3003;Osm [mOsm/kg];ZHAW2025-CW3003 - Osm [mOsm/kg]
+ZHAW2025-CW3003;Peak diameter [µm];ZHAW2025-CW3003 - Peak diameter [µm]
+ZHAW2025-CW3003;Phase;ZHAW2025-CW3003 - Phase
+ZHAW2025-CW3003;Sampling events;ZHAW2025-CW3003 - Sampling events
+ZHAW2025-CW3003;Stir speed [rpm];ZHAW2025-CW3003 - Stir speed [rpm]
+ZHAW2025-CW3003;Temperature [°C];ZHAW2025-CW3003 - Temperature [°C]
+ZHAW2025-CW3003;Total gas flow [mL/min];ZHAW2025-CW3003 - Total gas flow [mL/min]
+ZHAW2025-CW3003;Value Condition 1;ZHAW2025-CW3003 - Value Condition 1
+ZHAW2025-CW3003;Value Condition 2;ZHAW2025-CW3003 - Value Condition 2
+ZHAW2025-CW3003;Volume [mL];ZHAW2025-CW3003 - Volume [mL]
+ZHAW2025-CW3003;pH;ZHAW2025-CW3003 - pH
+ZHAW2025-CW3003;td;ZHAW2025-CW3003 - td
+ZHAW2025-CW3003;td.1;ZHAW2025-CW3003 - td.1
+ZHAW2025-CW3003;µ (Cellcount);ZHAW2025-CW3003 - µ (Cellcount)
+ZHAW2025-CW3003;µ (OD);ZHAW2025-CW3003 - µ (OD)
+ZHAW2025-CW3204;ACE form. Rate;ZHAW2025-CW3204 - ACE form. Rate
+ZHAW2025-CW3204;ACE form. Rate.1;ZHAW2025-CW3204 - ACE form. Rate.1
+ZHAW2025-CW3204;Acetate [mg/L];ZHAW2025-CW3204 - Acetate [mg/L]
+ZHAW2025-CW3204;Acid flow rate [mL/h];ZHAW2025-CW3204 - Acid flow rate [mL/h]
+ZHAW2025-CW3204;Acid volume pumped [mL];ZHAW2025-CW3204 - Acid volume pumped [mL]
+ZHAW2025-CW3204;Air (headspace) flow;ZHAW2025-CW3204 - Air (headspace) flow
+ZHAW2025-CW3204;Air flow [mL/min];ZHAW2025-CW3204 - Air flow [mL/min]
+ZHAW2025-CW3204;Antifoam flow rate [mL/h];ZHAW2025-CW3204 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3204;Antifoam volume pumped [mL];ZHAW2025-CW3204 - Antifoam volume pumped [mL]
+ZHAW2025-CW3204;Base flow rate [mL/h];ZHAW2025-CW3204 - Base flow rate [mL/h]
+ZHAW2025-CW3204;Base volume pumped [mL];ZHAW2025-CW3204 - Base volume pumped [mL]
+ZHAW2025-CW3204;Bioreactor pressure reading;ZHAW2025-CW3204 - Bioreactor pressure reading
+ZHAW2025-CW3204;CC measured;ZHAW2025-CW3204 - CC measured
+ZHAW2025-CW3204;CC pred;ZHAW2025-CW3204 - CC pred
+ZHAW2025-CW3204;CO2 flow [mL/min];ZHAW2025-CW3204 - CO2 flow [mL/min]
+ZHAW2025-CW3204;Casy [cells/mL];ZHAW2025-CW3204 - Casy [cells/mL]
+ZHAW2025-CW3204;Cellcount [cells/mL];ZHAW2025-CW3204 - Cellcount [cells/mL]
+ZHAW2025-CW3204;Comments;ZHAW2025-CW3204 - Comments
+ZHAW2025-CW3204;Condition 1;ZHAW2025-CW3204 - Condition 1
+ZHAW2025-CW3204;Condition 2;ZHAW2025-CW3204 - Condition 2
+ZHAW2025-CW3204;DO [%];ZHAW2025-CW3204 - DO [%]
+ZHAW2025-CW3204;Dilution CC;ZHAW2025-CW3204 - Dilution CC
+ZHAW2025-CW3204;F1 Median A;ZHAW2025-CW3204 - F1 Median A
+ZHAW2025-CW3204;Feed#1 flow rate [mL/h];ZHAW2025-CW3204 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3204;Feed#1 volume pumped [mL];ZHAW2025-CW3204 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3204;Feed#2 flow rate [mL/h];ZHAW2025-CW3204 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3204;Feed#2 volume pumped [mL];ZHAW2025-CW3204 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3204;Glc feeded;ZHAW2025-CW3204 - Glc feeded
+ZHAW2025-CW3204;Glc uptake rate;ZHAW2025-CW3204 - Glc uptake rate
+ZHAW2025-CW3204;Glc uptake rate.1;ZHAW2025-CW3204 - Glc uptake rate.1
+ZHAW2025-CW3204;Glucose [g/L];ZHAW2025-CW3204 - Glucose [g/L]
+ZHAW2025-CW3204;IgG [mg/L];ZHAW2025-CW3204 - IgG [mg/L]
+ZHAW2025-CW3204;IgG/OD;ZHAW2025-CW3204 - IgG/OD
+ZHAW2025-CW3204;Inlet CO2%;ZHAW2025-CW3204 - Inlet CO2%
+ZHAW2025-CW3204;Inlet O2%;ZHAW2025-CW3204 - Inlet O2%
+ZHAW2025-CW3204;Mean diameter [µm];ZHAW2025-CW3204 - Mean diameter [µm]
+ZHAW2025-CW3204;NH3 [mM];ZHAW2025-CW3204 - NH3 [mM]
+ZHAW2025-CW3204;NH3 form. Rate;ZHAW2025-CW3204 - NH3 form. Rate
+ZHAW2025-CW3204;NH3 form. Rate.1;ZHAW2025-CW3204 - NH3 form. Rate.1
+ZHAW2025-CW3204;O2 flow [mL/min];ZHAW2025-CW3204 - O2 flow [mL/min]
+ZHAW2025-CW3204;OD [-];ZHAW2025-CW3204 - OD [-]
+ZHAW2025-CW3204;OD dilution;ZHAW2025-CW3204 - OD dilution
+ZHAW2025-CW3204;OD measure;ZHAW2025-CW3204 - OD measure
+ZHAW2025-CW3204;OD pred;ZHAW2025-CW3204 - OD pred
+ZHAW2025-CW3204;Off-gas CO2%;ZHAW2025-CW3204 - Off-gas CO2%
+ZHAW2025-CW3204;Off-gas O2%;ZHAW2025-CW3204 - Off-gas O2%
+ZHAW2025-CW3204;Osm [mOsm/kg];ZHAW2025-CW3204 - Osm [mOsm/kg]
+ZHAW2025-CW3204;Peak diameter [µm];ZHAW2025-CW3204 - Peak diameter [µm]
+ZHAW2025-CW3204;Phase;ZHAW2025-CW3204 - Phase
+ZHAW2025-CW3204;Sampling events;ZHAW2025-CW3204 - Sampling events
+ZHAW2025-CW3204;Stir speed [rpm];ZHAW2025-CW3204 - Stir speed [rpm]
+ZHAW2025-CW3204;Temperature [°C];ZHAW2025-CW3204 - Temperature [°C]
+ZHAW2025-CW3204;Total gas flow [mL/min];ZHAW2025-CW3204 - Total gas flow [mL/min]
+ZHAW2025-CW3204;Value Condition 1;ZHAW2025-CW3204 - Value Condition 1
+ZHAW2025-CW3204;Value Condition 2;ZHAW2025-CW3204 - Value Condition 2
+ZHAW2025-CW3204;Volume [mL];ZHAW2025-CW3204 - Volume [mL]
+ZHAW2025-CW3204;pH;ZHAW2025-CW3204 - pH
+ZHAW2025-CW3204;td;ZHAW2025-CW3204 - td
+ZHAW2025-CW3204;td.1;ZHAW2025-CW3204 - td.1
+ZHAW2025-CW3204;µ (Cellcount);ZHAW2025-CW3204 - µ (Cellcount)
+ZHAW2025-CW3204;µ (OD);ZHAW2025-CW3204 - µ (OD)
+ZHAW2025-CW3401;ACE form. Rate;ZHAW2025-CW3401 - ACE form. Rate
+ZHAW2025-CW3401;ACE form. Rate.1;ZHAW2025-CW3401 - ACE form. Rate.1
+ZHAW2025-CW3401;Acetate [mg/L];ZHAW2025-CW3401 - Acetate [mg/L]
+ZHAW2025-CW3401;Acid flow rate [mL/h];ZHAW2025-CW3401 - Acid flow rate [mL/h]
+ZHAW2025-CW3401;Acid volume pumped [mL];ZHAW2025-CW3401 - Acid volume pumped [mL]
+ZHAW2025-CW3401;Air (headspace) flow;ZHAW2025-CW3401 - Air (headspace) flow
+ZHAW2025-CW3401;Air flow [mL/min];ZHAW2025-CW3401 - Air flow [mL/min]
+ZHAW2025-CW3401;Antifoam flow rate [mL/h];ZHAW2025-CW3401 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3401;Antifoam volume pumped [mL];ZHAW2025-CW3401 - Antifoam volume pumped [mL]
+ZHAW2025-CW3401;Base flow rate [mL/h];ZHAW2025-CW3401 - Base flow rate [mL/h]
+ZHAW2025-CW3401;Base volume pumped [mL];ZHAW2025-CW3401 - Base volume pumped [mL]
+ZHAW2025-CW3401;Bioreactor pressure reading;ZHAW2025-CW3401 - Bioreactor pressure reading
+ZHAW2025-CW3401;CC measured;ZHAW2025-CW3401 - CC measured
+ZHAW2025-CW3401;CC pred;ZHAW2025-CW3401 - CC pred
+ZHAW2025-CW3401;CO2 flow [mL/min];ZHAW2025-CW3401 - CO2 flow [mL/min]
+ZHAW2025-CW3401;Casy [cells/mL];ZHAW2025-CW3401 - Casy [cells/mL]
+ZHAW2025-CW3401;Cellcount [cells/mL];ZHAW2025-CW3401 - Cellcount [cells/mL]
+ZHAW2025-CW3401;Comments;ZHAW2025-CW3401 - Comments
+ZHAW2025-CW3401;DO [%];ZHAW2025-CW3401 - DO [%]
+ZHAW2025-CW3401;Date/time;ZHAW2025-CW3401 - Date/time
+ZHAW2025-CW3401;Dilution CC;ZHAW2025-CW3401 - Dilution CC
+ZHAW2025-CW3401;Feed#1 flow rate [mL/h];ZHAW2025-CW3401 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3401;Feed#1 volume pumped [mL];ZHAW2025-CW3401 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3401;Feed#2 flow rate [mL/h];ZHAW2025-CW3401 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3401;Feed#2 volume pumped [mL];ZHAW2025-CW3401 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3401;Glc feeded;ZHAW2025-CW3401 - Glc feeded
+ZHAW2025-CW3401;Glc uptake rate;ZHAW2025-CW3401 - Glc uptake rate
+ZHAW2025-CW3401;Glc uptake rate.1;ZHAW2025-CW3401 - Glc uptake rate.1
+ZHAW2025-CW3401;Glucose [g/L];ZHAW2025-CW3401 - Glucose [g/L]
+ZHAW2025-CW3401;IgG [mg/L];ZHAW2025-CW3401 - IgG [mg/L]
+ZHAW2025-CW3401;IgG/OD;ZHAW2025-CW3401 - IgG/OD
+ZHAW2025-CW3401;Inlet CO2%;ZHAW2025-CW3401 - Inlet CO2%
+ZHAW2025-CW3401;Inlet O2%;ZHAW2025-CW3401 - Inlet O2%
+ZHAW2025-CW3401;Mean diameter [µm];ZHAW2025-CW3401 - Mean diameter [µm]
+ZHAW2025-CW3401;NH3 [mM];ZHAW2025-CW3401 - NH3 [mM]
+ZHAW2025-CW3401;NH3 form. Rate;ZHAW2025-CW3401 - NH3 form. Rate
+ZHAW2025-CW3401;NH3 form. Rate.1;ZHAW2025-CW3401 - NH3 form. Rate.1
+ZHAW2025-CW3401;O2 flow [mL/min];ZHAW2025-CW3401 - O2 flow [mL/min]
+ZHAW2025-CW3401;OD [-];ZHAW2025-CW3401 - OD [-]
+ZHAW2025-CW3401;OD dilution;ZHAW2025-CW3401 - OD dilution
+ZHAW2025-CW3401;OD measure;ZHAW2025-CW3401 - OD measure
+ZHAW2025-CW3401;OD pred;ZHAW2025-CW3401 - OD pred
+ZHAW2025-CW3401;Off-gas CO2%;ZHAW2025-CW3401 - Off-gas CO2%
+ZHAW2025-CW3401;Off-gas O2%;ZHAW2025-CW3401 - Off-gas O2%
+ZHAW2025-CW3401;Osm [mOsm/kg];ZHAW2025-CW3401 - Osm [mOsm/kg]
+ZHAW2025-CW3401;Peak diameter [µm];ZHAW2025-CW3401 - Peak diameter [µm]
+ZHAW2025-CW3401;Phase;ZHAW2025-CW3401 - Phase
+ZHAW2025-CW3401;Sampling events;ZHAW2025-CW3401 - Sampling events
+ZHAW2025-CW3401;Stir speed [rpm];ZHAW2025-CW3401 - Stir speed [rpm]
+ZHAW2025-CW3401;Temperature [°C];ZHAW2025-CW3401 - Temperature [°C]
+ZHAW2025-CW3401;Total gas flow [mL/min];ZHAW2025-CW3401 - Total gas flow [mL/min]
+ZHAW2025-CW3401;Volume [mL];ZHAW2025-CW3401 - Volume [mL]
+ZHAW2025-CW3401;pH;ZHAW2025-CW3401 - pH
+ZHAW2025-CW3401;td;ZHAW2025-CW3401 - td
+ZHAW2025-CW3401;td.1;ZHAW2025-CW3401 - td.1
+ZHAW2025-CW3401;µ (Cellcount);ZHAW2025-CW3401 - µ (Cellcount)
+ZHAW2025-CW3401;µ (OD);ZHAW2025-CW3401 - µ (OD)
+ZHAW2025-CW3402;ACE form. Rate;ZHAW2025-CW3402 - ACE form. Rate
+ZHAW2025-CW3402;ACE form. Rate.1;ZHAW2025-CW3402 - ACE form. Rate.1
+ZHAW2025-CW3402;Acetate [mg/L];ZHAW2025-CW3402 - Acetate [mg/L]
+ZHAW2025-CW3402;Acid flow rate [mL/h];ZHAW2025-CW3402 - Acid flow rate [mL/h]
+ZHAW2025-CW3402;Acid volume pumped [mL];ZHAW2025-CW3402 - Acid volume pumped [mL]
+ZHAW2025-CW3402;Air (headspace) flow;ZHAW2025-CW3402 - Air (headspace) flow
+ZHAW2025-CW3402;Air flow [mL/min];ZHAW2025-CW3402 - Air flow [mL/min]
+ZHAW2025-CW3402;Antifoam flow rate [mL/h];ZHAW2025-CW3402 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3402;Antifoam volume pumped [mL];ZHAW2025-CW3402 - Antifoam volume pumped [mL]
+ZHAW2025-CW3402;Base flow rate [mL/h];ZHAW2025-CW3402 - Base flow rate [mL/h]
+ZHAW2025-CW3402;Base volume pumped [mL];ZHAW2025-CW3402 - Base volume pumped [mL]
+ZHAW2025-CW3402;Bioreactor pressure reading;ZHAW2025-CW3402 - Bioreactor pressure reading
+ZHAW2025-CW3402;CC measured;ZHAW2025-CW3402 - CC measured
+ZHAW2025-CW3402;CC pred;ZHAW2025-CW3402 - CC pred
+ZHAW2025-CW3402;CO2 flow [mL/min];ZHAW2025-CW3402 - CO2 flow [mL/min]
+ZHAW2025-CW3402;Casy [cells/mL];ZHAW2025-CW3402 - Casy [cells/mL]
+ZHAW2025-CW3402;Cellcount [cells/mL];ZHAW2025-CW3402 - Cellcount [cells/mL]
+ZHAW2025-CW3402;Comments;ZHAW2025-CW3402 - Comments
+ZHAW2025-CW3402;DO [%];ZHAW2025-CW3402 - DO [%]
+ZHAW2025-CW3402;Date/time;ZHAW2025-CW3402 - Date/time
+ZHAW2025-CW3402;Dilution CC;ZHAW2025-CW3402 - Dilution CC
+ZHAW2025-CW3402;Feed#1 flow rate [mL/h];ZHAW2025-CW3402 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3402;Feed#1 volume pumped [mL];ZHAW2025-CW3402 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3402;Feed#2 flow rate [mL/h];ZHAW2025-CW3402 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3402;Feed#2 volume pumped [mL];ZHAW2025-CW3402 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3402;Glc feeded;ZHAW2025-CW3402 - Glc feeded
+ZHAW2025-CW3402;Glc uptake rate;ZHAW2025-CW3402 - Glc uptake rate
+ZHAW2025-CW3402;Glc uptake rate.1;ZHAW2025-CW3402 - Glc uptake rate.1
+ZHAW2025-CW3402;Glucose [g/L];ZHAW2025-CW3402 - Glucose [g/L]
+ZHAW2025-CW3402;IgG [mg/L];ZHAW2025-CW3402 - IgG [mg/L]
+ZHAW2025-CW3402;IgG/OD;ZHAW2025-CW3402 - IgG/OD
+ZHAW2025-CW3402;Inlet CO2%;ZHAW2025-CW3402 - Inlet CO2%
+ZHAW2025-CW3402;Inlet O2%;ZHAW2025-CW3402 - Inlet O2%
+ZHAW2025-CW3402;Mean diameter [µm];ZHAW2025-CW3402 - Mean diameter [µm]
+ZHAW2025-CW3402;NH3 [mM];ZHAW2025-CW3402 - NH3 [mM]
+ZHAW2025-CW3402;NH3 form. Rate;ZHAW2025-CW3402 - NH3 form. Rate
+ZHAW2025-CW3402;NH3 form. Rate.1;ZHAW2025-CW3402 - NH3 form. Rate.1
+ZHAW2025-CW3402;O2 flow [mL/min];ZHAW2025-CW3402 - O2 flow [mL/min]
+ZHAW2025-CW3402;OD [-];ZHAW2025-CW3402 - OD [-]
+ZHAW2025-CW3402;OD dilution;ZHAW2025-CW3402 - OD dilution
+ZHAW2025-CW3402;OD measure;ZHAW2025-CW3402 - OD measure
+ZHAW2025-CW3402;OD pred;ZHAW2025-CW3402 - OD pred
+ZHAW2025-CW3402;Off-gas CO2%;ZHAW2025-CW3402 - Off-gas CO2%
+ZHAW2025-CW3402;Off-gas O2%;ZHAW2025-CW3402 - Off-gas O2%
+ZHAW2025-CW3402;Osm [mOsm/kg];ZHAW2025-CW3402 - Osm [mOsm/kg]
+ZHAW2025-CW3402;Peak diameter [µm];ZHAW2025-CW3402 - Peak diameter [µm]
+ZHAW2025-CW3402;Phase;ZHAW2025-CW3402 - Phase
+ZHAW2025-CW3402;Sampling events;ZHAW2025-CW3402 - Sampling events
+ZHAW2025-CW3402;Stir speed [rpm];ZHAW2025-CW3402 - Stir speed [rpm]
+ZHAW2025-CW3402;Temperature [°C];ZHAW2025-CW3402 - Temperature [°C]
+ZHAW2025-CW3402;Total gas flow [mL/min];ZHAW2025-CW3402 - Total gas flow [mL/min]
+ZHAW2025-CW3402;Volume [mL];ZHAW2025-CW3402 - Volume [mL]
+ZHAW2025-CW3402;pH;ZHAW2025-CW3402 - pH
+ZHAW2025-CW3402;td;ZHAW2025-CW3402 - td
+ZHAW2025-CW3402;td.1;ZHAW2025-CW3402 - td.1
+ZHAW2025-CW3402;µ (Cellcount);ZHAW2025-CW3402 - µ (Cellcount)
+ZHAW2025-CW3402;µ (OD);ZHAW2025-CW3402 - µ (OD)
+ZHAW2025-CW3403;ACE form. Rate;ZHAW2025-CW3403 - ACE form. Rate
+ZHAW2025-CW3403;ACE form. Rate.1;ZHAW2025-CW3403 - ACE form. Rate.1
+ZHAW2025-CW3403;Acetate [mg/L];ZHAW2025-CW3403 - Acetate [mg/L]
+ZHAW2025-CW3403;Acid flow rate [mL/h];ZHAW2025-CW3403 - Acid flow rate [mL/h]
+ZHAW2025-CW3403;Acid volume pumped [mL];ZHAW2025-CW3403 - Acid volume pumped [mL]
+ZHAW2025-CW3403;Air (headspace) flow;ZHAW2025-CW3403 - Air (headspace) flow
+ZHAW2025-CW3403;Air flow [mL/min];ZHAW2025-CW3403 - Air flow [mL/min]
+ZHAW2025-CW3403;Amphasys [cells/mL];ZHAW2025-CW3403 - Amphasys [cells/mL]
+ZHAW2025-CW3403;Antifoam flow rate [mL/h];ZHAW2025-CW3403 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3403;Antifoam volume pumped [mL];ZHAW2025-CW3403 - Antifoam volume pumped [mL]
+ZHAW2025-CW3403;Base flow rate [mL/h];ZHAW2025-CW3403 - Base flow rate [mL/h]
+ZHAW2025-CW3403;Base volume pumped [mL];ZHAW2025-CW3403 - Base volume pumped [mL]
+ZHAW2025-CW3403;Bioreactor pressure reading;ZHAW2025-CW3403 - Bioreactor pressure reading
+ZHAW2025-CW3403;CC measured;ZHAW2025-CW3403 - CC measured
+ZHAW2025-CW3403;CC pred;ZHAW2025-CW3403 - CC pred
+ZHAW2025-CW3403;CO2 flow [mL/min];ZHAW2025-CW3403 - CO2 flow [mL/min]
+ZHAW2025-CW3403;Cellcount [cells/mL];ZHAW2025-CW3403 - Cellcount [cells/mL]
+ZHAW2025-CW3403;Comments;ZHAW2025-CW3403 - Comments
+ZHAW2025-CW3403;Condition 1;ZHAW2025-CW3403 - Condition 1
+ZHAW2025-CW3403;Condition 2;ZHAW2025-CW3403 - Condition 2
+ZHAW2025-CW3403;DO [%];ZHAW2025-CW3403 - DO [%]
+ZHAW2025-CW3403;Date/time;ZHAW2025-CW3403 - Date/time
+ZHAW2025-CW3403;Dilution CC;ZHAW2025-CW3403 - Dilution CC
+ZHAW2025-CW3403;Feed#1 flow rate [mL/h];ZHAW2025-CW3403 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3403;Feed#1 volume pumped [mL];ZHAW2025-CW3403 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3403;Feed#2 flow rate [mL/h];ZHAW2025-CW3403 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3403;Feed#2 volume pumped [mL];ZHAW2025-CW3403 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3403;Glc feeded;ZHAW2025-CW3403 - Glc feeded
+ZHAW2025-CW3403;Glc uptake rate;ZHAW2025-CW3403 - Glc uptake rate
+ZHAW2025-CW3403;Glc uptake rate.1;ZHAW2025-CW3403 - Glc uptake rate.1
+ZHAW2025-CW3403;Glucose [g/L];ZHAW2025-CW3403 - Glucose [g/L]
+ZHAW2025-CW3403;IgG [mg/L];ZHAW2025-CW3403 - IgG [mg/L]
+ZHAW2025-CW3403;IgG/OD;ZHAW2025-CW3403 - IgG/OD
+ZHAW2025-CW3403;Inlet CO2%;ZHAW2025-CW3403 - Inlet CO2%
+ZHAW2025-CW3403;Inlet O2%;ZHAW2025-CW3403 - Inlet O2%
+ZHAW2025-CW3403;Mean diameter [µm];ZHAW2025-CW3403 - Mean diameter [µm]
+ZHAW2025-CW3403;NH3 [mM];ZHAW2025-CW3403 - NH3 [mM]
+ZHAW2025-CW3403;NH3 form. Rate;ZHAW2025-CW3403 - NH3 form. Rate
+ZHAW2025-CW3403;NH3 form. Rate.1;ZHAW2025-CW3403 - NH3 form. Rate.1
+ZHAW2025-CW3403;O2 flow [mL/min];ZHAW2025-CW3403 - O2 flow [mL/min]
+ZHAW2025-CW3403;OD [-];ZHAW2025-CW3403 - OD [-]
+ZHAW2025-CW3403;OD dilution;ZHAW2025-CW3403 - OD dilution
+ZHAW2025-CW3403;OD measure;ZHAW2025-CW3403 - OD measure
+ZHAW2025-CW3403;OD pred;ZHAW2025-CW3403 - OD pred
+ZHAW2025-CW3403;Off-gas CO2%;ZHAW2025-CW3403 - Off-gas CO2%
+ZHAW2025-CW3403;Off-gas O2%;ZHAW2025-CW3403 - Off-gas O2%
+ZHAW2025-CW3403;Osm [mOsm/kg];ZHAW2025-CW3403 - Osm [mOsm/kg]
+ZHAW2025-CW3403;Peak diameter [µm];ZHAW2025-CW3403 - Peak diameter [µm]
+ZHAW2025-CW3403;Phase;ZHAW2025-CW3403 - Phase
+ZHAW2025-CW3403;Sampling events;ZHAW2025-CW3403 - Sampling events
+ZHAW2025-CW3403;Stir speed [rpm];ZHAW2025-CW3403 - Stir speed [rpm]
+ZHAW2025-CW3403;Temperature [°C];ZHAW2025-CW3403 - Temperature [°C]
+ZHAW2025-CW3403;Total gas flow [mL/min];ZHAW2025-CW3403 - Total gas flow [mL/min]
+ZHAW2025-CW3403;Value Condition 1;ZHAW2025-CW3403 - Value Condition 1
+ZHAW2025-CW3403;Value Condition 2;ZHAW2025-CW3403 - Value Condition 2
+ZHAW2025-CW3403;Volume [mL];ZHAW2025-CW3403 - Volume [mL]
+ZHAW2025-CW3403;pH;ZHAW2025-CW3403 - pH
+ZHAW2025-CW3403;td;ZHAW2025-CW3403 - td
+ZHAW2025-CW3403;td.1;ZHAW2025-CW3403 - td.1
+ZHAW2025-CW3403;µ (Cellcount);ZHAW2025-CW3403 - µ (Cellcount)
+ZHAW2025-CW3403;µ (OD);ZHAW2025-CW3403 - µ (OD)
+ZHAW2025-CW3404;ACE form. Rate;ZHAW2025-CW3404 - ACE form. Rate
+ZHAW2025-CW3404;ACE form. Rate.1;ZHAW2025-CW3404 - ACE form. Rate.1
+ZHAW2025-CW3404;Acetate [mg/L];ZHAW2025-CW3404 - Acetate [mg/L]
+ZHAW2025-CW3404;Acid flow rate [mL/h];ZHAW2025-CW3404 - Acid flow rate [mL/h]
+ZHAW2025-CW3404;Acid volume pumped [mL];ZHAW2025-CW3404 - Acid volume pumped [mL]
+ZHAW2025-CW3404;Air (headspace) flow;ZHAW2025-CW3404 - Air (headspace) flow
+ZHAW2025-CW3404;Air flow [mL/min];ZHAW2025-CW3404 - Air flow [mL/min]
+ZHAW2025-CW3404;Antifoam flow rate [mL/h];ZHAW2025-CW3404 - Antifoam flow rate [mL/h]
+ZHAW2025-CW3404;Antifoam volume pumped [mL];ZHAW2025-CW3404 - Antifoam volume pumped [mL]
+ZHAW2025-CW3404;Base flow rate [mL/h];ZHAW2025-CW3404 - Base flow rate [mL/h]
+ZHAW2025-CW3404;Base volume pumped [mL];ZHAW2025-CW3404 - Base volume pumped [mL]
+ZHAW2025-CW3404;Bioreactor pressure reading;ZHAW2025-CW3404 - Bioreactor pressure reading
+ZHAW2025-CW3404;CC measured;ZHAW2025-CW3404 - CC measured
+ZHAW2025-CW3404;CC pred;ZHAW2025-CW3404 - CC pred
+ZHAW2025-CW3404;CO2 flow [mL/min];ZHAW2025-CW3404 - CO2 flow [mL/min]
+ZHAW2025-CW3404;Casy [cells/mL];ZHAW2025-CW3404 - Casy [cells/mL]
+ZHAW2025-CW3404;Cellcount [cells/mL];ZHAW2025-CW3404 - Cellcount [cells/mL]
+ZHAW2025-CW3404;Comments;ZHAW2025-CW3404 - Comments
+ZHAW2025-CW3404;Condition 1;ZHAW2025-CW3404 - Condition 1
+ZHAW2025-CW3404;Condition 2;ZHAW2025-CW3404 - Condition 2
+ZHAW2025-CW3404;DO [%];ZHAW2025-CW3404 - DO [%]
+ZHAW2025-CW3404;Date/time;ZHAW2025-CW3404 - Date/time
+ZHAW2025-CW3404;Dilution CC;ZHAW2025-CW3404 - Dilution CC
+ZHAW2025-CW3404;Feed#1 flow rate [mL/h];ZHAW2025-CW3404 - Feed#1 flow rate [mL/h]
+ZHAW2025-CW3404;Feed#1 volume pumped [mL];ZHAW2025-CW3404 - Feed#1 volume pumped [mL]
+ZHAW2025-CW3404;Feed#2 flow rate [mL/h];ZHAW2025-CW3404 - Feed#2 flow rate [mL/h]
+ZHAW2025-CW3404;Feed#2 volume pumped [mL];ZHAW2025-CW3404 - Feed#2 volume pumped [mL]
+ZHAW2025-CW3404;Glc feeded;ZHAW2025-CW3404 - Glc feeded
+ZHAW2025-CW3404;Glc uptake rate;ZHAW2025-CW3404 - Glc uptake rate
+ZHAW2025-CW3404;Glc uptake rate.1;ZHAW2025-CW3404 - Glc uptake rate.1
+ZHAW2025-CW3404;Glucose [g/L];ZHAW2025-CW3404 - Glucose [g/L]
+ZHAW2025-CW3404;IgG [mg/L];ZHAW2025-CW3404 - IgG [mg/L]
+ZHAW2025-CW3404;IgG/OD;ZHAW2025-CW3404 - IgG/OD
+ZHAW2025-CW3404;Inlet CO2%;ZHAW2025-CW3404 - Inlet CO2%
+ZHAW2025-CW3404;Inlet O2%;ZHAW2025-CW3404 - Inlet O2%
+ZHAW2025-CW3404;Mean diameter [µm];ZHAW2025-CW3404 - Mean diameter [µm]
+ZHAW2025-CW3404;NH3 [mM];ZHAW2025-CW3404 - NH3 [mM]
+ZHAW2025-CW3404;NH3 form. Rate;ZHAW2025-CW3404 - NH3 form. Rate
+ZHAW2025-CW3404;NH3 form. Rate.1;ZHAW2025-CW3404 - NH3 form. Rate.1
+ZHAW2025-CW3404;O2 flow [mL/min];ZHAW2025-CW3404 - O2 flow [mL/min]
+ZHAW2025-CW3404;OD [-];ZHAW2025-CW3404 - OD [-]
+ZHAW2025-CW3404;OD dilution;ZHAW2025-CW3404 - OD dilution
+ZHAW2025-CW3404;OD measure;ZHAW2025-CW3404 - OD measure
+ZHAW2025-CW3404;OD pred;ZHAW2025-CW3404 - OD pred
+ZHAW2025-CW3404;Off-gas CO2%;ZHAW2025-CW3404 - Off-gas CO2%
+ZHAW2025-CW3404;Off-gas O2%;ZHAW2025-CW3404 - Off-gas O2%
+ZHAW2025-CW3404;Osm [mOsm/kg];ZHAW2025-CW3404 - Osm [mOsm/kg]
+ZHAW2025-CW3404;Peak diameter [µm];ZHAW2025-CW3404 - Peak diameter [µm]
+ZHAW2025-CW3404;Phase;ZHAW2025-CW3404 - Phase
+ZHAW2025-CW3404;Sampling events;ZHAW2025-CW3404 - Sampling events
+ZHAW2025-CW3404;Stir speed [rpm];ZHAW2025-CW3404 - Stir speed [rpm]
+ZHAW2025-CW3404;Temperature [°C];ZHAW2025-CW3404 - Temperature [°C]
+ZHAW2025-CW3404;Total gas flow [mL/min];ZHAW2025-CW3404 - Total gas flow [mL/min]
+ZHAW2025-CW3404;Value Condition 1;ZHAW2025-CW3404 - Value Condition 1
+ZHAW2025-CW3404;Value Condition 2;ZHAW2025-CW3404 - Value Condition 2
+ZHAW2025-CW3404;Volume [mL];ZHAW2025-CW3404 - Volume [mL]
+ZHAW2025-CW3404;pH;ZHAW2025-CW3404 - pH
+ZHAW2025-CW3404;td;ZHAW2025-CW3404 - td
+ZHAW2025-CW3404;td.1;ZHAW2025-CW3404 - td.1
+ZHAW2025-CW3404;µ (Cellcount);ZHAW2025-CW3404 - µ (Cellcount)
+ZHAW2025-CW3404;µ (OD);ZHAW2025-CW3404 - µ (OD)
+ZHAW2025-CW3801;AF pump [%];ZHAW2025-CW3801 - AF pump [%]
+ZHAW2025-CW3801;AF vol. pumped [-];ZHAW2025-CW3801 - AF vol. pumped [-]
+ZHAW2025-CW3801;Acetate [mg/L];ZHAW2025-CW3801 - Acetate [mg/L]
+ZHAW2025-CW3801;Acid pump [%];ZHAW2025-CW3801 - Acid pump [%]
+ZHAW2025-CW3801;Acid vol. pumped [-];ZHAW2025-CW3801 - Acid vol. pumped [-]
+ZHAW2025-CW3801;AirFlow [ml/min];ZHAW2025-CW3801 - AirFlow [ml/min]
+ZHAW2025-CW3801;AirHeadspace [ml/min];ZHAW2025-CW3801 - AirHeadspace [ml/min]
+ZHAW2025-CW3801;Amphasys [cells/mL];ZHAW2025-CW3801 - Amphasys [cells/mL]
+ZHAW2025-CW3801;AnalogIO1 [%];ZHAW2025-CW3801 - AnalogIO1 [%]
+ZHAW2025-CW3801;AnalogIO2 [%];ZHAW2025-CW3801 - AnalogIO2 [%]
+ZHAW2025-CW3801;Balance [g];ZHAW2025-CW3801 - Balance [g]
+ZHAW2025-CW3801;Base pump [%];ZHAW2025-CW3801 - Base pump [%]
+ZHAW2025-CW3801;Base vol. pumped [-];ZHAW2025-CW3801 - Base vol. pumped [-]
+ZHAW2025-CW3801;Batch Time (since inoc.) [sec];ZHAW2025-CW3801 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW3801;Batch Time [sec];ZHAW2025-CW3801 - Batch Time [sec]
+ZHAW2025-CW3801;CC measured;ZHAW2025-CW3801 - CC measured
+ZHAW2025-CW3801;CC pred;ZHAW2025-CW3801 - CC pred
+ZHAW2025-CW3801;CO2Flow [ml/min];ZHAW2025-CW3801 - CO2Flow [ml/min]
+ZHAW2025-CW3801;Cellcount [Cells/mL];ZHAW2025-CW3801 - Cellcount [Cells/mL]
+ZHAW2025-CW3801;Date Local Time;ZHAW2025-CW3801 - Date Local Time
+ZHAW2025-CW3801;Date/time;ZHAW2025-CW3801 - Date/time
+ZHAW2025-CW3801;Dilution CC;ZHAW2025-CW3801 - Dilution CC
+ZHAW2025-CW3801;Feed pump [%];ZHAW2025-CW3801 - Feed pump [%]
+ZHAW2025-CW3801;Feed vol. pumped [-];ZHAW2025-CW3801 - Feed vol. pumped [-]
+ZHAW2025-CW3801;Foam [-];ZHAW2025-CW3801 - Foam [-]
+ZHAW2025-CW3801;GasMix;ZHAW2025-CW3801 - GasMix
+ZHAW2025-CW3801;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW3801 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW3801;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW3801 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW3801;Glucose [g/L];ZHAW2025-CW3801 - Glucose [g/L]
+ZHAW2025-CW3801;IgG [mg/L];ZHAW2025-CW3801 - IgG [mg/L]
+ZHAW2025-CW3801;Mean diameter [µm];ZHAW2025-CW3801 - Mean diameter [µm]
+ZHAW2025-CW3801;N2Flow [ml/min];ZHAW2025-CW3801 - N2Flow [ml/min]
+ZHAW2025-CW3801;NH3 [mM];ZHAW2025-CW3801 - NH3 [mM]
+ZHAW2025-CW3801;O2Flow [ml/min];ZHAW2025-CW3801 - O2Flow [ml/min]
+ZHAW2025-CW3801;OD [-];ZHAW2025-CW3801 - OD [-]
+ZHAW2025-CW3801;OD dilution;ZHAW2025-CW3801 - OD dilution
+ZHAW2025-CW3801;OD measure;ZHAW2025-CW3801 - OD measure
+ZHAW2025-CW3801;OD pred;ZHAW2025-CW3801 - OD pred
+ZHAW2025-CW3801;OD_calibrated;ZHAW2025-CW3801 - OD_calibrated
+ZHAW2025-CW3801;Osm [mOsm/kg];ZHAW2025-CW3801 - Osm [mOsm/kg]
+ZHAW2025-CW3801;Peak diameter [µm];ZHAW2025-CW3801 - Peak diameter [µm]
+ZHAW2025-CW3801;Phase;ZHAW2025-CW3801 - Phase
+ZHAW2025-CW3801;Phase Time [sec];ZHAW2025-CW3801 - Phase Time [sec]
+ZHAW2025-CW3801;Stirrer [1/min];ZHAW2025-CW3801 - Stirrer [1/min]
+ZHAW2025-CW3801;Temperature [°C];ZHAW2025-CW3801 - Temperature [°C]
+ZHAW2025-CW3801;TotalFlow [ml/min];ZHAW2025-CW3801 - TotalFlow [ml/min]
+ZHAW2025-CW3801;Turbidity [-];ZHAW2025-CW3801 - Turbidity [-]
+ZHAW2025-CW3801;pH [-];ZHAW2025-CW3801 - pH [-]
+ZHAW2025-CW3801;pO2 [%];ZHAW2025-CW3801 - pO2 [%]
+ZHAW2025-CW3801;td;ZHAW2025-CW3801 - td
+ZHAW2025-CW3801;td.1;ZHAW2025-CW3801 - td.1
+ZHAW2025-CW3801;turbidity_AU;ZHAW2025-CW3801 - turbidity_AU
+ZHAW2025-CW3801;µ (Cellcount);ZHAW2025-CW3801 - µ (Cellcount)
+ZHAW2025-CW3801;µ (OD);ZHAW2025-CW3801 - µ (OD)
+ZHAW2025-CW3802;AF pump [%];ZHAW2025-CW3802 - AF pump [%]
+ZHAW2025-CW3802;AF vol. pumped [-];ZHAW2025-CW3802 - AF vol. pumped [-]
+ZHAW2025-CW3802;Acetate [mg/L];ZHAW2025-CW3802 - Acetate [mg/L]
+ZHAW2025-CW3802;Acid pump [%];ZHAW2025-CW3802 - Acid pump [%]
+ZHAW2025-CW3802;Acid vol. pumped [-];ZHAW2025-CW3802 - Acid vol. pumped [-]
+ZHAW2025-CW3802;AirFlow [ml/min];ZHAW2025-CW3802 - AirFlow [ml/min]
+ZHAW2025-CW3802;AirHeadspace [ml/min];ZHAW2025-CW3802 - AirHeadspace [ml/min]
+ZHAW2025-CW3802;Amphasys [cells/mL];ZHAW2025-CW3802 - Amphasys [cells/mL]
+ZHAW2025-CW3802;AnalogIO1 [%];ZHAW2025-CW3802 - AnalogIO1 [%]
+ZHAW2025-CW3802;AnalogIO2 [%];ZHAW2025-CW3802 - AnalogIO2 [%]
+ZHAW2025-CW3802;Balance [g];ZHAW2025-CW3802 - Balance [g]
+ZHAW2025-CW3802;Base pump [%];ZHAW2025-CW3802 - Base pump [%]
+ZHAW2025-CW3802;Base vol. pumped [-];ZHAW2025-CW3802 - Base vol. pumped [-]
+ZHAW2025-CW3802;Batch Time (since inoc.) [sec];ZHAW2025-CW3802 - Batch Time (since inoc.) [sec]
+ZHAW2025-CW3802;Batch Time [sec];ZHAW2025-CW3802 - Batch Time [sec]
+ZHAW2025-CW3802;CC measured;ZHAW2025-CW3802 - CC measured
+ZHAW2025-CW3802;CC pred;ZHAW2025-CW3802 - CC pred
+ZHAW2025-CW3802;CO2Flow [ml/min];ZHAW2025-CW3802 - CO2Flow [ml/min]
+ZHAW2025-CW3802;Cellcount [Cells/mL];ZHAW2025-CW3802 - Cellcount [Cells/mL]
+ZHAW2025-CW3802;Date Local Time;ZHAW2025-CW3802 - Date Local Time
+ZHAW2025-CW3802;Date/time;ZHAW2025-CW3802 - Date/time
+ZHAW2025-CW3802;Dilution CC;ZHAW2025-CW3802 - Dilution CC
+ZHAW2025-CW3802;Feed pump [%];ZHAW2025-CW3802 - Feed pump [%]
+ZHAW2025-CW3802;Feed vol. pumped [-];ZHAW2025-CW3802 - Feed vol. pumped [-]
+ZHAW2025-CW3802;Foam [-];ZHAW2025-CW3802 - Foam [-]
+ZHAW2025-CW3802;GasMix;ZHAW2025-CW3802 - GasMix
+ZHAW2025-CW3802;GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW3802 - GenericGasAnalyser.ExitCO2 [%]
+ZHAW2025-CW3802;GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW3802 - GenericGasAnalyser.ExitO2 [%]
+ZHAW2025-CW3802;Glucose [g/L];ZHAW2025-CW3802 - Glucose [g/L]
+ZHAW2025-CW3802;IgG [mg/L];ZHAW2025-CW3802 - IgG [mg/L]
+ZHAW2025-CW3802;Mean diameter [µm];ZHAW2025-CW3802 - Mean diameter [µm]
+ZHAW2025-CW3802;N2Flow [ml/min];ZHAW2025-CW3802 - N2Flow [ml/min]
+ZHAW2025-CW3802;NH3 [mM];ZHAW2025-CW3802 - NH3 [mM]
+ZHAW2025-CW3802;O2Flow [ml/min];ZHAW2025-CW3802 - O2Flow [ml/min]
+ZHAW2025-CW3802;OD [-];ZHAW2025-CW3802 - OD [-]
+ZHAW2025-CW3802;OD dilution;ZHAW2025-CW3802 - OD dilution
+ZHAW2025-CW3802;OD measure;ZHAW2025-CW3802 - OD measure
+ZHAW2025-CW3802;OD pred;ZHAW2025-CW3802 - OD pred
+ZHAW2025-CW3802;OD_calibrated;ZHAW2025-CW3802 - OD_calibrated
+ZHAW2025-CW3802;Osm [mOsm/kg];ZHAW2025-CW3802 - Osm [mOsm/kg]
+ZHAW2025-CW3802;Peak diameter [µm];ZHAW2025-CW3802 - Peak diameter [µm]
+ZHAW2025-CW3802;Phase;ZHAW2025-CW3802 - Phase
+ZHAW2025-CW3802;Phase Time [sec];ZHAW2025-CW3802 - Phase Time [sec]
+ZHAW2025-CW3802;Stirrer [1/min];ZHAW2025-CW3802 - Stirrer [1/min]
+ZHAW2025-CW3802;Temperature [°C];ZHAW2025-CW3802 - Temperature [°C]
+ZHAW2025-CW3802;TotalFlow [ml/min];ZHAW2025-CW3802 - TotalFlow [ml/min]
+ZHAW2025-CW3802;Turbidity [-];ZHAW2025-CW3802 - Turbidity [-]
+ZHAW2025-CW3802;pH [-];ZHAW2025-CW3802 - pH [-]
+ZHAW2025-CW3802;pO2 [%];ZHAW2025-CW3802 - pO2 [%]
+ZHAW2025-CW3802;td;ZHAW2025-CW3802 - td
+ZHAW2025-CW3802;td.1;ZHAW2025-CW3802 - td.1
+ZHAW2025-CW3802;turbidity_AU;ZHAW2025-CW3802 - turbidity_AU
+ZHAW2025-CW3802;µ (Cellcount);ZHAW2025-CW3802 - µ (Cellcount)
+ZHAW2025-CW3802;µ (OD);ZHAW2025-CW3802 - µ (OD)
+ZHAW25-CW1201;ACE form. Rate;ZHAW25-CW1201 - ACE form. Rate
+ZHAW25-CW1201;ACE form. Rate.1;ZHAW25-CW1201 - ACE form. Rate.1
+ZHAW25-CW1201;Acetate [mg/L];ZHAW25-CW1201 - Acetate [mg/L]
+ZHAW25-CW1201;Acid flow rate [mL/h];ZHAW25-CW1201 - Acid flow rate [mL/h]
+ZHAW25-CW1201;Acid volume pumped [mL];ZHAW25-CW1201 - Acid volume pumped [mL]
+ZHAW25-CW1201;Air flow [mL/min];ZHAW25-CW1201 - Air flow [mL/min]
+ZHAW25-CW1201;Antifoam volume pumped [mL];ZHAW25-CW1201 - Antifoam volume pumped [mL]
+ZHAW25-CW1201;Base flow rate [mL/h];ZHAW25-CW1201 - Base flow rate [mL/h]
+ZHAW25-CW1201;Base volume pumped [mL];ZHAW25-CW1201 - Base volume pumped [mL]
+ZHAW25-CW1201;CC measured;ZHAW25-CW1201 - CC measured
+ZHAW25-CW1201;CC pred;ZHAW25-CW1201 - CC pred
+ZHAW25-CW1201;Cellcount [Cells/mL];ZHAW25-CW1201 - Cellcount [Cells/mL]
+ZHAW25-CW1201;Comments;ZHAW25-CW1201 - Comments
+ZHAW25-CW1201;DO [%];ZHAW25-CW1201 - DO [%]
+ZHAW25-CW1201;Date/time;ZHAW25-CW1201 - Date/time
+ZHAW25-CW1201;Dilution CC;ZHAW25-CW1201 - Dilution CC
+ZHAW25-CW1201;Feed#1 flow rate [mL/h];ZHAW25-CW1201 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1201;Feed#1 volume pumped [mL];ZHAW25-CW1201 - Feed#1 volume pumped [mL]
+ZHAW25-CW1201;Glc feeded;ZHAW25-CW1201 - Glc feeded
+ZHAW25-CW1201;Glc uptake rate;ZHAW25-CW1201 - Glc uptake rate
+ZHAW25-CW1201;Glc uptake rate.1;ZHAW25-CW1201 - Glc uptake rate.1
+ZHAW25-CW1201;Glucose [g/L];ZHAW25-CW1201 - Glucose [g/L]
+ZHAW25-CW1201;IgG [mg/L];ZHAW25-CW1201 - IgG [mg/L]
+ZHAW25-CW1201;IgG/OD;ZHAW25-CW1201 - IgG/OD
+ZHAW25-CW1201;Inlet CO2%;ZHAW25-CW1201 - Inlet CO2%
+ZHAW25-CW1201;Inlet O2%;ZHAW25-CW1201 - Inlet O2%
+ZHAW25-CW1201;Mean diameter [µm];ZHAW25-CW1201 - Mean diameter [µm]
+ZHAW25-CW1201;NH3 [mM];ZHAW25-CW1201 - NH3 [mM]
+ZHAW25-CW1201;NH3 form. Rate;ZHAW25-CW1201 - NH3 form. Rate
+ZHAW25-CW1201;NH3 form. Rate.1;ZHAW25-CW1201 - NH3 form. Rate.1
+ZHAW25-CW1201;O2 flow [mL/min];ZHAW25-CW1201 - O2 flow [mL/min]
+ZHAW25-CW1201;OD [-];ZHAW25-CW1201 - OD [-]
+ZHAW25-CW1201;OD dilution;ZHAW25-CW1201 - OD dilution
+ZHAW25-CW1201;OD measure;ZHAW25-CW1201 - OD measure
+ZHAW25-CW1201;OD pred;ZHAW25-CW1201 - OD pred
+ZHAW25-CW1201;Off-gas CO2%;ZHAW25-CW1201 - Off-gas CO2%
+ZHAW25-CW1201;Off-gas O2%;ZHAW25-CW1201 - Off-gas O2%
+ZHAW25-CW1201;Osm [mOsm/kg];ZHAW25-CW1201 - Osm [mOsm/kg]
+ZHAW25-CW1201;Peak diameter [µm];ZHAW25-CW1201 - Peak diameter [µm]
+ZHAW25-CW1201;Phase;ZHAW25-CW1201 - Phase
+ZHAW25-CW1201;Sampling events;ZHAW25-CW1201 - Sampling events
+ZHAW25-CW1201;Stir speed [rpm];ZHAW25-CW1201 - Stir speed [rpm]
+ZHAW25-CW1201;Temperature [°C];ZHAW25-CW1201 - Temperature [°C]
+ZHAW25-CW1201;Total gas flow [mL/min];ZHAW25-CW1201 - Total gas flow [mL/min]
+ZHAW25-CW1201;Volume [mL];ZHAW25-CW1201 - Volume [mL]
+ZHAW25-CW1201;pH;ZHAW25-CW1201 - pH
+ZHAW25-CW1201;td;ZHAW25-CW1201 - td
+ZHAW25-CW1201;td.1;ZHAW25-CW1201 - td.1
+ZHAW25-CW1201;µ (Cellcount);ZHAW25-CW1201 - µ (Cellcount)
+ZHAW25-CW1201;µ (OD);ZHAW25-CW1201 - µ (OD)
+ZHAW25-CW1202;ACE form. Rate;ZHAW25-CW1202 - ACE form. Rate
+ZHAW25-CW1202;ACE form. Rate.1;ZHAW25-CW1202 - ACE form. Rate.1
+ZHAW25-CW1202;Acetate [mg/L];ZHAW25-CW1202 - Acetate [mg/L]
+ZHAW25-CW1202;Acid flow rate [mL/h];ZHAW25-CW1202 - Acid flow rate [mL/h]
+ZHAW25-CW1202;Acid volume pumped [mL];ZHAW25-CW1202 - Acid volume pumped [mL]
+ZHAW25-CW1202;Air flow [mL/min];ZHAW25-CW1202 - Air flow [mL/min]
+ZHAW25-CW1202;Antifoam volume pumped [mL];ZHAW25-CW1202 - Antifoam volume pumped [mL]
+ZHAW25-CW1202;Base flow rate [mL/h];ZHAW25-CW1202 - Base flow rate [mL/h]
+ZHAW25-CW1202;Base volume pumped [mL];ZHAW25-CW1202 - Base volume pumped [mL]
+ZHAW25-CW1202;CC measured;ZHAW25-CW1202 - CC measured
+ZHAW25-CW1202;CC pred;ZHAW25-CW1202 - CC pred
+ZHAW25-CW1202;Cellcount [Cells/mL];ZHAW25-CW1202 - Cellcount [Cells/mL]
+ZHAW25-CW1202;Comments;ZHAW25-CW1202 - Comments
+ZHAW25-CW1202;Condition 1;ZHAW25-CW1202 - Condition 1
+ZHAW25-CW1202;Condition 2;ZHAW25-CW1202 - Condition 2
+ZHAW25-CW1202;DO [%];ZHAW25-CW1202 - DO [%]
+ZHAW25-CW1202;Date/time;ZHAW25-CW1202 - Date/time
+ZHAW25-CW1202;Dilution CC;ZHAW25-CW1202 - Dilution CC
+ZHAW25-CW1202;Feed#1 flow rate [mL/h];ZHAW25-CW1202 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1202;Feed#1 volume pumped [mL];ZHAW25-CW1202 - Feed#1 volume pumped [mL]
+ZHAW25-CW1202;Feed#2 flow rate [mL/h];ZHAW25-CW1202 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1202;Feed#2 volume pumped [mL];ZHAW25-CW1202 - Feed#2 volume pumped [mL]
+ZHAW25-CW1202;Glc feeded;ZHAW25-CW1202 - Glc feeded
+ZHAW25-CW1202;Glc uptake rate;ZHAW25-CW1202 - Glc uptake rate
+ZHAW25-CW1202;Glc uptake rate.1;ZHAW25-CW1202 - Glc uptake rate.1
+ZHAW25-CW1202;Glucose [g/L];ZHAW25-CW1202 - Glucose [g/L]
+ZHAW25-CW1202;IgG [mg/L];ZHAW25-CW1202 - IgG [mg/L]
+ZHAW25-CW1202;IgG/OD;ZHAW25-CW1202 - IgG/OD
+ZHAW25-CW1202;Inlet CO2%;ZHAW25-CW1202 - Inlet CO2%
+ZHAW25-CW1202;Inlet O2%;ZHAW25-CW1202 - Inlet O2%
+ZHAW25-CW1202;Mean diameter [µm];ZHAW25-CW1202 - Mean diameter [µm]
+ZHAW25-CW1202;NH3 [mM];ZHAW25-CW1202 - NH3 [mM]
+ZHAW25-CW1202;NH3 form. Rate;ZHAW25-CW1202 - NH3 form. Rate
+ZHAW25-CW1202;NH3 form. Rate.1;ZHAW25-CW1202 - NH3 form. Rate.1
+ZHAW25-CW1202;O2 flow [mL/min];ZHAW25-CW1202 - O2 flow [mL/min]
+ZHAW25-CW1202;OD [-];ZHAW25-CW1202 - OD [-]
+ZHAW25-CW1202;OD dilution;ZHAW25-CW1202 - OD dilution
+ZHAW25-CW1202;OD measure;ZHAW25-CW1202 - OD measure
+ZHAW25-CW1202;OD pred;ZHAW25-CW1202 - OD pred
+ZHAW25-CW1202;Off-gas CO2%;ZHAW25-CW1202 - Off-gas CO2%
+ZHAW25-CW1202;Off-gas O2%;ZHAW25-CW1202 - Off-gas O2%
+ZHAW25-CW1202;Osm [mOsm/kg];ZHAW25-CW1202 - Osm [mOsm/kg]
+ZHAW25-CW1202;Peak diameter [µm];ZHAW25-CW1202 - Peak diameter [µm]
+ZHAW25-CW1202;Phase;ZHAW25-CW1202 - Phase
+ZHAW25-CW1202;Sampling events;ZHAW25-CW1202 - Sampling events
+ZHAW25-CW1202;Stir speed [rpm];ZHAW25-CW1202 - Stir speed [rpm]
+ZHAW25-CW1202;Temperature [°C];ZHAW25-CW1202 - Temperature [°C]
+ZHAW25-CW1202;Total gas flow [mL/min];ZHAW25-CW1202 - Total gas flow [mL/min]
+ZHAW25-CW1202;Value Condition 1;ZHAW25-CW1202 - Value Condition 1
+ZHAW25-CW1202;Value Condition 2;ZHAW25-CW1202 - Value Condition 2
+ZHAW25-CW1202;Volume [mL];ZHAW25-CW1202 - Volume [mL]
+ZHAW25-CW1202;pH;ZHAW25-CW1202 - pH
+ZHAW25-CW1202;td;ZHAW25-CW1202 - td
+ZHAW25-CW1202;td.1;ZHAW25-CW1202 - td.1
+ZHAW25-CW1202;µ (Cellcount);ZHAW25-CW1202 - µ (Cellcount)
+ZHAW25-CW1202;µ (OD);ZHAW25-CW1202 - µ (OD)
+ZHAW25-CW1301;ACE form. Rate;ZHAW25-CW1301 - ACE form. Rate
+ZHAW25-CW1301;ACE form. Rate.1;ZHAW25-CW1301 - ACE form. Rate.1
+ZHAW25-CW1301;Acetate [mg/L];ZHAW25-CW1301 - Acetate [mg/L]
+ZHAW25-CW1301;Acid volume pumped [mL];ZHAW25-CW1301 - Acid volume pumped [mL]
+ZHAW25-CW1301;Air flow [mL/min];ZHAW25-CW1301 - Air flow [mL/min]
+ZHAW25-CW1301;Antifoam volume pumped [mL];ZHAW25-CW1301 - Antifoam volume pumped [mL]
+ZHAW25-CW1301;Base volume pumped [mL];ZHAW25-CW1301 - Base volume pumped [mL]
+ZHAW25-CW1301;CC measured;ZHAW25-CW1301 - CC measured
+ZHAW25-CW1301;CC pred;ZHAW25-CW1301 - CC pred
+ZHAW25-CW1301;CO2 flow [mL/min];ZHAW25-CW1301 - CO2 flow [mL/min]
+ZHAW25-CW1301;Cellcount [Cells/mL];ZHAW25-CW1301 - Cellcount [Cells/mL]
+ZHAW25-CW1301;Comments;ZHAW25-CW1301 - Comments
+ZHAW25-CW1301;DO [%];ZHAW25-CW1301 - DO [%]
+ZHAW25-CW1301;Date/time;ZHAW25-CW1301 - Date/time
+ZHAW25-CW1301;Dilution CC;ZHAW25-CW1301 - Dilution CC
+ZHAW25-CW1301;Feed#1 flow rate [mL/h];ZHAW25-CW1301 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1301;Feed#1 volume pumped [mL];ZHAW25-CW1301 - Feed#1 volume pumped [mL]
+ZHAW25-CW1301;Glc feeded;ZHAW25-CW1301 - Glc feeded
+ZHAW25-CW1301;Glc uptake rate;ZHAW25-CW1301 - Glc uptake rate
+ZHAW25-CW1301;Glc uptake rate.1;ZHAW25-CW1301 - Glc uptake rate.1
+ZHAW25-CW1301;Glucose [g/L];ZHAW25-CW1301 - Glucose [g/L]
+ZHAW25-CW1301;IgG [mg/L];ZHAW25-CW1301 - IgG [mg/L]
+ZHAW25-CW1301;IgG/OD;ZHAW25-CW1301 - IgG/OD
+ZHAW25-CW1301;Inlet O2%;ZHAW25-CW1301 - Inlet O2%
+ZHAW25-CW1301;Mean diameter [µm];ZHAW25-CW1301 - Mean diameter [µm]
+ZHAW25-CW1301;NH3 [mM];ZHAW25-CW1301 - NH3 [mM]
+ZHAW25-CW1301;NH3 form. Rate;ZHAW25-CW1301 - NH3 form. Rate
+ZHAW25-CW1301;NH3 form. Rate.1;ZHAW25-CW1301 - NH3 form. Rate.1
+ZHAW25-CW1301;O2 flow [mL/min];ZHAW25-CW1301 - O2 flow [mL/min]
+ZHAW25-CW1301;OD [-];ZHAW25-CW1301 - OD [-]
+ZHAW25-CW1301;OD dilution;ZHAW25-CW1301 - OD dilution
+ZHAW25-CW1301;OD measure;ZHAW25-CW1301 - OD measure
+ZHAW25-CW1301;OD pred;ZHAW25-CW1301 - OD pred
+ZHAW25-CW1301;Off-gas CO2%;ZHAW25-CW1301 - Off-gas CO2%
+ZHAW25-CW1301;Off-gas O2%;ZHAW25-CW1301 - Off-gas O2%
+ZHAW25-CW1301;Osm [mOsm/kg];ZHAW25-CW1301 - Osm [mOsm/kg]
+ZHAW25-CW1301;Peak diameter [µm];ZHAW25-CW1301 - Peak diameter [µm]
+ZHAW25-CW1301;Phase;ZHAW25-CW1301 - Phase
+ZHAW25-CW1301;Sampling events;ZHAW25-CW1301 - Sampling events
+ZHAW25-CW1301;Stir speed [rpm];ZHAW25-CW1301 - Stir speed [rpm]
+ZHAW25-CW1301;Temperature [°C];ZHAW25-CW1301 - Temperature [°C]
+ZHAW25-CW1301;Total gas flow [mL/min];ZHAW25-CW1301 - Total gas flow [mL/min]
+ZHAW25-CW1301;Volume [mL];ZHAW25-CW1301 - Volume [mL]
+ZHAW25-CW1301;pH;ZHAW25-CW1301 - pH
+ZHAW25-CW1301;td;ZHAW25-CW1301 - td
+ZHAW25-CW1301;td.1;ZHAW25-CW1301 - td.1
+ZHAW25-CW1301;µ (Cellcount);ZHAW25-CW1301 - µ (Cellcount)
+ZHAW25-CW1301;µ (OD);ZHAW25-CW1301 - µ (OD)
+ZHAW25-CW1401;ACE form. Rate;ZHAW25-CW1401 - ACE form. Rate
+ZHAW25-CW1401;ACE form. Rate.1;ZHAW25-CW1401 - ACE form. Rate.1
+ZHAW25-CW1401;Acetate [mg/L];ZHAW25-CW1401 - Acetate [mg/L]
+ZHAW25-CW1401;Acid flow rate [mL/h];ZHAW25-CW1401 - Acid flow rate [mL/h]
+ZHAW25-CW1401;Acid volume pumped [mL];ZHAW25-CW1401 - Acid volume pumped [mL]
+ZHAW25-CW1401;Air flow [mL/min];ZHAW25-CW1401 - Air flow [mL/min]
+ZHAW25-CW1401;Antifoam volume pumped [mL];ZHAW25-CW1401 - Antifoam volume pumped [mL]
+ZHAW25-CW1401;Base flow rate [mL/h];ZHAW25-CW1401 - Base flow rate [mL/h]
+ZHAW25-CW1401;Base volume pumped [mL];ZHAW25-CW1401 - Base volume pumped [mL]
+ZHAW25-CW1401;CC measured;ZHAW25-CW1401 - CC measured
+ZHAW25-CW1401;CC pred;ZHAW25-CW1401 - CC pred
+ZHAW25-CW1401;Cellcount [Cells/mL];ZHAW25-CW1401 - Cellcount [Cells/mL]
+ZHAW25-CW1401;Comments;ZHAW25-CW1401 - Comments
+ZHAW25-CW1401;DO [%];ZHAW25-CW1401 - DO [%]
+ZHAW25-CW1401;Date/time;ZHAW25-CW1401 - Date/time
+ZHAW25-CW1401;Dilution CC;ZHAW25-CW1401 - Dilution CC
+ZHAW25-CW1401;Feed#1 flow rate [mL/h];ZHAW25-CW1401 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1401;Feed#1 volume pumped [mL];ZHAW25-CW1401 - Feed#1 volume pumped [mL]
+ZHAW25-CW1401;Feed#1 volume since reset;ZHAW25-CW1401 - Feed#1 volume since reset
+ZHAW25-CW1401;Feed#2 flow rate [mL/h];ZHAW25-CW1401 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1401;Feed#2 volume pumped [mL];ZHAW25-CW1401 - Feed#2 volume pumped [mL]
+ZHAW25-CW1401;Glc feeded;ZHAW25-CW1401 - Glc feeded
+ZHAW25-CW1401;Glc uptake rate;ZHAW25-CW1401 - Glc uptake rate
+ZHAW25-CW1401;Glc uptake rate.1;ZHAW25-CW1401 - Glc uptake rate.1
+ZHAW25-CW1401;Glucose [g/L];ZHAW25-CW1401 - Glucose [g/L]
+ZHAW25-CW1401;IgG [mg/L];ZHAW25-CW1401 - IgG [mg/L]
+ZHAW25-CW1401;IgG/OD;ZHAW25-CW1401 - IgG/OD
+ZHAW25-CW1401;Inlet CO2%;ZHAW25-CW1401 - Inlet CO2%
+ZHAW25-CW1401;Inlet O2%;ZHAW25-CW1401 - Inlet O2%
+ZHAW25-CW1401;Mean diameter [µm];ZHAW25-CW1401 - Mean diameter [µm]
+ZHAW25-CW1401;NH3 [mM];ZHAW25-CW1401 - NH3 [mM]
+ZHAW25-CW1401;NH3 form. Rate;ZHAW25-CW1401 - NH3 form. Rate
+ZHAW25-CW1401;NH3 form. Rate.1;ZHAW25-CW1401 - NH3 form. Rate.1
+ZHAW25-CW1401;O2 flow [mL/min];ZHAW25-CW1401 - O2 flow [mL/min]
+ZHAW25-CW1401;OD [-];ZHAW25-CW1401 - OD [-]
+ZHAW25-CW1401;OD dilution;ZHAW25-CW1401 - OD dilution
+ZHAW25-CW1401;OD measure;ZHAW25-CW1401 - OD measure
+ZHAW25-CW1401;OD pred;ZHAW25-CW1401 - OD pred
+ZHAW25-CW1401;Off-gas CO2%;ZHAW25-CW1401 - Off-gas CO2%
+ZHAW25-CW1401;Off-gas O2%;ZHAW25-CW1401 - Off-gas O2%
+ZHAW25-CW1401;Osm [mOsm/kg];ZHAW25-CW1401 - Osm [mOsm/kg]
+ZHAW25-CW1401;Peak diameter [µm];ZHAW25-CW1401 - Peak diameter [µm]
+ZHAW25-CW1401;Phase;ZHAW25-CW1401 - Phase
+ZHAW25-CW1401;Sampling events;ZHAW25-CW1401 - Sampling events
+ZHAW25-CW1401;Stir speed [rpm];ZHAW25-CW1401 - Stir speed [rpm]
+ZHAW25-CW1401;Temperature [°C];ZHAW25-CW1401 - Temperature [°C]
+ZHAW25-CW1401;Total gas flow [mL/min];ZHAW25-CW1401 - Total gas flow [mL/min]
+ZHAW25-CW1401;Volume [mL];ZHAW25-CW1401 - Volume [mL]
+ZHAW25-CW1401;pH;ZHAW25-CW1401 - pH
+ZHAW25-CW1401;td;ZHAW25-CW1401 - td
+ZHAW25-CW1401;td.1;ZHAW25-CW1401 - td.1
+ZHAW25-CW1401;µ (Cellcount);ZHAW25-CW1401 - µ (Cellcount)
+ZHAW25-CW1401;µ (OD);ZHAW25-CW1401 - µ (OD)
+ZHAW25-CW1402;ACE form. Rate;ZHAW25-CW1402 - ACE form. Rate
+ZHAW25-CW1402;ACE form. Rate.1;ZHAW25-CW1402 - ACE form. Rate.1
+ZHAW25-CW1402;Acetate [mg/L];ZHAW25-CW1402 - Acetate [mg/L]
+ZHAW25-CW1402;Acid flow rate [mL/h];ZHAW25-CW1402 - Acid flow rate [mL/h]
+ZHAW25-CW1402;Acid volume pumped [mL];ZHAW25-CW1402 - Acid volume pumped [mL]
+ZHAW25-CW1402;Air flow [mL/min];ZHAW25-CW1402 - Air flow [mL/min]
+ZHAW25-CW1402;Antifoam volume pumped [mL];ZHAW25-CW1402 - Antifoam volume pumped [mL]
+ZHAW25-CW1402;Base flow rate [mL/h];ZHAW25-CW1402 - Base flow rate [mL/h]
+ZHAW25-CW1402;Base volume pumped [mL];ZHAW25-CW1402 - Base volume pumped [mL]
+ZHAW25-CW1402;CC measured;ZHAW25-CW1402 - CC measured
+ZHAW25-CW1402;CC pred;ZHAW25-CW1402 - CC pred
+ZHAW25-CW1402;Cellcount [Cells/mL];ZHAW25-CW1402 - Cellcount [Cells/mL]
+ZHAW25-CW1402;Comments;ZHAW25-CW1402 - Comments
+ZHAW25-CW1402;Condition 1;ZHAW25-CW1402 - Condition 1
+ZHAW25-CW1402;Condition 2;ZHAW25-CW1402 - Condition 2
+ZHAW25-CW1402;DO [%];ZHAW25-CW1402 - DO [%]
+ZHAW25-CW1402;Date/time;ZHAW25-CW1402 - Date/time
+ZHAW25-CW1402;Dilution CC;ZHAW25-CW1402 - Dilution CC
+ZHAW25-CW1402;Feed#1 flow rate [mL/h];ZHAW25-CW1402 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1402;Feed#1 volume pumped [mL];ZHAW25-CW1402 - Feed#1 volume pumped [mL]
+ZHAW25-CW1402;Feed#1 volume since reset;ZHAW25-CW1402 - Feed#1 volume since reset
+ZHAW25-CW1402;Feed#2 flow rate [mL/h];ZHAW25-CW1402 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1402;Feed#2 volume pumped [mL];ZHAW25-CW1402 - Feed#2 volume pumped [mL]
+ZHAW25-CW1402;Glc feeded;ZHAW25-CW1402 - Glc feeded
+ZHAW25-CW1402;Glc uptake rate;ZHAW25-CW1402 - Glc uptake rate
+ZHAW25-CW1402;Glc uptake rate.1;ZHAW25-CW1402 - Glc uptake rate.1
+ZHAW25-CW1402;Glucose [g/L];ZHAW25-CW1402 - Glucose [g/L]
+ZHAW25-CW1402;IgG [mg/L];ZHAW25-CW1402 - IgG [mg/L]
+ZHAW25-CW1402;IgG/OD;ZHAW25-CW1402 - IgG/OD
+ZHAW25-CW1402;Inlet CO2%;ZHAW25-CW1402 - Inlet CO2%
+ZHAW25-CW1402;Inlet O2%;ZHAW25-CW1402 - Inlet O2%
+ZHAW25-CW1402;Mean diameter [µm];ZHAW25-CW1402 - Mean diameter [µm]
+ZHAW25-CW1402;NH3 [mM];ZHAW25-CW1402 - NH3 [mM]
+ZHAW25-CW1402;NH3 form. Rate;ZHAW25-CW1402 - NH3 form. Rate
+ZHAW25-CW1402;NH3 form. Rate.1;ZHAW25-CW1402 - NH3 form. Rate.1
+ZHAW25-CW1402;O2 flow [mL/min];ZHAW25-CW1402 - O2 flow [mL/min]
+ZHAW25-CW1402;OD [-];ZHAW25-CW1402 - OD [-]
+ZHAW25-CW1402;OD dilution;ZHAW25-CW1402 - OD dilution
+ZHAW25-CW1402;OD measure;ZHAW25-CW1402 - OD measure
+ZHAW25-CW1402;OD pred;ZHAW25-CW1402 - OD pred
+ZHAW25-CW1402;Off-gas CO2%;ZHAW25-CW1402 - Off-gas CO2%
+ZHAW25-CW1402;Off-gas O2%;ZHAW25-CW1402 - Off-gas O2%
+ZHAW25-CW1402;Osm [mOsm/kg];ZHAW25-CW1402 - Osm [mOsm/kg]
+ZHAW25-CW1402;Peak diameter [µm];ZHAW25-CW1402 - Peak diameter [µm]
+ZHAW25-CW1402;Phase;ZHAW25-CW1402 - Phase
+ZHAW25-CW1402;Sampling events;ZHAW25-CW1402 - Sampling events
+ZHAW25-CW1402;Stir speed [rpm];ZHAW25-CW1402 - Stir speed [rpm]
+ZHAW25-CW1402;Temperature [°C];ZHAW25-CW1402 - Temperature [°C]
+ZHAW25-CW1402;Total gas flow [mL/min];ZHAW25-CW1402 - Total gas flow [mL/min]
+ZHAW25-CW1402;Value Condition 1;ZHAW25-CW1402 - Value Condition 1
+ZHAW25-CW1402;Value Condition 2;ZHAW25-CW1402 - Value Condition 2
+ZHAW25-CW1402;Volume [mL];ZHAW25-CW1402 - Volume [mL]
+ZHAW25-CW1402;pH;ZHAW25-CW1402 - pH
+ZHAW25-CW1402;td;ZHAW25-CW1402 - td
+ZHAW25-CW1402;td.1;ZHAW25-CW1402 - td.1
+ZHAW25-CW1402;µ (Cellcount);ZHAW25-CW1402 - µ (Cellcount)
+ZHAW25-CW1402;µ (OD);ZHAW25-CW1402 - µ (OD)
+ZHAW25-CW1501;ACE form. Rate;ZHAW25-CW1501 - ACE form. Rate
+ZHAW25-CW1501;ACE form. Rate.1;ZHAW25-CW1501 - ACE form. Rate.1
+ZHAW25-CW1501;Acetate [mg/L];ZHAW25-CW1501 - Acetate [mg/L]
+ZHAW25-CW1501;Acid flow rate [mL/h];ZHAW25-CW1501 - Acid flow rate [mL/h]
+ZHAW25-CW1501;Acid volume pumped [mL];ZHAW25-CW1501 - Acid volume pumped [mL]
+ZHAW25-CW1501;Air flow [mL/min];ZHAW25-CW1501 - Air flow [mL/min]
+ZHAW25-CW1501;Antifoam volume pumped [mL];ZHAW25-CW1501 - Antifoam volume pumped [mL]
+ZHAW25-CW1501;Base flow rate [mL/h];ZHAW25-CW1501 - Base flow rate [mL/h]
+ZHAW25-CW1501;Base volume pumped [mL];ZHAW25-CW1501 - Base volume pumped [mL]
+ZHAW25-CW1501;CC measured;ZHAW25-CW1501 - CC measured
+ZHAW25-CW1501;CC pred;ZHAW25-CW1501 - CC pred
+ZHAW25-CW1501;Cellcount [Cells/mL];ZHAW25-CW1501 - Cellcount [Cells/mL]
+ZHAW25-CW1501;Comments;ZHAW25-CW1501 - Comments
+ZHAW25-CW1501;DO [%];ZHAW25-CW1501 - DO [%]
+ZHAW25-CW1501;Date/time;ZHAW25-CW1501 - Date/time
+ZHAW25-CW1501;Dilution CC;ZHAW25-CW1501 - Dilution CC
+ZHAW25-CW1501;Feed#1 flow rate [mL/h];ZHAW25-CW1501 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1501;Feed#1 volume pumped [mL];ZHAW25-CW1501 - Feed#1 volume pumped [mL]
+ZHAW25-CW1501;Feed#1 volume since reset;ZHAW25-CW1501 - Feed#1 volume since reset
+ZHAW25-CW1501;Feed#2 flow rate [mL/h];ZHAW25-CW1501 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1501;Feed#2 volume pumped [mL];ZHAW25-CW1501 - Feed#2 volume pumped [mL]
+ZHAW25-CW1501;Glc feeded;ZHAW25-CW1501 - Glc feeded
+ZHAW25-CW1501;Glc uptake rate;ZHAW25-CW1501 - Glc uptake rate
+ZHAW25-CW1501;Glc uptake rate.1;ZHAW25-CW1501 - Glc uptake rate.1
+ZHAW25-CW1501;Glucose [g/L];ZHAW25-CW1501 - Glucose [g/L]
+ZHAW25-CW1501;IgG [mg/L];ZHAW25-CW1501 - IgG [mg/L]
+ZHAW25-CW1501;IgG/OD;ZHAW25-CW1501 - IgG/OD
+ZHAW25-CW1501;Inlet CO2%;ZHAW25-CW1501 - Inlet CO2%
+ZHAW25-CW1501;Inlet O2%;ZHAW25-CW1501 - Inlet O2%
+ZHAW25-CW1501;Mean diameter [µm];ZHAW25-CW1501 - Mean diameter [µm]
+ZHAW25-CW1501;NH3 [mM];ZHAW25-CW1501 - NH3 [mM]
+ZHAW25-CW1501;NH3 form. Rate;ZHAW25-CW1501 - NH3 form. Rate
+ZHAW25-CW1501;NH3 form. Rate.1;ZHAW25-CW1501 - NH3 form. Rate.1
+ZHAW25-CW1501;O2 flow [mL/min];ZHAW25-CW1501 - O2 flow [mL/min]
+ZHAW25-CW1501;OD [-];ZHAW25-CW1501 - OD [-]
+ZHAW25-CW1501;OD dilution;ZHAW25-CW1501 - OD dilution
+ZHAW25-CW1501;OD measure;ZHAW25-CW1501 - OD measure
+ZHAW25-CW1501;OD pred;ZHAW25-CW1501 - OD pred
+ZHAW25-CW1501;Off-gas CO2%;ZHAW25-CW1501 - Off-gas CO2%
+ZHAW25-CW1501;Off-gas O2%;ZHAW25-CW1501 - Off-gas O2%
+ZHAW25-CW1501;Osm [mOsm/kg];ZHAW25-CW1501 - Osm [mOsm/kg]
+ZHAW25-CW1501;Peak diameter [µm];ZHAW25-CW1501 - Peak diameter [µm]
+ZHAW25-CW1501;Phase;ZHAW25-CW1501 - Phase
+ZHAW25-CW1501;Sampling events;ZHAW25-CW1501 - Sampling events
+ZHAW25-CW1501;Stir speed [rpm];ZHAW25-CW1501 - Stir speed [rpm]
+ZHAW25-CW1501;Temperature [°C];ZHAW25-CW1501 - Temperature [°C]
+ZHAW25-CW1501;Total gas flow [mL/min];ZHAW25-CW1501 - Total gas flow [mL/min]
+ZHAW25-CW1501;Volume [mL];ZHAW25-CW1501 - Volume [mL]
+ZHAW25-CW1501;pH;ZHAW25-CW1501 - pH
+ZHAW25-CW1501;td;ZHAW25-CW1501 - td
+ZHAW25-CW1501;td.1;ZHAW25-CW1501 - td.1
+ZHAW25-CW1501;µ (Cellcount);ZHAW25-CW1501 - µ (Cellcount)
+ZHAW25-CW1501;µ (OD);ZHAW25-CW1501 - µ (OD)
+ZHAW25-CW1502;ACE form. Rate;ZHAW25-CW1502 - ACE form. Rate
+ZHAW25-CW1502;ACE form. Rate.1;ZHAW25-CW1502 - ACE form. Rate.1
+ZHAW25-CW1502;Acetate [mg/L];ZHAW25-CW1502 - Acetate [mg/L]
+ZHAW25-CW1502;Acid flow rate [mL/h];ZHAW25-CW1502 - Acid flow rate [mL/h]
+ZHAW25-CW1502;Acid volume pumped [mL];ZHAW25-CW1502 - Acid volume pumped [mL]
+ZHAW25-CW1502;Air flow [mL/min];ZHAW25-CW1502 - Air flow [mL/min]
+ZHAW25-CW1502;Antifoam volume pumped [mL];ZHAW25-CW1502 - Antifoam volume pumped [mL]
+ZHAW25-CW1502;Base flow rate [mL/h];ZHAW25-CW1502 - Base flow rate [mL/h]
+ZHAW25-CW1502;Base volume pumped [mL];ZHAW25-CW1502 - Base volume pumped [mL]
+ZHAW25-CW1502;CC measured;ZHAW25-CW1502 - CC measured
+ZHAW25-CW1502;CC pred;ZHAW25-CW1502 - CC pred
+ZHAW25-CW1502;Cellcount [Cells/mL];ZHAW25-CW1502 - Cellcount [Cells/mL]
+ZHAW25-CW1502;Comments;ZHAW25-CW1502 - Comments
+ZHAW25-CW1502;Condition 1;ZHAW25-CW1502 - Condition 1
+ZHAW25-CW1502;Condition 2;ZHAW25-CW1502 - Condition 2
+ZHAW25-CW1502;DO [%];ZHAW25-CW1502 - DO [%]
+ZHAW25-CW1502;Date/time;ZHAW25-CW1502 - Date/time
+ZHAW25-CW1502;Dilution CC;ZHAW25-CW1502 - Dilution CC
+ZHAW25-CW1502;Feed#1 flow rate [mL/h];ZHAW25-CW1502 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1502;Feed#1 volume pumped [mL];ZHAW25-CW1502 - Feed#1 volume pumped [mL]
+ZHAW25-CW1502;Feed#1 volume since reset;ZHAW25-CW1502 - Feed#1 volume since reset
+ZHAW25-CW1502;Feed#2 flow rate [mL/h];ZHAW25-CW1502 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1502;Feed#2 volume pumped [mL];ZHAW25-CW1502 - Feed#2 volume pumped [mL]
+ZHAW25-CW1502;Glc feeded;ZHAW25-CW1502 - Glc feeded
+ZHAW25-CW1502;Glc uptake rate;ZHAW25-CW1502 - Glc uptake rate
+ZHAW25-CW1502;Glc uptake rate.1;ZHAW25-CW1502 - Glc uptake rate.1
+ZHAW25-CW1502;Glucose [g/L];ZHAW25-CW1502 - Glucose [g/L]
+ZHAW25-CW1502;IgG [mg/L];ZHAW25-CW1502 - IgG [mg/L]
+ZHAW25-CW1502;IgG/OD;ZHAW25-CW1502 - IgG/OD
+ZHAW25-CW1502;Inlet CO2%;ZHAW25-CW1502 - Inlet CO2%
+ZHAW25-CW1502;Inlet O2%;ZHAW25-CW1502 - Inlet O2%
+ZHAW25-CW1502;Mean diameter [µm];ZHAW25-CW1502 - Mean diameter [µm]
+ZHAW25-CW1502;NH3 [mM];ZHAW25-CW1502 - NH3 [mM]
+ZHAW25-CW1502;NH3 form. Rate;ZHAW25-CW1502 - NH3 form. Rate
+ZHAW25-CW1502;NH3 form. Rate.1;ZHAW25-CW1502 - NH3 form. Rate.1
+ZHAW25-CW1502;O2 flow [mL/min];ZHAW25-CW1502 - O2 flow [mL/min]
+ZHAW25-CW1502;OD [-];ZHAW25-CW1502 - OD [-]
+ZHAW25-CW1502;OD dilution;ZHAW25-CW1502 - OD dilution
+ZHAW25-CW1502;OD measure;ZHAW25-CW1502 - OD measure
+ZHAW25-CW1502;OD pred;ZHAW25-CW1502 - OD pred
+ZHAW25-CW1502;Off-gas CO2%;ZHAW25-CW1502 - Off-gas CO2%
+ZHAW25-CW1502;Off-gas O2%;ZHAW25-CW1502 - Off-gas O2%
+ZHAW25-CW1502;Osm [mOsm/kg];ZHAW25-CW1502 - Osm [mOsm/kg]
+ZHAW25-CW1502;Peak diameter [µm];ZHAW25-CW1502 - Peak diameter [µm]
+ZHAW25-CW1502;Phase;ZHAW25-CW1502 - Phase
+ZHAW25-CW1502;Sampling events;ZHAW25-CW1502 - Sampling events
+ZHAW25-CW1502;Stir speed [rpm];ZHAW25-CW1502 - Stir speed [rpm]
+ZHAW25-CW1502;Temperature [°C];ZHAW25-CW1502 - Temperature [°C]
+ZHAW25-CW1502;Total gas flow [mL/min];ZHAW25-CW1502 - Total gas flow [mL/min]
+ZHAW25-CW1502;Value Condition 1;ZHAW25-CW1502 - Value Condition 1
+ZHAW25-CW1502;Value Condition 2;ZHAW25-CW1502 - Value Condition 2
+ZHAW25-CW1502;Volume [mL];ZHAW25-CW1502 - Volume [mL]
+ZHAW25-CW1502;pH;ZHAW25-CW1502 - pH
+ZHAW25-CW1502;td;ZHAW25-CW1502 - td
+ZHAW25-CW1502;td.1;ZHAW25-CW1502 - td.1
+ZHAW25-CW1502;µ (Cellcount);ZHAW25-CW1502 - µ (Cellcount)
+ZHAW25-CW1502;µ (OD);ZHAW25-CW1502 - µ (OD)
+ZHAW25-CW1805;ACE form. Rate;ZHAW25-CW1805 - ACE form. Rate
+ZHAW25-CW1805;ACE form. Rate.1;ZHAW25-CW1805 - ACE form. Rate.1
+ZHAW25-CW1805;Acetate [mg/L];ZHAW25-CW1805 - Acetate [mg/L]
+ZHAW25-CW1805;Acid flow rate [mL/h];ZHAW25-CW1805 - Acid flow rate [mL/h]
+ZHAW25-CW1805;Acid volume pumped [mL];ZHAW25-CW1805 - Acid volume pumped [mL]
+ZHAW25-CW1805;Air (headspace) flow;ZHAW25-CW1805 - Air (headspace) flow
+ZHAW25-CW1805;Air flow [mL/min];ZHAW25-CW1805 - Air flow [mL/min]
+ZHAW25-CW1805;Antifoam flow rate [mL/h];ZHAW25-CW1805 - Antifoam flow rate [mL/h]
+ZHAW25-CW1805;Antifoam volume pumped [mL];ZHAW25-CW1805 - Antifoam volume pumped [mL]
+ZHAW25-CW1805;Base flow rate [mL/h];ZHAW25-CW1805 - Base flow rate [mL/h]
+ZHAW25-CW1805;Base volume pumped [mL];ZHAW25-CW1805 - Base volume pumped [mL]
+ZHAW25-CW1805;Bioreactor pressure reading;ZHAW25-CW1805 - Bioreactor pressure reading
+ZHAW25-CW1805;CC measured;ZHAW25-CW1805 - CC measured
+ZHAW25-CW1805;CC pred;ZHAW25-CW1805 - CC pred
+ZHAW25-CW1805;CO2 flow [mL/min];ZHAW25-CW1805 - CO2 flow [mL/min]
+ZHAW25-CW1805;Cellcount [Cells/mL];ZHAW25-CW1805 - Cellcount [Cells/mL]
+ZHAW25-CW1805;Comments;ZHAW25-CW1805 - Comments
+ZHAW25-CW1805;DO [%];ZHAW25-CW1805 - DO [%]
+ZHAW25-CW1805;Date/time;ZHAW25-CW1805 - Date/time
+ZHAW25-CW1805;Dilution CC;ZHAW25-CW1805 - Dilution CC
+ZHAW25-CW1805;Feed#1 flow rate [mL/h];ZHAW25-CW1805 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1805;Feed#1 volume pumped [mL];ZHAW25-CW1805 - Feed#1 volume pumped [mL]
+ZHAW25-CW1805;Glc feeded;ZHAW25-CW1805 - Glc feeded
+ZHAW25-CW1805;Glc uptake rate;ZHAW25-CW1805 - Glc uptake rate
+ZHAW25-CW1805;Glc uptake rate.1;ZHAW25-CW1805 - Glc uptake rate.1
+ZHAW25-CW1805;Glucose [g/L];ZHAW25-CW1805 - Glucose [g/L]
+ZHAW25-CW1805;IgG [mg/L];ZHAW25-CW1805 - IgG [mg/L]
+ZHAW25-CW1805;IgG/OD;ZHAW25-CW1805 - IgG/OD
+ZHAW25-CW1805;Inlet CO2%;ZHAW25-CW1805 - Inlet CO2%
+ZHAW25-CW1805;Inlet O2%;ZHAW25-CW1805 - Inlet O2%
+ZHAW25-CW1805;Mean diameter [µm];ZHAW25-CW1805 - Mean diameter [µm]
+ZHAW25-CW1805;NH3 [mM];ZHAW25-CW1805 - NH3 [mM]
+ZHAW25-CW1805;NH3 form. Rate;ZHAW25-CW1805 - NH3 form. Rate
+ZHAW25-CW1805;NH3 form. Rate.1;ZHAW25-CW1805 - NH3 form. Rate.1
+ZHAW25-CW1805;O2 flow [mL/min];ZHAW25-CW1805 - O2 flow [mL/min]
+ZHAW25-CW1805;OD [-];ZHAW25-CW1805 - OD [-]
+ZHAW25-CW1805;OD dilution;ZHAW25-CW1805 - OD dilution
+ZHAW25-CW1805;OD measure;ZHAW25-CW1805 - OD measure
+ZHAW25-CW1805;OD pred;ZHAW25-CW1805 - OD pred
+ZHAW25-CW1805;Off-gas CO2%;ZHAW25-CW1805 - Off-gas CO2%
+ZHAW25-CW1805;Off-gas O2%;ZHAW25-CW1805 - Off-gas O2%
+ZHAW25-CW1805;Osm [mOsm/kg];ZHAW25-CW1805 - Osm [mOsm/kg]
+ZHAW25-CW1805;Peak diameter [µm];ZHAW25-CW1805 - Peak diameter [µm]
+ZHAW25-CW1805;Phase;ZHAW25-CW1805 - Phase
+ZHAW25-CW1805;Sampling events;ZHAW25-CW1805 - Sampling events
+ZHAW25-CW1805;Stir speed [rpm];ZHAW25-CW1805 - Stir speed [rpm]
+ZHAW25-CW1805;Temperature [°C];ZHAW25-CW1805 - Temperature [°C]
+ZHAW25-CW1805;Total gas flow [mL/min];ZHAW25-CW1805 - Total gas flow [mL/min]
+ZHAW25-CW1805;Volume [mL];ZHAW25-CW1805 - Volume [mL]
+ZHAW25-CW1805;pH;ZHAW25-CW1805 - pH
+ZHAW25-CW1805;td;ZHAW25-CW1805 - td
+ZHAW25-CW1805;td.1;ZHAW25-CW1805 - td.1
+ZHAW25-CW1805;µ (Cellcount);ZHAW25-CW1805 - µ (Cellcount)
+ZHAW25-CW1805;µ (OD);ZHAW25-CW1805 - µ (OD)
+ZHAW25-CW1806;ACE form. Rate;ZHAW25-CW1806 - ACE form. Rate
+ZHAW25-CW1806;ACE form. Rate.1;ZHAW25-CW1806 - ACE form. Rate.1
+ZHAW25-CW1806;Acetate [mg/L];ZHAW25-CW1806 - Acetate [mg/L]
+ZHAW25-CW1806;Acid flow rate [mL/h];ZHAW25-CW1806 - Acid flow rate [mL/h]
+ZHAW25-CW1806;Acid volume pumped [mL];ZHAW25-CW1806 - Acid volume pumped [mL]
+ZHAW25-CW1806;Air (headspace) flow;ZHAW25-CW1806 - Air (headspace) flow
+ZHAW25-CW1806;Air flow [mL/min];ZHAW25-CW1806 - Air flow [mL/min]
+ZHAW25-CW1806;Antifoam flow rate [mL/h];ZHAW25-CW1806 - Antifoam flow rate [mL/h]
+ZHAW25-CW1806;Antifoam volume pumped [mL];ZHAW25-CW1806 - Antifoam volume pumped [mL]
+ZHAW25-CW1806;Base flow rate [mL/h];ZHAW25-CW1806 - Base flow rate [mL/h]
+ZHAW25-CW1806;Base volume pumped [mL];ZHAW25-CW1806 - Base volume pumped [mL]
+ZHAW25-CW1806;Bioreactor pressure reading;ZHAW25-CW1806 - Bioreactor pressure reading
+ZHAW25-CW1806;CC measured;ZHAW25-CW1806 - CC measured
+ZHAW25-CW1806;CC pred;ZHAW25-CW1806 - CC pred
+ZHAW25-CW1806;CO2 flow [mL/min];ZHAW25-CW1806 - CO2 flow [mL/min]
+ZHAW25-CW1806;Cellcount [Cells/mL];ZHAW25-CW1806 - Cellcount [Cells/mL]
+ZHAW25-CW1806;Comments;ZHAW25-CW1806 - Comments
+ZHAW25-CW1806;DO [%];ZHAW25-CW1806 - DO [%]
+ZHAW25-CW1806;Date/time;ZHAW25-CW1806 - Date/time
+ZHAW25-CW1806;Dilution CC;ZHAW25-CW1806 - Dilution CC
+ZHAW25-CW1806;Feed#1 flow rate [mL/h];ZHAW25-CW1806 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1806;Feed#1 volume pumped [mL];ZHAW25-CW1806 - Feed#1 volume pumped [mL]
+ZHAW25-CW1806;Glc feeded;ZHAW25-CW1806 - Glc feeded
+ZHAW25-CW1806;Glc uptake rate;ZHAW25-CW1806 - Glc uptake rate
+ZHAW25-CW1806;Glc uptake rate.1;ZHAW25-CW1806 - Glc uptake rate.1
+ZHAW25-CW1806;Glucose [g/L];ZHAW25-CW1806 - Glucose [g/L]
+ZHAW25-CW1806;IgG [mg/L];ZHAW25-CW1806 - IgG [mg/L]
+ZHAW25-CW1806;IgG/OD;ZHAW25-CW1806 - IgG/OD
+ZHAW25-CW1806;Inlet CO2%;ZHAW25-CW1806 - Inlet CO2%
+ZHAW25-CW1806;Inlet O2%;ZHAW25-CW1806 - Inlet O2%
+ZHAW25-CW1806;Mean diameter [µm];ZHAW25-CW1806 - Mean diameter [µm]
+ZHAW25-CW1806;NH3 [mM];ZHAW25-CW1806 - NH3 [mM]
+ZHAW25-CW1806;NH3 form. Rate;ZHAW25-CW1806 - NH3 form. Rate
+ZHAW25-CW1806;NH3 form. Rate.1;ZHAW25-CW1806 - NH3 form. Rate.1
+ZHAW25-CW1806;O2 flow [mL/min];ZHAW25-CW1806 - O2 flow [mL/min]
+ZHAW25-CW1806;OD [-];ZHAW25-CW1806 - OD [-]
+ZHAW25-CW1806;OD dilution;ZHAW25-CW1806 - OD dilution
+ZHAW25-CW1806;OD measure;ZHAW25-CW1806 - OD measure
+ZHAW25-CW1806;OD pred;ZHAW25-CW1806 - OD pred
+ZHAW25-CW1806;Off-gas CO2%;ZHAW25-CW1806 - Off-gas CO2%
+ZHAW25-CW1806;Off-gas O2%;ZHAW25-CW1806 - Off-gas O2%
+ZHAW25-CW1806;Osm [mOsm/kg];ZHAW25-CW1806 - Osm [mOsm/kg]
+ZHAW25-CW1806;Peak diameter [µm];ZHAW25-CW1806 - Peak diameter [µm]
+ZHAW25-CW1806;Phase;ZHAW25-CW1806 - Phase
+ZHAW25-CW1806;Sampling events;ZHAW25-CW1806 - Sampling events
+ZHAW25-CW1806;Stir speed [rpm];ZHAW25-CW1806 - Stir speed [rpm]
+ZHAW25-CW1806;Temperature [°C];ZHAW25-CW1806 - Temperature [°C]
+ZHAW25-CW1806;Total gas flow [mL/min];ZHAW25-CW1806 - Total gas flow [mL/min]
+ZHAW25-CW1806;Volume [mL];ZHAW25-CW1806 - Volume [mL]
+ZHAW25-CW1806;pH;ZHAW25-CW1806 - pH
+ZHAW25-CW1806;td;ZHAW25-CW1806 - td
+ZHAW25-CW1806;td.1;ZHAW25-CW1806 - td.1
+ZHAW25-CW1806;µ (Cellcount);ZHAW25-CW1806 - µ (Cellcount)
+ZHAW25-CW1806;µ (OD);ZHAW25-CW1806 - µ (OD)
+ZHAW25-CW1807;ACE form. Rate;ZHAW25-CW1807 - ACE form. Rate
+ZHAW25-CW1807;ACE form. Rate.1;ZHAW25-CW1807 - ACE form. Rate.1
+ZHAW25-CW1807;Acetate [mg/L];ZHAW25-CW1807 - Acetate [mg/L]
+ZHAW25-CW1807;Acid flow rate [mL/h];ZHAW25-CW1807 - Acid flow rate [mL/h]
+ZHAW25-CW1807;Acid volume pumped [mL];ZHAW25-CW1807 - Acid volume pumped [mL]
+ZHAW25-CW1807;Air (headspace) flow;ZHAW25-CW1807 - Air (headspace) flow
+ZHAW25-CW1807;Air flow [mL/min];ZHAW25-CW1807 - Air flow [mL/min]
+ZHAW25-CW1807;Antifoam flow rate [mL/h];ZHAW25-CW1807 - Antifoam flow rate [mL/h]
+ZHAW25-CW1807;Antifoam volume pumped [mL];ZHAW25-CW1807 - Antifoam volume pumped [mL]
+ZHAW25-CW1807;Base flow rate [mL/h];ZHAW25-CW1807 - Base flow rate [mL/h]
+ZHAW25-CW1807;Base volume pumped [mL];ZHAW25-CW1807 - Base volume pumped [mL]
+ZHAW25-CW1807;Bioreactor pressure reading;ZHAW25-CW1807 - Bioreactor pressure reading
+ZHAW25-CW1807;CC measured;ZHAW25-CW1807 - CC measured
+ZHAW25-CW1807;CC pred;ZHAW25-CW1807 - CC pred
+ZHAW25-CW1807;CO2 flow [mL/min];ZHAW25-CW1807 - CO2 flow [mL/min]
+ZHAW25-CW1807;Cellcount [Cells/mL];ZHAW25-CW1807 - Cellcount [Cells/mL]
+ZHAW25-CW1807;Comments;ZHAW25-CW1807 - Comments
+ZHAW25-CW1807;Condition 1;ZHAW25-CW1807 - Condition 1
+ZHAW25-CW1807;Condition 2;ZHAW25-CW1807 - Condition 2
+ZHAW25-CW1807;DO [%];ZHAW25-CW1807 - DO [%]
+ZHAW25-CW1807;Date/time;ZHAW25-CW1807 - Date/time
+ZHAW25-CW1807;Dilution CC;ZHAW25-CW1807 - Dilution CC
+ZHAW25-CW1807;Feed#1 flow rate [mL/h];ZHAW25-CW1807 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1807;Feed#1 volume pumped [mL];ZHAW25-CW1807 - Feed#1 volume pumped [mL]
+ZHAW25-CW1807;Glc feeded;ZHAW25-CW1807 - Glc feeded
+ZHAW25-CW1807;Glc uptake rate;ZHAW25-CW1807 - Glc uptake rate
+ZHAW25-CW1807;Glc uptake rate.1;ZHAW25-CW1807 - Glc uptake rate.1
+ZHAW25-CW1807;Glucose [g/L];ZHAW25-CW1807 - Glucose [g/L]
+ZHAW25-CW1807;IgG [mg/L];ZHAW25-CW1807 - IgG [mg/L]
+ZHAW25-CW1807;IgG/OD;ZHAW25-CW1807 - IgG/OD
+ZHAW25-CW1807;Inlet CO2%;ZHAW25-CW1807 - Inlet CO2%
+ZHAW25-CW1807;Inlet O2%;ZHAW25-CW1807 - Inlet O2%
+ZHAW25-CW1807;Mean diameter [µm];ZHAW25-CW1807 - Mean diameter [µm]
+ZHAW25-CW1807;NH3 [mM];ZHAW25-CW1807 - NH3 [mM]
+ZHAW25-CW1807;NH3 form. Rate;ZHAW25-CW1807 - NH3 form. Rate
+ZHAW25-CW1807;NH3 form. Rate.1;ZHAW25-CW1807 - NH3 form. Rate.1
+ZHAW25-CW1807;O2 flow [mL/min];ZHAW25-CW1807 - O2 flow [mL/min]
+ZHAW25-CW1807;OD [-];ZHAW25-CW1807 - OD [-]
+ZHAW25-CW1807;OD dilution;ZHAW25-CW1807 - OD dilution
+ZHAW25-CW1807;OD measure;ZHAW25-CW1807 - OD measure
+ZHAW25-CW1807;OD pred;ZHAW25-CW1807 - OD pred
+ZHAW25-CW1807;Off-gas CO2%;ZHAW25-CW1807 - Off-gas CO2%
+ZHAW25-CW1807;Off-gas O2%;ZHAW25-CW1807 - Off-gas O2%
+ZHAW25-CW1807;Osm [mOsm/kg];ZHAW25-CW1807 - Osm [mOsm/kg]
+ZHAW25-CW1807;Peak diameter [µm];ZHAW25-CW1807 - Peak diameter [µm]
+ZHAW25-CW1807;Phase;ZHAW25-CW1807 - Phase
+ZHAW25-CW1807;Sampling events;ZHAW25-CW1807 - Sampling events
+ZHAW25-CW1807;Stir speed [rpm];ZHAW25-CW1807 - Stir speed [rpm]
+ZHAW25-CW1807;Temperature [°C];ZHAW25-CW1807 - Temperature [°C]
+ZHAW25-CW1807;Total gas flow [mL/min];ZHAW25-CW1807 - Total gas flow [mL/min]
+ZHAW25-CW1807;Value Condition 1;ZHAW25-CW1807 - Value Condition 1
+ZHAW25-CW1807;Value Condition 2;ZHAW25-CW1807 - Value Condition 2
+ZHAW25-CW1807;Volume [mL];ZHAW25-CW1807 - Volume [mL]
+ZHAW25-CW1807;pH;ZHAW25-CW1807 - pH
+ZHAW25-CW1807;td;ZHAW25-CW1807 - td
+ZHAW25-CW1807;td.1;ZHAW25-CW1807 - td.1
+ZHAW25-CW1807;µ (Cellcount);ZHAW25-CW1807 - µ (Cellcount)
+ZHAW25-CW1807;µ (OD);ZHAW25-CW1807 - µ (OD)
+ZHAW25-CW1808;ACE form. Rate;ZHAW25-CW1808 - ACE form. Rate
+ZHAW25-CW1808;ACE form. Rate.1;ZHAW25-CW1808 - ACE form. Rate.1
+ZHAW25-CW1808;Acetate [mg/L];ZHAW25-CW1808 - Acetate [mg/L]
+ZHAW25-CW1808;Acid flow rate [mL/h];ZHAW25-CW1808 - Acid flow rate [mL/h]
+ZHAW25-CW1808;Acid volume pumped [mL];ZHAW25-CW1808 - Acid volume pumped [mL]
+ZHAW25-CW1808;Air (headspace) flow;ZHAW25-CW1808 - Air (headspace) flow
+ZHAW25-CW1808;Air flow [mL/min];ZHAW25-CW1808 - Air flow [mL/min]
+ZHAW25-CW1808;Antifoam flow rate [mL/h];ZHAW25-CW1808 - Antifoam flow rate [mL/h]
+ZHAW25-CW1808;Antifoam volume pumped [mL];ZHAW25-CW1808 - Antifoam volume pumped [mL]
+ZHAW25-CW1808;Base flow rate [mL/h];ZHAW25-CW1808 - Base flow rate [mL/h]
+ZHAW25-CW1808;Base volume pumped [mL];ZHAW25-CW1808 - Base volume pumped [mL]
+ZHAW25-CW1808;Bioreactor pressure reading;ZHAW25-CW1808 - Bioreactor pressure reading
+ZHAW25-CW1808;CC measured;ZHAW25-CW1808 - CC measured
+ZHAW25-CW1808;CC pred;ZHAW25-CW1808 - CC pred
+ZHAW25-CW1808;CO2 flow [mL/min];ZHAW25-CW1808 - CO2 flow [mL/min]
+ZHAW25-CW1808;Cellcount [Cells/mL];ZHAW25-CW1808 - Cellcount [Cells/mL]
+ZHAW25-CW1808;Comments;ZHAW25-CW1808 - Comments
+ZHAW25-CW1808;Condition 1;ZHAW25-CW1808 - Condition 1
+ZHAW25-CW1808;Condition 2;ZHAW25-CW1808 - Condition 2
+ZHAW25-CW1808;DO [%];ZHAW25-CW1808 - DO [%]
+ZHAW25-CW1808;Date/time;ZHAW25-CW1808 - Date/time
+ZHAW25-CW1808;Dilution CC;ZHAW25-CW1808 - Dilution CC
+ZHAW25-CW1808;Feed#1 flow rate [mL/h];ZHAW25-CW1808 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1808;Feed#1 volume pumped [mL];ZHAW25-CW1808 - Feed#1 volume pumped [mL]
+ZHAW25-CW1808;Glc feeded;ZHAW25-CW1808 - Glc feeded
+ZHAW25-CW1808;Glc uptake rate;ZHAW25-CW1808 - Glc uptake rate
+ZHAW25-CW1808;Glc uptake rate.1;ZHAW25-CW1808 - Glc uptake rate.1
+ZHAW25-CW1808;Glucose [g/L];ZHAW25-CW1808 - Glucose [g/L]
+ZHAW25-CW1808;IgG [mg/L];ZHAW25-CW1808 - IgG [mg/L]
+ZHAW25-CW1808;IgG/OD;ZHAW25-CW1808 - IgG/OD
+ZHAW25-CW1808;Inlet CO2%;ZHAW25-CW1808 - Inlet CO2%
+ZHAW25-CW1808;Inlet O2%;ZHAW25-CW1808 - Inlet O2%
+ZHAW25-CW1808;Mean diameter [µm];ZHAW25-CW1808 - Mean diameter [µm]
+ZHAW25-CW1808;NH3 [mM];ZHAW25-CW1808 - NH3 [mM]
+ZHAW25-CW1808;NH3 form. Rate;ZHAW25-CW1808 - NH3 form. Rate
+ZHAW25-CW1808;NH3 form. Rate.1;ZHAW25-CW1808 - NH3 form. Rate.1
+ZHAW25-CW1808;O2 flow [mL/min];ZHAW25-CW1808 - O2 flow [mL/min]
+ZHAW25-CW1808;OD [-];ZHAW25-CW1808 - OD [-]
+ZHAW25-CW1808;OD dilution;ZHAW25-CW1808 - OD dilution
+ZHAW25-CW1808;OD measure;ZHAW25-CW1808 - OD measure
+ZHAW25-CW1808;OD pred;ZHAW25-CW1808 - OD pred
+ZHAW25-CW1808;Off-gas CO2%;ZHAW25-CW1808 - Off-gas CO2%
+ZHAW25-CW1808;Off-gas O2%;ZHAW25-CW1808 - Off-gas O2%
+ZHAW25-CW1808;Osm [mOsm/kg];ZHAW25-CW1808 - Osm [mOsm/kg]
+ZHAW25-CW1808;Peak diameter [µm];ZHAW25-CW1808 - Peak diameter [µm]
+ZHAW25-CW1808;Phase;ZHAW25-CW1808 - Phase
+ZHAW25-CW1808;Sampling events;ZHAW25-CW1808 - Sampling events
+ZHAW25-CW1808;Stir speed [rpm];ZHAW25-CW1808 - Stir speed [rpm]
+ZHAW25-CW1808;Temperature [°C];ZHAW25-CW1808 - Temperature [°C]
+ZHAW25-CW1808;Total gas flow [mL/min];ZHAW25-CW1808 - Total gas flow [mL/min]
+ZHAW25-CW1808;Value Condition 1;ZHAW25-CW1808 - Value Condition 1
+ZHAW25-CW1808;Value Condition 2;ZHAW25-CW1808 - Value Condition 2
+ZHAW25-CW1808;Volume [mL];ZHAW25-CW1808 - Volume [mL]
+ZHAW25-CW1808;pH;ZHAW25-CW1808 - pH
+ZHAW25-CW1808;td;ZHAW25-CW1808 - td
+ZHAW25-CW1808;td.1;ZHAW25-CW1808 - td.1
+ZHAW25-CW1808;µ (Cellcount);ZHAW25-CW1808 - µ (Cellcount)
+ZHAW25-CW1808;µ (OD);ZHAW25-CW1808 - µ (OD)
+ZHAW25-CW1901;ACE form. Rate;ZHAW25-CW1901 - ACE form. Rate
+ZHAW25-CW1901;ACE form. Rate.1;ZHAW25-CW1901 - ACE form. Rate.1
+ZHAW25-CW1901;Acetate [mg/L];ZHAW25-CW1901 - Acetate [mg/L]
+ZHAW25-CW1901;Acid flow rate [mL/h];ZHAW25-CW1901 - Acid flow rate [mL/h]
+ZHAW25-CW1901;Acid volume pumped [mL];ZHAW25-CW1901 - Acid volume pumped [mL]
+ZHAW25-CW1901;Air (headspace) flow;ZHAW25-CW1901 - Air (headspace) flow
+ZHAW25-CW1901;Air flow [mL/min];ZHAW25-CW1901 - Air flow [mL/min]
+ZHAW25-CW1901;Antifoam flow rate [mL/h];ZHAW25-CW1901 - Antifoam flow rate [mL/h]
+ZHAW25-CW1901;Antifoam volume pumped [mL];ZHAW25-CW1901 - Antifoam volume pumped [mL]
+ZHAW25-CW1901;Base flow rate [mL/h];ZHAW25-CW1901 - Base flow rate [mL/h]
+ZHAW25-CW1901;Base volume pumped [mL];ZHAW25-CW1901 - Base volume pumped [mL]
+ZHAW25-CW1901;Bioreactor pressure reading;ZHAW25-CW1901 - Bioreactor pressure reading
+ZHAW25-CW1901;CC measured;ZHAW25-CW1901 - CC measured
+ZHAW25-CW1901;CC pred;ZHAW25-CW1901 - CC pred
+ZHAW25-CW1901;CO2 flow [mL/min];ZHAW25-CW1901 - CO2 flow [mL/min]
+ZHAW25-CW1901;Cellcount [Cells/mL];ZHAW25-CW1901 - Cellcount [Cells/mL]
+ZHAW25-CW1901;Comments;ZHAW25-CW1901 - Comments
+ZHAW25-CW1901;DO [%];ZHAW25-CW1901 - DO [%]
+ZHAW25-CW1901;Date/time;ZHAW25-CW1901 - Date/time
+ZHAW25-CW1901;Dilution CC;ZHAW25-CW1901 - Dilution CC
+ZHAW25-CW1901;Feed#1 flow rate [mL/h];ZHAW25-CW1901 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1901;Feed#1 volume pumped [mL];ZHAW25-CW1901 - Feed#1 volume pumped [mL]
+ZHAW25-CW1901;Feed#2 flow rate [mL/h];ZHAW25-CW1901 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1901;Feed#2 volume pumped [mL];ZHAW25-CW1901 - Feed#2 volume pumped [mL]
+ZHAW25-CW1901;Foam sensor;ZHAW25-CW1901 - Foam sensor
+ZHAW25-CW1901;Glc feeded;ZHAW25-CW1901 - Glc feeded
+ZHAW25-CW1901;Glc uptake rate;ZHAW25-CW1901 - Glc uptake rate
+ZHAW25-CW1901;Glc uptake rate.1;ZHAW25-CW1901 - Glc uptake rate.1
+ZHAW25-CW1901;Glucose [g/L];ZHAW25-CW1901 - Glucose [g/L]
+ZHAW25-CW1901;IgG [mg/L];ZHAW25-CW1901 - IgG [mg/L]
+ZHAW25-CW1901;IgG/OD;ZHAW25-CW1901 - IgG/OD
+ZHAW25-CW1901;Inlet CO2%;ZHAW25-CW1901 - Inlet CO2%
+ZHAW25-CW1901;Inlet O2%;ZHAW25-CW1901 - Inlet O2%
+ZHAW25-CW1901;Mean diameter [µm];ZHAW25-CW1901 - Mean diameter [µm]
+ZHAW25-CW1901;NH3 [mM];ZHAW25-CW1901 - NH3 [mM]
+ZHAW25-CW1901;NH3 form. Rate;ZHAW25-CW1901 - NH3 form. Rate
+ZHAW25-CW1901;NH3 form. Rate.1;ZHAW25-CW1901 - NH3 form. Rate.1
+ZHAW25-CW1901;O2 flow [mL/min];ZHAW25-CW1901 - O2 flow [mL/min]
+ZHAW25-CW1901;OD [-];ZHAW25-CW1901 - OD [-]
+ZHAW25-CW1901;OD dilution;ZHAW25-CW1901 - OD dilution
+ZHAW25-CW1901;OD measure;ZHAW25-CW1901 - OD measure
+ZHAW25-CW1901;OD pred;ZHAW25-CW1901 - OD pred
+ZHAW25-CW1901;Off-gas CO2%;ZHAW25-CW1901 - Off-gas CO2%
+ZHAW25-CW1901;Off-gas O2%;ZHAW25-CW1901 - Off-gas O2%
+ZHAW25-CW1901;Osm [mOsm/kg];ZHAW25-CW1901 - Osm [mOsm/kg]
+ZHAW25-CW1901;Peak diameter [µm];ZHAW25-CW1901 - Peak diameter [µm]
+ZHAW25-CW1901;Phase;ZHAW25-CW1901 - Phase
+ZHAW25-CW1901;Sampling events;ZHAW25-CW1901 - Sampling events
+ZHAW25-CW1901;Stir speed [rpm];ZHAW25-CW1901 - Stir speed [rpm]
+ZHAW25-CW1901;Temperature [°C];ZHAW25-CW1901 - Temperature [°C]
+ZHAW25-CW1901;Total gas flow [mL/min];ZHAW25-CW1901 - Total gas flow [mL/min]
+ZHAW25-CW1901;Volume [mL];ZHAW25-CW1901 - Volume [mL]
+ZHAW25-CW1901;pH;ZHAW25-CW1901 - pH
+ZHAW25-CW1901;td;ZHAW25-CW1901 - td
+ZHAW25-CW1901;td.1;ZHAW25-CW1901 - td.1
+ZHAW25-CW1901;µ (Cellcount);ZHAW25-CW1901 - µ (Cellcount)
+ZHAW25-CW1901;µ (OD);ZHAW25-CW1901 - µ (OD)
+ZHAW25-CW1902;ACE form. Rate;ZHAW25-CW1902 - ACE form. Rate
+ZHAW25-CW1902;ACE form. Rate.1;ZHAW25-CW1902 - ACE form. Rate.1
+ZHAW25-CW1902;Acetate [mg/L];ZHAW25-CW1902 - Acetate [mg/L]
+ZHAW25-CW1902;Acid flow rate [mL/h];ZHAW25-CW1902 - Acid flow rate [mL/h]
+ZHAW25-CW1902;Acid volume pumped [mL];ZHAW25-CW1902 - Acid volume pumped [mL]
+ZHAW25-CW1902;Air (headspace) flow;ZHAW25-CW1902 - Air (headspace) flow
+ZHAW25-CW1902;Air flow [mL/min];ZHAW25-CW1902 - Air flow [mL/min]
+ZHAW25-CW1902;Antifoam flow rate [mL/h];ZHAW25-CW1902 - Antifoam flow rate [mL/h]
+ZHAW25-CW1902;Antifoam volume pumped [mL];ZHAW25-CW1902 - Antifoam volume pumped [mL]
+ZHAW25-CW1902;Base flow rate [mL/h];ZHAW25-CW1902 - Base flow rate [mL/h]
+ZHAW25-CW1902;Base volume pumped [mL];ZHAW25-CW1902 - Base volume pumped [mL]
+ZHAW25-CW1902;Bioreactor pressure reading;ZHAW25-CW1902 - Bioreactor pressure reading
+ZHAW25-CW1902;CC measured;ZHAW25-CW1902 - CC measured
+ZHAW25-CW1902;CC pred;ZHAW25-CW1902 - CC pred
+ZHAW25-CW1902;CO2 flow [mL/min];ZHAW25-CW1902 - CO2 flow [mL/min]
+ZHAW25-CW1902;Cellcount [Cells/mL];ZHAW25-CW1902 - Cellcount [Cells/mL]
+ZHAW25-CW1902;Comments;ZHAW25-CW1902 - Comments
+ZHAW25-CW1902;DO [%];ZHAW25-CW1902 - DO [%]
+ZHAW25-CW1902;Date/time;ZHAW25-CW1902 - Date/time
+ZHAW25-CW1902;Dilution CC;ZHAW25-CW1902 - Dilution CC
+ZHAW25-CW1902;Feed#1 flow rate [mL/h];ZHAW25-CW1902 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1902;Feed#1 volume pumped [mL];ZHAW25-CW1902 - Feed#1 volume pumped [mL]
+ZHAW25-CW1902;Feed#2 flow rate [mL/h];ZHAW25-CW1902 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1902;Feed#2 volume pumped [mL];ZHAW25-CW1902 - Feed#2 volume pumped [mL]
+ZHAW25-CW1902;Foam sensor;ZHAW25-CW1902 - Foam sensor
+ZHAW25-CW1902;Glc feeded;ZHAW25-CW1902 - Glc feeded
+ZHAW25-CW1902;Glc uptake rate;ZHAW25-CW1902 - Glc uptake rate
+ZHAW25-CW1902;Glc uptake rate.1;ZHAW25-CW1902 - Glc uptake rate.1
+ZHAW25-CW1902;Glucose [g/L];ZHAW25-CW1902 - Glucose [g/L]
+ZHAW25-CW1902;IgG [mg/L];ZHAW25-CW1902 - IgG [mg/L]
+ZHAW25-CW1902;IgG/OD;ZHAW25-CW1902 - IgG/OD
+ZHAW25-CW1902;Inlet CO2%;ZHAW25-CW1902 - Inlet CO2%
+ZHAW25-CW1902;Inlet O2%;ZHAW25-CW1902 - Inlet O2%
+ZHAW25-CW1902;Mean diameter [µm];ZHAW25-CW1902 - Mean diameter [µm]
+ZHAW25-CW1902;NH3 [mM];ZHAW25-CW1902 - NH3 [mM]
+ZHAW25-CW1902;NH3 form. Rate;ZHAW25-CW1902 - NH3 form. Rate
+ZHAW25-CW1902;NH3 form. Rate.1;ZHAW25-CW1902 - NH3 form. Rate.1
+ZHAW25-CW1902;O2 flow [mL/min];ZHAW25-CW1902 - O2 flow [mL/min]
+ZHAW25-CW1902;OD [-];ZHAW25-CW1902 - OD [-]
+ZHAW25-CW1902;OD dilution;ZHAW25-CW1902 - OD dilution
+ZHAW25-CW1902;OD measure;ZHAW25-CW1902 - OD measure
+ZHAW25-CW1902;OD pred;ZHAW25-CW1902 - OD pred
+ZHAW25-CW1902;Off-gas CO2%;ZHAW25-CW1902 - Off-gas CO2%
+ZHAW25-CW1902;Off-gas O2%;ZHAW25-CW1902 - Off-gas O2%
+ZHAW25-CW1902;Osm [mOsm/kg];ZHAW25-CW1902 - Osm [mOsm/kg]
+ZHAW25-CW1902;Peak diameter [µm];ZHAW25-CW1902 - Peak diameter [µm]
+ZHAW25-CW1902;Phase;ZHAW25-CW1902 - Phase
+ZHAW25-CW1902;Sampling events;ZHAW25-CW1902 - Sampling events
+ZHAW25-CW1902;Stir speed [rpm];ZHAW25-CW1902 - Stir speed [rpm]
+ZHAW25-CW1902;Temperature [°C];ZHAW25-CW1902 - Temperature [°C]
+ZHAW25-CW1902;Total gas flow [mL/min];ZHAW25-CW1902 - Total gas flow [mL/min]
+ZHAW25-CW1902;Volume [mL];ZHAW25-CW1902 - Volume [mL]
+ZHAW25-CW1902;pH;ZHAW25-CW1902 - pH
+ZHAW25-CW1902;td;ZHAW25-CW1902 - td
+ZHAW25-CW1902;td.1;ZHAW25-CW1902 - td.1
+ZHAW25-CW1902;µ (Cellcount);ZHAW25-CW1902 - µ (Cellcount)
+ZHAW25-CW1902;µ (OD);ZHAW25-CW1902 - µ (OD)
+ZHAW25-CW1903;ACE form. Rate;ZHAW25-CW1903 - ACE form. Rate
+ZHAW25-CW1903;ACE form. Rate.1;ZHAW25-CW1903 - ACE form. Rate.1
+ZHAW25-CW1903;Acetate [mg/L];ZHAW25-CW1903 - Acetate [mg/L]
+ZHAW25-CW1903;Acid flow rate [mL/h];ZHAW25-CW1903 - Acid flow rate [mL/h]
+ZHAW25-CW1903;Acid volume pumped [mL];ZHAW25-CW1903 - Acid volume pumped [mL]
+ZHAW25-CW1903;Air (headspace) flow;ZHAW25-CW1903 - Air (headspace) flow
+ZHAW25-CW1903;Air flow [mL/min];ZHAW25-CW1903 - Air flow [mL/min]
+ZHAW25-CW1903;Antifoam flow rate [mL/h];ZHAW25-CW1903 - Antifoam flow rate [mL/h]
+ZHAW25-CW1903;Antifoam volume pumped [mL];ZHAW25-CW1903 - Antifoam volume pumped [mL]
+ZHAW25-CW1903;Base flow rate [mL/h];ZHAW25-CW1903 - Base flow rate [mL/h]
+ZHAW25-CW1903;Base volume pumped [mL];ZHAW25-CW1903 - Base volume pumped [mL]
+ZHAW25-CW1903;Bioreactor pressure reading;ZHAW25-CW1903 - Bioreactor pressure reading
+ZHAW25-CW1903;CC measured;ZHAW25-CW1903 - CC measured
+ZHAW25-CW1903;CC pred;ZHAW25-CW1903 - CC pred
+ZHAW25-CW1903;CO2 flow [mL/min];ZHAW25-CW1903 - CO2 flow [mL/min]
+ZHAW25-CW1903;Cellcount [Cells/mL];ZHAW25-CW1903 - Cellcount [Cells/mL]
+ZHAW25-CW1903;Comments;ZHAW25-CW1903 - Comments
+ZHAW25-CW1903;DO [%];ZHAW25-CW1903 - DO [%]
+ZHAW25-CW1903;Date/time;ZHAW25-CW1903 - Date/time
+ZHAW25-CW1903;Dilution CC;ZHAW25-CW1903 - Dilution CC
+ZHAW25-CW1903;Feed#1 flow rate [mL/h];ZHAW25-CW1903 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1903;Feed#1 volume pumped [mL];ZHAW25-CW1903 - Feed#1 volume pumped [mL]
+ZHAW25-CW1903;Feed#2 flow rate [mL/h];ZHAW25-CW1903 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1903;Feed#2 volume pumped [mL];ZHAW25-CW1903 - Feed#2 volume pumped [mL]
+ZHAW25-CW1903;Foam sensor;ZHAW25-CW1903 - Foam sensor
+ZHAW25-CW1903;Glc feeded;ZHAW25-CW1903 - Glc feeded
+ZHAW25-CW1903;Glc uptake rate;ZHAW25-CW1903 - Glc uptake rate
+ZHAW25-CW1903;Glc uptake rate.1;ZHAW25-CW1903 - Glc uptake rate.1
+ZHAW25-CW1903;Glucose [g/L];ZHAW25-CW1903 - Glucose [g/L]
+ZHAW25-CW1903;IgG [mg/L];ZHAW25-CW1903 - IgG [mg/L]
+ZHAW25-CW1903;IgG/OD;ZHAW25-CW1903 - IgG/OD
+ZHAW25-CW1903;Inlet CO2%;ZHAW25-CW1903 - Inlet CO2%
+ZHAW25-CW1903;Inlet O2%;ZHAW25-CW1903 - Inlet O2%
+ZHAW25-CW1903;Mean diameter [µm];ZHAW25-CW1903 - Mean diameter [µm]
+ZHAW25-CW1903;NH3 [mM];ZHAW25-CW1903 - NH3 [mM]
+ZHAW25-CW1903;NH3 form. Rate;ZHAW25-CW1903 - NH3 form. Rate
+ZHAW25-CW1903;NH3 form. Rate.1;ZHAW25-CW1903 - NH3 form. Rate.1
+ZHAW25-CW1903;O2 flow [mL/min];ZHAW25-CW1903 - O2 flow [mL/min]
+ZHAW25-CW1903;OD [-];ZHAW25-CW1903 - OD [-]
+ZHAW25-CW1903;OD dilution;ZHAW25-CW1903 - OD dilution
+ZHAW25-CW1903;OD measure;ZHAW25-CW1903 - OD measure
+ZHAW25-CW1903;OD pred;ZHAW25-CW1903 - OD pred
+ZHAW25-CW1903;Off-gas CO2%;ZHAW25-CW1903 - Off-gas CO2%
+ZHAW25-CW1903;Off-gas O2%;ZHAW25-CW1903 - Off-gas O2%
+ZHAW25-CW1903;Osm [mOsm/kg];ZHAW25-CW1903 - Osm [mOsm/kg]
+ZHAW25-CW1903;Peak diameter [µm];ZHAW25-CW1903 - Peak diameter [µm]
+ZHAW25-CW1903;Phase;ZHAW25-CW1903 - Phase
+ZHAW25-CW1903;Sampling events;ZHAW25-CW1903 - Sampling events
+ZHAW25-CW1903;Stir speed [rpm];ZHAW25-CW1903 - Stir speed [rpm]
+ZHAW25-CW1903;Temperature [°C];ZHAW25-CW1903 - Temperature [°C]
+ZHAW25-CW1903;Total gas flow [mL/min];ZHAW25-CW1903 - Total gas flow [mL/min]
+ZHAW25-CW1903;Volume [mL];ZHAW25-CW1903 - Volume [mL]
+ZHAW25-CW1903;pH;ZHAW25-CW1903 - pH
+ZHAW25-CW1903;td;ZHAW25-CW1903 - td
+ZHAW25-CW1903;td.1;ZHAW25-CW1903 - td.1
+ZHAW25-CW1903;µ (Cellcount);ZHAW25-CW1903 - µ (Cellcount)
+ZHAW25-CW1903;µ (OD);ZHAW25-CW1903 - µ (OD)
+ZHAW25-CW1904;ACE form. Rate;ZHAW25-CW1904 - ACE form. Rate
+ZHAW25-CW1904;ACE form. Rate.1;ZHAW25-CW1904 - ACE form. Rate.1
+ZHAW25-CW1904;Acetate [mg/L];ZHAW25-CW1904 - Acetate [mg/L]
+ZHAW25-CW1904;Acid flow rate [mL/h];ZHAW25-CW1904 - Acid flow rate [mL/h]
+ZHAW25-CW1904;Acid volume pumped [mL];ZHAW25-CW1904 - Acid volume pumped [mL]
+ZHAW25-CW1904;Air (headspace) flow;ZHAW25-CW1904 - Air (headspace) flow
+ZHAW25-CW1904;Air flow [mL/min];ZHAW25-CW1904 - Air flow [mL/min]
+ZHAW25-CW1904;Antifoam flow rate [mL/h];ZHAW25-CW1904 - Antifoam flow rate [mL/h]
+ZHAW25-CW1904;Antifoam volume pumped [mL];ZHAW25-CW1904 - Antifoam volume pumped [mL]
+ZHAW25-CW1904;Base flow rate [mL/h];ZHAW25-CW1904 - Base flow rate [mL/h]
+ZHAW25-CW1904;Base volume pumped [mL];ZHAW25-CW1904 - Base volume pumped [mL]
+ZHAW25-CW1904;Bioreactor pressure reading;ZHAW25-CW1904 - Bioreactor pressure reading
+ZHAW25-CW1904;CC measured;ZHAW25-CW1904 - CC measured
+ZHAW25-CW1904;CC pred;ZHAW25-CW1904 - CC pred
+ZHAW25-CW1904;CO2 flow [mL/min];ZHAW25-CW1904 - CO2 flow [mL/min]
+ZHAW25-CW1904;Cellcount [Cells/mL];ZHAW25-CW1904 - Cellcount [Cells/mL]
+ZHAW25-CW1904;Comments;ZHAW25-CW1904 - Comments
+ZHAW25-CW1904;Condition 1;ZHAW25-CW1904 - Condition 1
+ZHAW25-CW1904;Condition 2;ZHAW25-CW1904 - Condition 2
+ZHAW25-CW1904;DO [%];ZHAW25-CW1904 - DO [%]
+ZHAW25-CW1904;Date/time;ZHAW25-CW1904 - Date/time
+ZHAW25-CW1904;Dilution CC;ZHAW25-CW1904 - Dilution CC
+ZHAW25-CW1904;Feed#1 flow rate [mL/h];ZHAW25-CW1904 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1904;Feed#1 volume pumped [mL];ZHAW25-CW1904 - Feed#1 volume pumped [mL]
+ZHAW25-CW1904;Feed#2 flow rate [mL/h];ZHAW25-CW1904 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1904;Feed#2 volume pumped [mL];ZHAW25-CW1904 - Feed#2 volume pumped [mL]
+ZHAW25-CW1904;Foam sensor;ZHAW25-CW1904 - Foam sensor
+ZHAW25-CW1904;Glc feeded;ZHAW25-CW1904 - Glc feeded
+ZHAW25-CW1904;Glc uptake rate;ZHAW25-CW1904 - Glc uptake rate
+ZHAW25-CW1904;Glc uptake rate.1;ZHAW25-CW1904 - Glc uptake rate.1
+ZHAW25-CW1904;Glucose [g/L];ZHAW25-CW1904 - Glucose [g/L]
+ZHAW25-CW1904;IgG [mg/L];ZHAW25-CW1904 - IgG [mg/L]
+ZHAW25-CW1904;IgG/OD;ZHAW25-CW1904 - IgG/OD
+ZHAW25-CW1904;Inlet CO2%;ZHAW25-CW1904 - Inlet CO2%
+ZHAW25-CW1904;Inlet O2%;ZHAW25-CW1904 - Inlet O2%
+ZHAW25-CW1904;Mean diameter [µm];ZHAW25-CW1904 - Mean diameter [µm]
+ZHAW25-CW1904;NH3 [mM];ZHAW25-CW1904 - NH3 [mM]
+ZHAW25-CW1904;NH3 form. Rate;ZHAW25-CW1904 - NH3 form. Rate
+ZHAW25-CW1904;NH3 form. Rate.1;ZHAW25-CW1904 - NH3 form. Rate.1
+ZHAW25-CW1904;O2 flow [mL/min];ZHAW25-CW1904 - O2 flow [mL/min]
+ZHAW25-CW1904;OD [-];ZHAW25-CW1904 - OD [-]
+ZHAW25-CW1904;OD dilution;ZHAW25-CW1904 - OD dilution
+ZHAW25-CW1904;OD measure;ZHAW25-CW1904 - OD measure
+ZHAW25-CW1904;OD pred;ZHAW25-CW1904 - OD pred
+ZHAW25-CW1904;Off-gas CO2%;ZHAW25-CW1904 - Off-gas CO2%
+ZHAW25-CW1904;Off-gas O2%;ZHAW25-CW1904 - Off-gas O2%
+ZHAW25-CW1904;Osm [mOsm/kg];ZHAW25-CW1904 - Osm [mOsm/kg]
+ZHAW25-CW1904;Peak diameter [µm];ZHAW25-CW1904 - Peak diameter [µm]
+ZHAW25-CW1904;Phase;ZHAW25-CW1904 - Phase
+ZHAW25-CW1904;Sampling events;ZHAW25-CW1904 - Sampling events
+ZHAW25-CW1904;Stir speed [rpm];ZHAW25-CW1904 - Stir speed [rpm]
+ZHAW25-CW1904;Temperature [°C];ZHAW25-CW1904 - Temperature [°C]
+ZHAW25-CW1904;Total gas flow [mL/min];ZHAW25-CW1904 - Total gas flow [mL/min]
+ZHAW25-CW1904;Value Condition 1;ZHAW25-CW1904 - Value Condition 1
+ZHAW25-CW1904;Value Condition 2;ZHAW25-CW1904 - Value Condition 2
+ZHAW25-CW1904;Volume [mL];ZHAW25-CW1904 - Volume [mL]
+ZHAW25-CW1904;pH;ZHAW25-CW1904 - pH
+ZHAW25-CW1904;td;ZHAW25-CW1904 - td
+ZHAW25-CW1904;td.1;ZHAW25-CW1904 - td.1
+ZHAW25-CW1904;µ (Cellcount);ZHAW25-CW1904 - µ (Cellcount)
+ZHAW25-CW1904;µ (OD);ZHAW25-CW1904 - µ (OD)
+ZHAW25-CW1905;ACE form. Rate;ZHAW25-CW1905 - ACE form. Rate
+ZHAW25-CW1905;ACE form. Rate.1;ZHAW25-CW1905 - ACE form. Rate.1
+ZHAW25-CW1905;Acetate [mg/L];ZHAW25-CW1905 - Acetate [mg/L]
+ZHAW25-CW1905;Acid flow rate [mL/h];ZHAW25-CW1905 - Acid flow rate [mL/h]
+ZHAW25-CW1905;Acid volume pumped [mL];ZHAW25-CW1905 - Acid volume pumped [mL]
+ZHAW25-CW1905;Air (headspace) flow;ZHAW25-CW1905 - Air (headspace) flow
+ZHAW25-CW1905;Air flow [mL/min];ZHAW25-CW1905 - Air flow [mL/min]
+ZHAW25-CW1905;Antifoam flow rate [mL/h];ZHAW25-CW1905 - Antifoam flow rate [mL/h]
+ZHAW25-CW1905;Antifoam volume pumped [mL];ZHAW25-CW1905 - Antifoam volume pumped [mL]
+ZHAW25-CW1905;Base flow rate [mL/h];ZHAW25-CW1905 - Base flow rate [mL/h]
+ZHAW25-CW1905;Base volume pumped [mL];ZHAW25-CW1905 - Base volume pumped [mL]
+ZHAW25-CW1905;Bioreactor pressure reading;ZHAW25-CW1905 - Bioreactor pressure reading
+ZHAW25-CW1905;CC measured;ZHAW25-CW1905 - CC measured
+ZHAW25-CW1905;CC pred;ZHAW25-CW1905 - CC pred
+ZHAW25-CW1905;CO2 flow [mL/min];ZHAW25-CW1905 - CO2 flow [mL/min]
+ZHAW25-CW1905;Cellcount [Cells/mL];ZHAW25-CW1905 - Cellcount [Cells/mL]
+ZHAW25-CW1905;Comments;ZHAW25-CW1905 - Comments
+ZHAW25-CW1905;DO [%];ZHAW25-CW1905 - DO [%]
+ZHAW25-CW1905;Date/time;ZHAW25-CW1905 - Date/time
+ZHAW25-CW1905;Dilution CC;ZHAW25-CW1905 - Dilution CC
+ZHAW25-CW1905;Feed#1 flow rate [mL/h];ZHAW25-CW1905 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1905;Feed#1 volume pumped [mL];ZHAW25-CW1905 - Feed#1 volume pumped [mL]
+ZHAW25-CW1905;Feed#2 flow rate [mL/h];ZHAW25-CW1905 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1905;Feed#2 volume pumped [mL];ZHAW25-CW1905 - Feed#2 volume pumped [mL]
+ZHAW25-CW1905;Foam sensor;ZHAW25-CW1905 - Foam sensor
+ZHAW25-CW1905;Glc feeded;ZHAW25-CW1905 - Glc feeded
+ZHAW25-CW1905;Glc uptake rate;ZHAW25-CW1905 - Glc uptake rate
+ZHAW25-CW1905;Glc uptake rate.1;ZHAW25-CW1905 - Glc uptake rate.1
+ZHAW25-CW1905;Glucose [g/L];ZHAW25-CW1905 - Glucose [g/L]
+ZHAW25-CW1905;IgG [mg/L];ZHAW25-CW1905 - IgG [mg/L]
+ZHAW25-CW1905;IgG/OD;ZHAW25-CW1905 - IgG/OD
+ZHAW25-CW1905;Inlet CO2%;ZHAW25-CW1905 - Inlet CO2%
+ZHAW25-CW1905;Inlet O2%;ZHAW25-CW1905 - Inlet O2%
+ZHAW25-CW1905;Mean diameter [µm];ZHAW25-CW1905 - Mean diameter [µm]
+ZHAW25-CW1905;NH3 [mM];ZHAW25-CW1905 - NH3 [mM]
+ZHAW25-CW1905;NH3 form. Rate;ZHAW25-CW1905 - NH3 form. Rate
+ZHAW25-CW1905;NH3 form. Rate.1;ZHAW25-CW1905 - NH3 form. Rate.1
+ZHAW25-CW1905;O2 flow [mL/min];ZHAW25-CW1905 - O2 flow [mL/min]
+ZHAW25-CW1905;OD [-];ZHAW25-CW1905 - OD [-]
+ZHAW25-CW1905;OD dilution;ZHAW25-CW1905 - OD dilution
+ZHAW25-CW1905;OD measure;ZHAW25-CW1905 - OD measure
+ZHAW25-CW1905;OD pred;ZHAW25-CW1905 - OD pred
+ZHAW25-CW1905;Off-gas CO2%;ZHAW25-CW1905 - Off-gas CO2%
+ZHAW25-CW1905;Off-gas O2%;ZHAW25-CW1905 - Off-gas O2%
+ZHAW25-CW1905;Osm [mOsm/kg];ZHAW25-CW1905 - Osm [mOsm/kg]
+ZHAW25-CW1905;Peak diameter [µm];ZHAW25-CW1905 - Peak diameter [µm]
+ZHAW25-CW1905;Phase;ZHAW25-CW1905 - Phase
+ZHAW25-CW1905;Sampling events;ZHAW25-CW1905 - Sampling events
+ZHAW25-CW1905;Stir speed [rpm];ZHAW25-CW1905 - Stir speed [rpm]
+ZHAW25-CW1905;Temperature [°C];ZHAW25-CW1905 - Temperature [°C]
+ZHAW25-CW1905;Total gas flow [mL/min];ZHAW25-CW1905 - Total gas flow [mL/min]
+ZHAW25-CW1905;Volume [mL];ZHAW25-CW1905 - Volume [mL]
+ZHAW25-CW1905;pH;ZHAW25-CW1905 - pH
+ZHAW25-CW1905;td;ZHAW25-CW1905 - td
+ZHAW25-CW1905;td.1;ZHAW25-CW1905 - td.1
+ZHAW25-CW1905;µ (Cellcount);ZHAW25-CW1905 - µ (Cellcount)
+ZHAW25-CW1905;µ (OD);ZHAW25-CW1905 - µ (OD)
+ZHAW25-CW1906;ACE form. Rate;ZHAW25-CW1906 - ACE form. Rate
+ZHAW25-CW1906;ACE form. Rate.1;ZHAW25-CW1906 - ACE form. Rate.1
+ZHAW25-CW1906;Acetate [mg/L];ZHAW25-CW1906 - Acetate [mg/L]
+ZHAW25-CW1906;Acid flow rate [mL/h];ZHAW25-CW1906 - Acid flow rate [mL/h]
+ZHAW25-CW1906;Acid volume pumped [mL];ZHAW25-CW1906 - Acid volume pumped [mL]
+ZHAW25-CW1906;Air (headspace) flow;ZHAW25-CW1906 - Air (headspace) flow
+ZHAW25-CW1906;Air flow [mL/min];ZHAW25-CW1906 - Air flow [mL/min]
+ZHAW25-CW1906;Antifoam flow rate [mL/h];ZHAW25-CW1906 - Antifoam flow rate [mL/h]
+ZHAW25-CW1906;Antifoam volume pumped [mL];ZHAW25-CW1906 - Antifoam volume pumped [mL]
+ZHAW25-CW1906;Base flow rate [mL/h];ZHAW25-CW1906 - Base flow rate [mL/h]
+ZHAW25-CW1906;Base volume pumped [mL];ZHAW25-CW1906 - Base volume pumped [mL]
+ZHAW25-CW1906;Bioreactor pressure reading;ZHAW25-CW1906 - Bioreactor pressure reading
+ZHAW25-CW1906;CC measured;ZHAW25-CW1906 - CC measured
+ZHAW25-CW1906;CC pred;ZHAW25-CW1906 - CC pred
+ZHAW25-CW1906;CO2 flow [mL/min];ZHAW25-CW1906 - CO2 flow [mL/min]
+ZHAW25-CW1906;Cellcount [Cells/mL];ZHAW25-CW1906 - Cellcount [Cells/mL]
+ZHAW25-CW1906;Comments;ZHAW25-CW1906 - Comments
+ZHAW25-CW1906;DO [%];ZHAW25-CW1906 - DO [%]
+ZHAW25-CW1906;Date/time;ZHAW25-CW1906 - Date/time
+ZHAW25-CW1906;Dilution CC;ZHAW25-CW1906 - Dilution CC
+ZHAW25-CW1906;Feed#1 flow rate [mL/h];ZHAW25-CW1906 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1906;Feed#1 volume pumped [mL];ZHAW25-CW1906 - Feed#1 volume pumped [mL]
+ZHAW25-CW1906;Feed#2 flow rate [mL/h];ZHAW25-CW1906 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1906;Feed#2 volume pumped [mL];ZHAW25-CW1906 - Feed#2 volume pumped [mL]
+ZHAW25-CW1906;Foam sensor;ZHAW25-CW1906 - Foam sensor
+ZHAW25-CW1906;Glc feeded;ZHAW25-CW1906 - Glc feeded
+ZHAW25-CW1906;Glc uptake rate;ZHAW25-CW1906 - Glc uptake rate
+ZHAW25-CW1906;Glc uptake rate.1;ZHAW25-CW1906 - Glc uptake rate.1
+ZHAW25-CW1906;Glucose [g/L];ZHAW25-CW1906 - Glucose [g/L]
+ZHAW25-CW1906;IgG [mg/L];ZHAW25-CW1906 - IgG [mg/L]
+ZHAW25-CW1906;IgG/OD;ZHAW25-CW1906 - IgG/OD
+ZHAW25-CW1906;Inlet CO2%;ZHAW25-CW1906 - Inlet CO2%
+ZHAW25-CW1906;Inlet O2%;ZHAW25-CW1906 - Inlet O2%
+ZHAW25-CW1906;Mean diameter [µm];ZHAW25-CW1906 - Mean diameter [µm]
+ZHAW25-CW1906;NH3 [mM];ZHAW25-CW1906 - NH3 [mM]
+ZHAW25-CW1906;NH3 form. Rate;ZHAW25-CW1906 - NH3 form. Rate
+ZHAW25-CW1906;NH3 form. Rate.1;ZHAW25-CW1906 - NH3 form. Rate.1
+ZHAW25-CW1906;O2 flow [mL/min];ZHAW25-CW1906 - O2 flow [mL/min]
+ZHAW25-CW1906;OD [-];ZHAW25-CW1906 - OD [-]
+ZHAW25-CW1906;OD dilution;ZHAW25-CW1906 - OD dilution
+ZHAW25-CW1906;OD measure;ZHAW25-CW1906 - OD measure
+ZHAW25-CW1906;OD pred;ZHAW25-CW1906 - OD pred
+ZHAW25-CW1906;Off-gas CO2%;ZHAW25-CW1906 - Off-gas CO2%
+ZHAW25-CW1906;Off-gas O2%;ZHAW25-CW1906 - Off-gas O2%
+ZHAW25-CW1906;Osm [mOsm/kg];ZHAW25-CW1906 - Osm [mOsm/kg]
+ZHAW25-CW1906;Peak diameter [µm];ZHAW25-CW1906 - Peak diameter [µm]
+ZHAW25-CW1906;Phase;ZHAW25-CW1906 - Phase
+ZHAW25-CW1906;Sampling events;ZHAW25-CW1906 - Sampling events
+ZHAW25-CW1906;Stir speed [rpm];ZHAW25-CW1906 - Stir speed [rpm]
+ZHAW25-CW1906;Temperature [°C];ZHAW25-CW1906 - Temperature [°C]
+ZHAW25-CW1906;Total gas flow [mL/min];ZHAW25-CW1906 - Total gas flow [mL/min]
+ZHAW25-CW1906;Volume [mL];ZHAW25-CW1906 - Volume [mL]
+ZHAW25-CW1906;pH;ZHAW25-CW1906 - pH
+ZHAW25-CW1906;td;ZHAW25-CW1906 - td
+ZHAW25-CW1906;td.1;ZHAW25-CW1906 - td.1
+ZHAW25-CW1906;µ (Cellcount);ZHAW25-CW1906 - µ (Cellcount)
+ZHAW25-CW1906;µ (OD);ZHAW25-CW1906 - µ (OD)
+ZHAW25-CW1907;ACE form. Rate;ZHAW25-CW1907 - ACE form. Rate
+ZHAW25-CW1907;ACE form. Rate.1;ZHAW25-CW1907 - ACE form. Rate.1
+ZHAW25-CW1907;Acetate [mg/L];ZHAW25-CW1907 - Acetate [mg/L]
+ZHAW25-CW1907;Acid flow rate [mL/h];ZHAW25-CW1907 - Acid flow rate [mL/h]
+ZHAW25-CW1907;Acid volume pumped [mL];ZHAW25-CW1907 - Acid volume pumped [mL]
+ZHAW25-CW1907;Air (headspace) flow;ZHAW25-CW1907 - Air (headspace) flow
+ZHAW25-CW1907;Air flow [mL/min];ZHAW25-CW1907 - Air flow [mL/min]
+ZHAW25-CW1907;Antifoam flow rate [mL/h];ZHAW25-CW1907 - Antifoam flow rate [mL/h]
+ZHAW25-CW1907;Antifoam volume pumped [mL];ZHAW25-CW1907 - Antifoam volume pumped [mL]
+ZHAW25-CW1907;Base flow rate [mL/h];ZHAW25-CW1907 - Base flow rate [mL/h]
+ZHAW25-CW1907;Base volume pumped [mL];ZHAW25-CW1907 - Base volume pumped [mL]
+ZHAW25-CW1907;Bioreactor pressure reading;ZHAW25-CW1907 - Bioreactor pressure reading
+ZHAW25-CW1907;CC measured;ZHAW25-CW1907 - CC measured
+ZHAW25-CW1907;CC pred;ZHAW25-CW1907 - CC pred
+ZHAW25-CW1907;CO2 flow [mL/min];ZHAW25-CW1907 - CO2 flow [mL/min]
+ZHAW25-CW1907;Cellcount [Cells/mL];ZHAW25-CW1907 - Cellcount [Cells/mL]
+ZHAW25-CW1907;Comments;ZHAW25-CW1907 - Comments
+ZHAW25-CW1907;Condition 1;ZHAW25-CW1907 - Condition 1
+ZHAW25-CW1907;Condition 2;ZHAW25-CW1907 - Condition 2
+ZHAW25-CW1907;DO [%];ZHAW25-CW1907 - DO [%]
+ZHAW25-CW1907;Date/time;ZHAW25-CW1907 - Date/time
+ZHAW25-CW1907;Dilution CC;ZHAW25-CW1907 - Dilution CC
+ZHAW25-CW1907;Feed#1 flow rate [mL/h];ZHAW25-CW1907 - Feed#1 flow rate [mL/h]
+ZHAW25-CW1907;Feed#1 volume pumped [mL];ZHAW25-CW1907 - Feed#1 volume pumped [mL]
+ZHAW25-CW1907;Feed#2 flow rate [mL/h];ZHAW25-CW1907 - Feed#2 flow rate [mL/h]
+ZHAW25-CW1907;Feed#2 volume pumped [mL];ZHAW25-CW1907 - Feed#2 volume pumped [mL]
+ZHAW25-CW1907;Foam sensor;ZHAW25-CW1907 - Foam sensor
+ZHAW25-CW1907;Glc feeded;ZHAW25-CW1907 - Glc feeded
+ZHAW25-CW1907;Glc uptake rate;ZHAW25-CW1907 - Glc uptake rate
+ZHAW25-CW1907;Glc uptake rate.1;ZHAW25-CW1907 - Glc uptake rate.1
+ZHAW25-CW1907;Glucose [g/L];ZHAW25-CW1907 - Glucose [g/L]
+ZHAW25-CW1907;IgG [mg/L];ZHAW25-CW1907 - IgG [mg/L]
+ZHAW25-CW1907;IgG/OD;ZHAW25-CW1907 - IgG/OD
+ZHAW25-CW1907;Inlet CO2%;ZHAW25-CW1907 - Inlet CO2%
+ZHAW25-CW1907;Inlet O2%;ZHAW25-CW1907 - Inlet O2%
+ZHAW25-CW1907;Mean diameter [µm];ZHAW25-CW1907 - Mean diameter [µm]
+ZHAW25-CW1907;NH3 [mM];ZHAW25-CW1907 - NH3 [mM]
+ZHAW25-CW1907;NH3 form. Rate;ZHAW25-CW1907 - NH3 form. Rate
+ZHAW25-CW1907;NH3 form. Rate.1;ZHAW25-CW1907 - NH3 form. Rate.1
+ZHAW25-CW1907;O2 flow [mL/min];ZHAW25-CW1907 - O2 flow [mL/min]
+ZHAW25-CW1907;OD [-];ZHAW25-CW1907 - OD [-]
+ZHAW25-CW1907;OD dilution;ZHAW25-CW1907 - OD dilution
+ZHAW25-CW1907;OD measure;ZHAW25-CW1907 - OD measure
+ZHAW25-CW1907;OD pred;ZHAW25-CW1907 - OD pred
+ZHAW25-CW1907;Off-gas CO2%;ZHAW25-CW1907 - Off-gas CO2%
+ZHAW25-CW1907;Off-gas O2%;ZHAW25-CW1907 - Off-gas O2%
+ZHAW25-CW1907;Osm [mOsm/kg];ZHAW25-CW1907 - Osm [mOsm/kg]
+ZHAW25-CW1907;Peak diameter [µm];ZHAW25-CW1907 - Peak diameter [µm]
+ZHAW25-CW1907;Phase;ZHAW25-CW1907 - Phase
+ZHAW25-CW1907;Sampling events;ZHAW25-CW1907 - Sampling events
+ZHAW25-CW1907;Stir speed [rpm];ZHAW25-CW1907 - Stir speed [rpm]
+ZHAW25-CW1907;Temperature [°C];ZHAW25-CW1907 - Temperature [°C]
+ZHAW25-CW1907;Total gas flow [mL/min];ZHAW25-CW1907 - Total gas flow [mL/min]
+ZHAW25-CW1907;Value Condition 1;ZHAW25-CW1907 - Value Condition 1
+ZHAW25-CW1907;Value Condition 2;ZHAW25-CW1907 - Value Condition 2
+ZHAW25-CW1907;Volume [mL];ZHAW25-CW1907 - Volume [mL]
+ZHAW25-CW1907;pH;ZHAW25-CW1907 - pH
+ZHAW25-CW1907;td;ZHAW25-CW1907 - td
+ZHAW25-CW1907;td.1;ZHAW25-CW1907 - td.1
+ZHAW25-CW1907;µ (Cellcount);ZHAW25-CW1907 - µ (Cellcount)
+ZHAW25-CW1907;µ (OD);ZHAW25-CW1907 - µ (OD)

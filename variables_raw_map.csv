@@ -1,0 +1,2679 @@
+variable_clean;Variable_raw;count
+ACE form. Rate;ZHAW25-CW1201 - ACE form. Rate;25
+ACE form. Rate;ZHAW25-CW1202 - ACE form. Rate;22
+ACE form. Rate;ZHAW25-CW1904 - ACE form. Rate;18
+ACE form. Rate;ZHAW2025-CW3003 - ACE form. Rate;16
+ACE form. Rate;ZHAW2025-CW0801 - ACE form. Rate;13
+ACE form. Rate;ZHAW2025-CW0803 - ACE form. Rate;13
+ACE form. Rate;ZHAW25-CW1401 - ACE form. Rate;13
+ACE form. Rate;ZHAW25-CW1402 - ACE form. Rate;13
+ACE form. Rate;ZHAW2025-CW3204 - ACE form. Rate;12
+ACE form. Rate;ZHAW2025-CW3404 - ACE form. Rate;12
+ACE form. Rate;ZHAW2025-CW0901 - ACE form. Rate;11
+ACE form. Rate;ZHAW2025-CW0903 - ACE form. Rate;11
+ACE form. Rate;ZHAW2025-CW1002 - ACE form. Rate;11
+ACE form. Rate;ZHAW2025-CW1003 - ACE form. Rate;11
+ACE form. Rate;ZHAW2025-CW0902 - ACE form. Rate;10
+ACE form. Rate;ZHAW2025-CW0802 - ACE form. Rate;8
+ACE form. Rate;ZHAW2025-CW2601 - ACE form. Rate;8
+ACE form. Rate;ZHAW2025-CW2602 - ACE form. Rate;8
+ACE form. Rate;ZHAW25-CW1501 - ACE form. Rate;8
+ACE form. Rate;ZHAW25-CW1502 - ACE form. Rate;8
+ACE form. Rate;ZHAW25-CW1901 - ACE form. Rate;8
+ACE form. Rate;ZHAW25-CW1902 - ACE form. Rate;8
+ACE form. Rate;ZHAW25-CW1903 - ACE form. Rate;8
+ACE form. Rate;ZHAW2025-CW1001 - ACE form. Rate;7
+ACE form. Rate;ZHAW2025-CW3401 - ACE form. Rate;7
+ACE form. Rate;ZHAW2025-CW3402 - ACE form. Rate;7
+ACE form. Rate;ZHAW2025-CW3403 - ACE form. Rate;7
+ACE form. Rate;ZHAW25-CW1301 - ACE form. Rate;7
+ACE form. Rate;ZHAW25-CW1805 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1806 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1807 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1808 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1905 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1906 - ACE form. Rate;5
+ACE form. Rate;ZHAW25-CW1907 - ACE form. Rate;5
+ACE form. Rate;ZHAW2025-CW2611 - ACE form. Rate;4
+ACE form. Rate;ZHAW2025-CW2613 - ACE form. Rate;4
+ACE form. Rate;ZHAW2025-CW2614 - ACE form. Rate;4
+ACE form. Rate;ZHAW2025-CW2612 - ACE form. Rate;3
+ACE form. Rate.1;ZHAW25-CW1201 - ACE form. Rate.1;25
+ACE form. Rate.1;ZHAW25-CW1202 - ACE form. Rate.1;22
+ACE form. Rate.1;ZHAW25-CW1904 - ACE form. Rate.1;18
+ACE form. Rate.1;ZHAW2025-CW3003 - ACE form. Rate.1;16
+ACE form. Rate.1;ZHAW2025-CW0801 - ACE form. Rate.1;13
+ACE form. Rate.1;ZHAW2025-CW0803 - ACE form. Rate.1;13
+ACE form. Rate.1;ZHAW25-CW1401 - ACE form. Rate.1;13
+ACE form. Rate.1;ZHAW25-CW1402 - ACE form. Rate.1;13
+ACE form. Rate.1;ZHAW2025-CW3204 - ACE form. Rate.1;12
+ACE form. Rate.1;ZHAW2025-CW3404 - ACE form. Rate.1;12
+ACE form. Rate.1;ZHAW2025-CW0901 - ACE form. Rate.1;11
+ACE form. Rate.1;ZHAW2025-CW0903 - ACE form. Rate.1;11
+ACE form. Rate.1;ZHAW2025-CW1002 - ACE form. Rate.1;11
+ACE form. Rate.1;ZHAW2025-CW1003 - ACE form. Rate.1;11
+ACE form. Rate.1;ZHAW2025-CW0902 - ACE form. Rate.1;10
+ACE form. Rate.1;ZHAW2025-CW0802 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW2025-CW2601 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW2025-CW2602 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW25-CW1501 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW25-CW1502 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW25-CW1901 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW25-CW1902 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW25-CW1903 - ACE form. Rate.1;8
+ACE form. Rate.1;ZHAW2025-CW1001 - ACE form. Rate.1;7
+ACE form. Rate.1;ZHAW2025-CW3401 - ACE form. Rate.1;7
+ACE form. Rate.1;ZHAW2025-CW3402 - ACE form. Rate.1;7
+ACE form. Rate.1;ZHAW2025-CW3403 - ACE form. Rate.1;7
+ACE form. Rate.1;ZHAW25-CW1301 - ACE form. Rate.1;7
+ACE form. Rate.1;ZHAW25-CW1805 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1806 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1807 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1808 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1905 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1906 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW25-CW1907 - ACE form. Rate.1;5
+ACE form. Rate.1;ZHAW2025-CW2611 - ACE form. Rate.1;4
+ACE form. Rate.1;ZHAW2025-CW2613 - ACE form. Rate.1;4
+ACE form. Rate.1;ZHAW2025-CW2614 - ACE form. Rate.1;4
+ACE form. Rate.1;ZHAW2025-CW2612 - ACE form. Rate.1;3
+AF pump [%];ZHAW2025-CW3801 - AF pump [%];4427
+AF pump [%];ZHAW2025-CW3802 - AF pump [%];4426
+AF pump [%];ZHAW2025-CW2801 - AF pump [%];4342
+AF pump [%];ZHAW2025-CW2802 - AF pump [%];4342
+AF pump [%];ZHAW2025-CW2901 - AF pump [%];4281
+AF pump [%];ZHAW2025-CW2902 - AF pump [%];4281
+AF pump [%];ZHAW2025-CW2502 - AF pump [%];4245
+AF pump [%];ZHAW2025-CW2501 - AF pump [%];4232
+AF vol. pumped [-];ZHAW2025-CW3801 - AF vol. pumped [-];4427
+AF vol. pumped [-];ZHAW2025-CW3802 - AF vol. pumped [-];4426
+AF vol. pumped [-];ZHAW2025-CW2801 - AF vol. pumped [-];4342
+AF vol. pumped [-];ZHAW2025-CW2802 - AF vol. pumped [-];4342
+AF vol. pumped [-];ZHAW2025-CW2901 - AF vol. pumped [-];4281
+AF vol. pumped [-];ZHAW2025-CW2902 - AF vol. pumped [-];4281
+AF vol. pumped [-];ZHAW2025-CW2502 - AF vol. pumped [-];4245
+AF vol. pumped [-];ZHAW2025-CW2501 - AF vol. pumped [-];4232
+Acetate [mg/L];ZHAW25-CW1201 - Acetate [mg/L];25
+Acetate [mg/L];ZHAW25-CW1202 - Acetate [mg/L];22
+Acetate [mg/L];ZHAW25-CW1904 - Acetate [mg/L];18
+Acetate [mg/L];ZHAW2025-CW3003 - Acetate [mg/L];16
+Acetate [mg/L];ZHAW2025-CW0801 - Acetate [mg/L];13
+Acetate [mg/L];ZHAW2025-CW0803 - Acetate [mg/L];13
+Acetate [mg/L];ZHAW25-CW1401 - Acetate [mg/L];13
+Acetate [mg/L];ZHAW25-CW1402 - Acetate [mg/L];13
+Acetate [mg/L];ZHAW2025-CW3204 - Acetate [mg/L];12
+Acetate [mg/L];ZHAW2025-CW3404 - Acetate [mg/L];12
+Acetate [mg/L];ZHAW2025-CW0901 - Acetate [mg/L];11
+Acetate [mg/L];ZHAW2025-CW0903 - Acetate [mg/L];11
+Acetate [mg/L];ZHAW2025-CW1002 - Acetate [mg/L];11
+Acetate [mg/L];ZHAW2025-CW1003 - Acetate [mg/L];11
+Acetate [mg/L];ZHAW2025-CW0902 - Acetate [mg/L];10
+Acetate [mg/L];ZHAW2025-CW0802 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW2601 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW2602 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW2801 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW2802 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW3801 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW3802 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW25-CW1501 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW25-CW1502 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW25-CW1901 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW25-CW1902 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW25-CW1903 - Acetate [mg/L];8
+Acetate [mg/L];ZHAW2025-CW1001 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW2501 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW2502 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW2901 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW2902 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW3401 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW3402 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW2025-CW3403 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW25-CW1301 - Acetate [mg/L];7
+Acetate [mg/L];ZHAW25-CW1805 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1806 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1807 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1808 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1905 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1906 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW25-CW1907 - Acetate [mg/L];5
+Acetate [mg/L];ZHAW2025-CW2611 - Acetate [mg/L];4
+Acetate [mg/L];ZHAW2025-CW2613 - Acetate [mg/L];4
+Acetate [mg/L];ZHAW2025-CW2614 - Acetate [mg/L];4
+Acetate [mg/L];ZHAW2025-CW2612 - Acetate [mg/L];3
+Acid flow rate [mL/h];ZHAW25-CW1805 - Acid flow rate [mL/h];24889
+Acid flow rate [mL/h];ZHAW25-CW1806 - Acid flow rate [mL/h];24889
+Acid flow rate [mL/h];ZHAW25-CW1807 - Acid flow rate [mL/h];24889
+Acid flow rate [mL/h];ZHAW25-CW1808 - Acid flow rate [mL/h];24889
+Acid flow rate [mL/h];ZHAW25-CW1202 - Acid flow rate [mL/h];20105
+Acid flow rate [mL/h];ZHAW25-CW1201 - Acid flow rate [mL/h];14128
+Acid flow rate [mL/h];ZHAW25-CW1904 - Acid flow rate [mL/h];13036
+Acid flow rate [mL/h];ZHAW2025-CW3001 - Acid flow rate [mL/h];13017
+Acid flow rate [mL/h];ZHAW2025-CW3002 - Acid flow rate [mL/h];13017
+Acid flow rate [mL/h];ZHAW2025-CW3003 - Acid flow rate [mL/h];13017
+Acid flow rate [mL/h];ZHAW25-CW1401 - Acid flow rate [mL/h];9986
+Acid flow rate [mL/h];ZHAW25-CW1402 - Acid flow rate [mL/h];9985
+Acid flow rate [mL/h];ZHAW2025-CW0901 - Acid flow rate [mL/h];9922
+Acid flow rate [mL/h];ZHAW2025-CW0902 - Acid flow rate [mL/h];9922
+Acid flow rate [mL/h];ZHAW2025-CW0903 - Acid flow rate [mL/h];9922
+Acid flow rate [mL/h];ZHAW2025-CW3204 - Acid flow rate [mL/h];9912
+Acid flow rate [mL/h];ZHAW2025-CW1001 - Acid flow rate [mL/h];8188
+Acid flow rate [mL/h];ZHAW2025-CW1002 - Acid flow rate [mL/h];8125
+Acid flow rate [mL/h];ZHAW2025-CW1003 - Acid flow rate [mL/h];8099
+Acid flow rate [mL/h];ZHAW25-CW1501 - Acid flow rate [mL/h];4593
+Acid flow rate [mL/h];ZHAW25-CW1502 - Acid flow rate [mL/h];4593
+Acid flow rate [mL/h];ZHAW2025-CW2601 - Acid flow rate [mL/h];4444
+Acid flow rate [mL/h];ZHAW2025-CW2602 - Acid flow rate [mL/h];4444
+Acid flow rate [mL/h];ZHAW25-CW1901 - Acid flow rate [mL/h];4375
+Acid flow rate [mL/h];ZHAW25-CW1902 - Acid flow rate [mL/h];4374
+Acid flow rate [mL/h];ZHAW25-CW1903 - Acid flow rate [mL/h];4374
+Acid flow rate [mL/h];ZHAW2025-CW2611 - Acid flow rate [mL/h];4291
+Acid flow rate [mL/h];ZHAW2025-CW2612 - Acid flow rate [mL/h];4291
+Acid flow rate [mL/h];ZHAW2025-CW2613 - Acid flow rate [mL/h];4291
+Acid flow rate [mL/h];ZHAW2025-CW2614 - Acid flow rate [mL/h];4291
+Acid flow rate [mL/h];ZHAW25-CW1905 - Acid flow rate [mL/h];4285
+Acid flow rate [mL/h];ZHAW25-CW1907 - Acid flow rate [mL/h];4285
+Acid flow rate [mL/h];ZHAW25-CW1906 - Acid flow rate [mL/h];4251
+Acid flow rate [mL/h];ZHAW2025-CW3401 - Acid flow rate [mL/h];4244
+Acid flow rate [mL/h];ZHAW2025-CW3402 - Acid flow rate [mL/h];4244
+Acid flow rate [mL/h];ZHAW2025-CW3403 - Acid flow rate [mL/h];4243
+Acid flow rate [mL/h];ZHAW2025-CW3404 - Acid flow rate [mL/h];4243
+Acid pump [%];ZHAW2025-CW3801 - Acid pump [%];4427
+Acid pump [%];ZHAW2025-CW3802 - Acid pump [%];4426
+Acid pump [%];ZHAW2025-CW2801 - Acid pump [%];4342
+Acid pump [%];ZHAW2025-CW2802 - Acid pump [%];4342
+Acid pump [%];ZHAW2025-CW2901 - Acid pump [%];4281
+Acid pump [%];ZHAW2025-CW2902 - Acid pump [%];4281
+Acid pump [%];ZHAW2025-CW2502 - Acid pump [%];4245
+Acid pump [%];ZHAW2025-CW2501 - Acid pump [%];4232
+Acid vol. pumped [-];ZHAW2025-CW3801 - Acid vol. pumped [-];4427
+Acid vol. pumped [-];ZHAW2025-CW3802 - Acid vol. pumped [-];4426
+Acid vol. pumped [-];ZHAW2025-CW2801 - Acid vol. pumped [-];4342
+Acid vol. pumped [-];ZHAW2025-CW2802 - Acid vol. pumped [-];4342
+Acid vol. pumped [-];ZHAW2025-CW2901 - Acid vol. pumped [-];4281
+Acid vol. pumped [-];ZHAW2025-CW2902 - Acid vol. pumped [-];4281
+Acid vol. pumped [-];ZHAW2025-CW2502 - Acid vol. pumped [-];4245
+Acid vol. pumped [-];ZHAW2025-CW2501 - Acid vol. pumped [-];4232
+Acid volume pumped [mL];ZHAW25-CW1805 - Acid volume pumped [mL];24889
+Acid volume pumped [mL];ZHAW25-CW1806 - Acid volume pumped [mL];24889
+Acid volume pumped [mL];ZHAW25-CW1807 - Acid volume pumped [mL];24889
+Acid volume pumped [mL];ZHAW25-CW1808 - Acid volume pumped [mL];24889
+Acid volume pumped [mL];ZHAW25-CW1202 - Acid volume pumped [mL];20104
+Acid volume pumped [mL];ZHAW25-CW1201 - Acid volume pumped [mL];14128
+Acid volume pumped [mL];ZHAW2025-CW3003 - Acid volume pumped [mL];13017
+Acid volume pumped [mL];ZHAW25-CW1904 - Acid volume pumped [mL];13002
+Acid volume pumped [mL];ZHAW25-CW1401 - Acid volume pumped [mL];9986
+Acid volume pumped [mL];ZHAW25-CW1402 - Acid volume pumped [mL];9985
+Acid volume pumped [mL];ZHAW2025-CW0901 - Acid volume pumped [mL];9922
+Acid volume pumped [mL];ZHAW2025-CW0902 - Acid volume pumped [mL];9922
+Acid volume pumped [mL];ZHAW2025-CW0903 - Acid volume pumped [mL];9922
+Acid volume pumped [mL];ZHAW2025-CW3204 - Acid volume pumped [mL];9912
+Acid volume pumped [mL];ZHAW2025-CW0801 - Acid volume pumped [mL];9842
+Acid volume pumped [mL];ZHAW2025-CW0803 - Acid volume pumped [mL];9841
+Acid volume pumped [mL];ZHAW2025-CW1002 - Acid volume pumped [mL];8125
+Acid volume pumped [mL];ZHAW2025-CW1003 - Acid volume pumped [mL];8099
+Acid volume pumped [mL];ZHAW25-CW1301 - Acid volume pumped [mL];5251
+Acid volume pumped [mL];ZHAW25-CW1501 - Acid volume pumped [mL];4593
+Acid volume pumped [mL];ZHAW25-CW1502 - Acid volume pumped [mL];4593
+Acid volume pumped [mL];ZHAW2025-CW0802 - Acid volume pumped [mL];4500
+Acid volume pumped [mL];ZHAW2025-CW2602 - Acid volume pumped [mL];4444
+Acid volume pumped [mL];ZHAW2025-CW2601 - Acid volume pumped [mL];4443
+Acid volume pumped [mL];ZHAW25-CW1901 - Acid volume pumped [mL];4375
+Acid volume pumped [mL];ZHAW25-CW1902 - Acid volume pumped [mL];4374
+Acid volume pumped [mL];ZHAW25-CW1903 - Acid volume pumped [mL];4374
+Acid volume pumped [mL];ZHAW2025-CW2611 - Acid volume pumped [mL];4290
+Acid volume pumped [mL];ZHAW2025-CW2612 - Acid volume pumped [mL];4290
+Acid volume pumped [mL];ZHAW2025-CW2613 - Acid volume pumped [mL];4290
+Acid volume pumped [mL];ZHAW2025-CW2614 - Acid volume pumped [mL];4290
+Acid volume pumped [mL];ZHAW25-CW1906 - Acid volume pumped [mL];4251
+Acid volume pumped [mL];ZHAW25-CW1907 - Acid volume pumped [mL];4251
+Acid volume pumped [mL];ZHAW25-CW1905 - Acid volume pumped [mL];4250
+Acid volume pumped [mL];ZHAW2025-CW3401 - Acid volume pumped [mL];4244
+Acid volume pumped [mL];ZHAW2025-CW3402 - Acid volume pumped [mL];4244
+Acid volume pumped [mL];ZHAW2025-CW3403 - Acid volume pumped [mL];4243
+Acid volume pumped [mL];ZHAW2025-CW3404 - Acid volume pumped [mL];4243
+Acid volume pumped [mL];ZHAW2025-CW1001 - Acid volume pumped [mL];4200
+Acid volume pumped [mL];ZHAW2025-CW3001 - Acid volume pumped [mL];2848
+Acid volume pumped [mL];ZHAW2025-CW3002 - Acid volume pumped [mL];2848
+Air (headspace) flow;ZHAW25-CW1805 - Air (headspace) flow;24889
+Air (headspace) flow;ZHAW25-CW1806 - Air (headspace) flow;24889
+Air (headspace) flow;ZHAW25-CW1807 - Air (headspace) flow;24889
+Air (headspace) flow;ZHAW25-CW1808 - Air (headspace) flow;24889
+Air (headspace) flow;ZHAW25-CW1904 - Air (headspace) flow;13036
+Air (headspace) flow;ZHAW2025-CW3204 - Air (headspace) flow;9912
+Air (headspace) flow;ZHAW2025-CW0803 - Air (headspace) flow;9764
+Air (headspace) flow;ZHAW2025-CW0801 - Air (headspace) flow;9763
+Air (headspace) flow;ZHAW2025-CW1002 - Air (headspace) flow;8125
+Air (headspace) flow;ZHAW2025-CW1003 - Air (headspace) flow;8099
+Air (headspace) flow;ZHAW2025-CW0802 - Air (headspace) flow;4500
+Air (headspace) flow;ZHAW2025-CW2602 - Air (headspace) flow;4444
+Air (headspace) flow;ZHAW2025-CW2601 - Air (headspace) flow;4443
+Air (headspace) flow;ZHAW25-CW1901 - Air (headspace) flow;4375
+Air (headspace) flow;ZHAW25-CW1902 - Air (headspace) flow;4374
+Air (headspace) flow;ZHAW25-CW1903 - Air (headspace) flow;4374
+Air (headspace) flow;ZHAW2025-CW2611 - Air (headspace) flow;4291
+Air (headspace) flow;ZHAW2025-CW2612 - Air (headspace) flow;4291
+Air (headspace) flow;ZHAW2025-CW2613 - Air (headspace) flow;4291
+Air (headspace) flow;ZHAW2025-CW2614 - Air (headspace) flow;4291
+Air (headspace) flow;ZHAW25-CW1906 - Air (headspace) flow;4251
+Air (headspace) flow;ZHAW25-CW1907 - Air (headspace) flow;4251
+Air (headspace) flow;ZHAW25-CW1905 - Air (headspace) flow;4250
+Air (headspace) flow;ZHAW2025-CW3401 - Air (headspace) flow;4244
+Air (headspace) flow;ZHAW2025-CW3402 - Air (headspace) flow;4244
+Air (headspace) flow;ZHAW2025-CW3403 - Air (headspace) flow;4243
+Air (headspace) flow;ZHAW2025-CW3404 - Air (headspace) flow;4243
+Air (headspace) flow;ZHAW2025-CW1001 - Air (headspace) flow;4200
+Air flow [mL/min];ZHAW25-CW1805 - Air flow [mL/min];24889
+Air flow [mL/min];ZHAW25-CW1806 - Air flow [mL/min];24889
+Air flow [mL/min];ZHAW25-CW1807 - Air flow [mL/min];24889
+Air flow [mL/min];ZHAW25-CW1808 - Air flow [mL/min];24889
+Air flow [mL/min];ZHAW25-CW1202 - Air flow [mL/min];20105
+Air flow [mL/min];ZHAW25-CW1201 - Air flow [mL/min];14128
+Air flow [mL/min];ZHAW25-CW1904 - Air flow [mL/min];13036
+Air flow [mL/min];ZHAW2025-CW3003 - Air flow [mL/min];13017
+Air flow [mL/min];ZHAW25-CW1401 - Air flow [mL/min];9986
+Air flow [mL/min];ZHAW25-CW1402 - Air flow [mL/min];9985
+Air flow [mL/min];ZHAW2025-CW0901 - Air flow [mL/min];9922
+Air flow [mL/min];ZHAW2025-CW0902 - Air flow [mL/min];9922
+Air flow [mL/min];ZHAW2025-CW0903 - Air flow [mL/min];9922
+Air flow [mL/min];ZHAW2025-CW3204 - Air flow [mL/min];9912
+Air flow [mL/min];ZHAW2025-CW0803 - Air flow [mL/min];9764
+Air flow [mL/min];ZHAW2025-CW0801 - Air flow [mL/min];9763
+Air flow [mL/min];ZHAW2025-CW1002 - Air flow [mL/min];8125
+Air flow [mL/min];ZHAW2025-CW1003 - Air flow [mL/min];8099
+Air flow [mL/min];ZHAW25-CW1301 - Air flow [mL/min];5251
+Air flow [mL/min];ZHAW25-CW1501 - Air flow [mL/min];4593
+Air flow [mL/min];ZHAW25-CW1502 - Air flow [mL/min];4593
+Air flow [mL/min];ZHAW2025-CW0802 - Air flow [mL/min];4500
+Air flow [mL/min];ZHAW2025-CW2602 - Air flow [mL/min];4444
+Air flow [mL/min];ZHAW2025-CW2601 - Air flow [mL/min];4443
+Air flow [mL/min];ZHAW25-CW1901 - Air flow [mL/min];4375
+Air flow [mL/min];ZHAW25-CW1902 - Air flow [mL/min];4374
+Air flow [mL/min];ZHAW25-CW1903 - Air flow [mL/min];4374
+Air flow [mL/min];ZHAW2025-CW2611 - Air flow [mL/min];4291
+Air flow [mL/min];ZHAW2025-CW2612 - Air flow [mL/min];4291
+Air flow [mL/min];ZHAW2025-CW2613 - Air flow [mL/min];4291
+Air flow [mL/min];ZHAW2025-CW2614 - Air flow [mL/min];4291
+Air flow [mL/min];ZHAW25-CW1906 - Air flow [mL/min];4251
+Air flow [mL/min];ZHAW25-CW1907 - Air flow [mL/min];4251
+Air flow [mL/min];ZHAW25-CW1905 - Air flow [mL/min];4250
+Air flow [mL/min];ZHAW2025-CW3401 - Air flow [mL/min];4244
+Air flow [mL/min];ZHAW2025-CW3402 - Air flow [mL/min];4244
+Air flow [mL/min];ZHAW2025-CW3403 - Air flow [mL/min];4243
+Air flow [mL/min];ZHAW2025-CW3404 - Air flow [mL/min];4243
+Air flow [mL/min];ZHAW2025-CW1001 - Air flow [mL/min];4200
+Air flow [mL/min];ZHAW2025-CW3001 - Air flow [mL/min];2848
+Air flow [mL/min];ZHAW2025-CW3002 - Air flow [mL/min];2848
+AirFlow [ml/min];ZHAW2025-CW3801 - AirFlow [ml/min];4427
+AirFlow [ml/min];ZHAW2025-CW3802 - AirFlow [ml/min];4426
+AirFlow [ml/min];ZHAW2025-CW2801 - AirFlow [ml/min];4342
+AirFlow [ml/min];ZHAW2025-CW2802 - AirFlow [ml/min];4342
+AirFlow [ml/min];ZHAW2025-CW2901 - AirFlow [ml/min];4281
+AirFlow [ml/min];ZHAW2025-CW2902 - AirFlow [ml/min];4281
+AirFlow [ml/min];ZHAW2025-CW2502 - AirFlow [ml/min];4245
+AirFlow [ml/min];ZHAW2025-CW2501 - AirFlow [ml/min];4232
+AirHeadspace [ml/min];ZHAW2025-CW3801 - AirHeadspace [ml/min];4427
+AirHeadspace [ml/min];ZHAW2025-CW3802 - AirHeadspace [ml/min];4426
+AirHeadspace [ml/min];ZHAW2025-CW2801 - AirHeadspace [ml/min];4342
+AirHeadspace [ml/min];ZHAW2025-CW2802 - AirHeadspace [ml/min];4342
+AirHeadspace [ml/min];ZHAW2025-CW2901 - AirHeadspace [ml/min];4281
+AirHeadspace [ml/min];ZHAW2025-CW2902 - AirHeadspace [ml/min];4281
+AirHeadspace [ml/min];ZHAW2025-CW2502 - AirHeadspace [ml/min];4245
+AirHeadspace [ml/min];ZHAW2025-CW2501 - AirHeadspace [ml/min];4232
+Amphasys [cells/mL];ZHAW2025-CW3003 - Amphasys [cells/mL];16
+Amphasys [cells/mL];ZHAW2025-CW2601 - Amphasys [cells/mL];8
+Amphasys [cells/mL];ZHAW2025-CW2602 - Amphasys [cells/mL];8
+Amphasys [cells/mL];ZHAW2025-CW3801 - Amphasys [cells/mL];8
+Amphasys [cells/mL];ZHAW2025-CW3802 - Amphasys [cells/mL];8
+Amphasys [cells/mL];ZHAW2025-CW3403 - Amphasys [cells/mL];7
+AnalogIO1 [%];ZHAW2025-CW3801 - AnalogIO1 [%];4427
+AnalogIO1 [%];ZHAW2025-CW3802 - AnalogIO1 [%];4426
+AnalogIO1 [%];ZHAW2025-CW2801 - AnalogIO1 [%];4342
+AnalogIO1 [%];ZHAW2025-CW2802 - AnalogIO1 [%];4342
+AnalogIO1 [%];ZHAW2025-CW2901 - AnalogIO1 [%];4281
+AnalogIO1 [%];ZHAW2025-CW2902 - AnalogIO1 [%];4281
+AnalogIO1 [%];ZHAW2025-CW2502 - AnalogIO1 [%];4245
+AnalogIO1 [%];ZHAW2025-CW2501 - AnalogIO1 [%];4232
+AnalogIO2 [%];ZHAW2025-CW3801 - AnalogIO2 [%];4427
+AnalogIO2 [%];ZHAW2025-CW3802 - AnalogIO2 [%];4426
+AnalogIO2 [%];ZHAW2025-CW2801 - AnalogIO2 [%];4342
+AnalogIO2 [%];ZHAW2025-CW2802 - AnalogIO2 [%];4342
+AnalogIO2 [%];ZHAW2025-CW2901 - AnalogIO2 [%];4281
+AnalogIO2 [%];ZHAW2025-CW2902 - AnalogIO2 [%];4281
+AnalogIO2 [%];ZHAW2025-CW2502 - AnalogIO2 [%];4245
+AnalogIO2 [%];ZHAW2025-CW2501 - AnalogIO2 [%];4232
+Antifoam flow rate [mL/h];ZHAW25-CW1805 - Antifoam flow rate [mL/h];24889
+Antifoam flow rate [mL/h];ZHAW25-CW1806 - Antifoam flow rate [mL/h];24889
+Antifoam flow rate [mL/h];ZHAW25-CW1807 - Antifoam flow rate [mL/h];24889
+Antifoam flow rate [mL/h];ZHAW25-CW1808 - Antifoam flow rate [mL/h];24889
+Antifoam flow rate [mL/h];ZHAW25-CW1904 - Antifoam flow rate [mL/h];13036
+Antifoam flow rate [mL/h];ZHAW2025-CW3001 - Antifoam flow rate [mL/h];13017
+Antifoam flow rate [mL/h];ZHAW2025-CW3002 - Antifoam flow rate [mL/h];13017
+Antifoam flow rate [mL/h];ZHAW2025-CW3003 - Antifoam flow rate [mL/h];13017
+Antifoam flow rate [mL/h];ZHAW2025-CW0901 - Antifoam flow rate [mL/h];9922
+Antifoam flow rate [mL/h];ZHAW2025-CW0902 - Antifoam flow rate [mL/h];9922
+Antifoam flow rate [mL/h];ZHAW2025-CW0903 - Antifoam flow rate [mL/h];9922
+Antifoam flow rate [mL/h];ZHAW2025-CW3204 - Antifoam flow rate [mL/h];9912
+Antifoam flow rate [mL/h];ZHAW2025-CW0801 - Antifoam flow rate [mL/h];9842
+Antifoam flow rate [mL/h];ZHAW2025-CW0803 - Antifoam flow rate [mL/h];9842
+Antifoam flow rate [mL/h];ZHAW2025-CW1001 - Antifoam flow rate [mL/h];8188
+Antifoam flow rate [mL/h];ZHAW2025-CW1002 - Antifoam flow rate [mL/h];8125
+Antifoam flow rate [mL/h];ZHAW2025-CW1003 - Antifoam flow rate [mL/h];8099
+Antifoam flow rate [mL/h];ZHAW2025-CW0802 - Antifoam flow rate [mL/h];4500
+Antifoam flow rate [mL/h];ZHAW2025-CW2601 - Antifoam flow rate [mL/h];4444
+Antifoam flow rate [mL/h];ZHAW2025-CW2602 - Antifoam flow rate [mL/h];4444
+Antifoam flow rate [mL/h];ZHAW25-CW1901 - Antifoam flow rate [mL/h];4375
+Antifoam flow rate [mL/h];ZHAW25-CW1902 - Antifoam flow rate [mL/h];4374
+Antifoam flow rate [mL/h];ZHAW25-CW1903 - Antifoam flow rate [mL/h];4374
+Antifoam flow rate [mL/h];ZHAW2025-CW2611 - Antifoam flow rate [mL/h];4291
+Antifoam flow rate [mL/h];ZHAW2025-CW2612 - Antifoam flow rate [mL/h];4291
+Antifoam flow rate [mL/h];ZHAW2025-CW2613 - Antifoam flow rate [mL/h];4291
+Antifoam flow rate [mL/h];ZHAW2025-CW2614 - Antifoam flow rate [mL/h];4291
+Antifoam flow rate [mL/h];ZHAW25-CW1905 - Antifoam flow rate [mL/h];4285
+Antifoam flow rate [mL/h];ZHAW25-CW1907 - Antifoam flow rate [mL/h];4285
+Antifoam flow rate [mL/h];ZHAW25-CW1906 - Antifoam flow rate [mL/h];4251
+Antifoam flow rate [mL/h];ZHAW2025-CW3401 - Antifoam flow rate [mL/h];4244
+Antifoam flow rate [mL/h];ZHAW2025-CW3402 - Antifoam flow rate [mL/h];4244
+Antifoam flow rate [mL/h];ZHAW2025-CW3403 - Antifoam flow rate [mL/h];4243
+Antifoam flow rate [mL/h];ZHAW2025-CW3404 - Antifoam flow rate [mL/h];4243
+Antifoam volume pumped [mL];ZHAW25-CW1805 - Antifoam volume pumped [mL];24889
+Antifoam volume pumped [mL];ZHAW25-CW1806 - Antifoam volume pumped [mL];24889
+Antifoam volume pumped [mL];ZHAW25-CW1807 - Antifoam volume pumped [mL];24889
+Antifoam volume pumped [mL];ZHAW25-CW1808 - Antifoam volume pumped [mL];24889
+Antifoam volume pumped [mL];ZHAW25-CW1202 - Antifoam volume pumped [mL];20104
+Antifoam volume pumped [mL];ZHAW25-CW1201 - Antifoam volume pumped [mL];14128
+Antifoam volume pumped [mL];ZHAW2025-CW3003 - Antifoam volume pumped [mL];13017
+Antifoam volume pumped [mL];ZHAW25-CW1904 - Antifoam volume pumped [mL];13002
+Antifoam volume pumped [mL];ZHAW25-CW1401 - Antifoam volume pumped [mL];9986
+Antifoam volume pumped [mL];ZHAW25-CW1402 - Antifoam volume pumped [mL];9985
+Antifoam volume pumped [mL];ZHAW2025-CW0901 - Antifoam volume pumped [mL];9922
+Antifoam volume pumped [mL];ZHAW2025-CW0902 - Antifoam volume pumped [mL];9922
+Antifoam volume pumped [mL];ZHAW2025-CW0903 - Antifoam volume pumped [mL];9922
+Antifoam volume pumped [mL];ZHAW2025-CW3204 - Antifoam volume pumped [mL];9912
+Antifoam volume pumped [mL];ZHAW2025-CW0801 - Antifoam volume pumped [mL];9841
+Antifoam volume pumped [mL];ZHAW2025-CW0803 - Antifoam volume pumped [mL];9841
+Antifoam volume pumped [mL];ZHAW2025-CW1002 - Antifoam volume pumped [mL];8125
+Antifoam volume pumped [mL];ZHAW2025-CW1003 - Antifoam volume pumped [mL];8099
+Antifoam volume pumped [mL];ZHAW25-CW1301 - Antifoam volume pumped [mL];5251
+Antifoam volume pumped [mL];ZHAW25-CW1501 - Antifoam volume pumped [mL];4593
+Antifoam volume pumped [mL];ZHAW25-CW1502 - Antifoam volume pumped [mL];4593
+Antifoam volume pumped [mL];ZHAW2025-CW0802 - Antifoam volume pumped [mL];4500
+Antifoam volume pumped [mL];ZHAW2025-CW2602 - Antifoam volume pumped [mL];4444
+Antifoam volume pumped [mL];ZHAW2025-CW2601 - Antifoam volume pumped [mL];4443
+Antifoam volume pumped [mL];ZHAW25-CW1901 - Antifoam volume pumped [mL];4375
+Antifoam volume pumped [mL];ZHAW25-CW1902 - Antifoam volume pumped [mL];4374
+Antifoam volume pumped [mL];ZHAW25-CW1903 - Antifoam volume pumped [mL];4374
+Antifoam volume pumped [mL];ZHAW2025-CW2611 - Antifoam volume pumped [mL];4290
+Antifoam volume pumped [mL];ZHAW2025-CW2612 - Antifoam volume pumped [mL];4290
+Antifoam volume pumped [mL];ZHAW2025-CW2613 - Antifoam volume pumped [mL];4290
+Antifoam volume pumped [mL];ZHAW2025-CW2614 - Antifoam volume pumped [mL];4290
+Antifoam volume pumped [mL];ZHAW25-CW1906 - Antifoam volume pumped [mL];4251
+Antifoam volume pumped [mL];ZHAW25-CW1907 - Antifoam volume pumped [mL];4251
+Antifoam volume pumped [mL];ZHAW25-CW1905 - Antifoam volume pumped [mL];4250
+Antifoam volume pumped [mL];ZHAW2025-CW3401 - Antifoam volume pumped [mL];4244
+Antifoam volume pumped [mL];ZHAW2025-CW3402 - Antifoam volume pumped [mL];4244
+Antifoam volume pumped [mL];ZHAW2025-CW3403 - Antifoam volume pumped [mL];4243
+Antifoam volume pumped [mL];ZHAW2025-CW3404 - Antifoam volume pumped [mL];4243
+Antifoam volume pumped [mL];ZHAW2025-CW1001 - Antifoam volume pumped [mL];4200
+Antifoam volume pumped [mL];ZHAW2025-CW3001 - Antifoam volume pumped [mL];2848
+Antifoam volume pumped [mL];ZHAW2025-CW3002 - Antifoam volume pumped [mL];2848
+Audit;ZHAW2025-CW1001 - Audit;63
+Audit;ZHAW2025-CW1002 - Audit;26
+Balance [g];ZHAW2025-CW3801 - Balance [g];4427
+Balance [g];ZHAW2025-CW3802 - Balance [g];4426
+Balance [g];ZHAW2025-CW2801 - Balance [g];4342
+Balance [g];ZHAW2025-CW2802 - Balance [g];4342
+Balance [g];ZHAW2025-CW2901 - Balance [g];4281
+Balance [g];ZHAW2025-CW2902 - Balance [g];4281
+Balance [g];ZHAW2025-CW2502 - Balance [g];4245
+Balance [g];ZHAW2025-CW2501 - Balance [g];4232
+Base flow rate [mL/h];ZHAW25-CW1805 - Base flow rate [mL/h];24889
+Base flow rate [mL/h];ZHAW25-CW1806 - Base flow rate [mL/h];24889
+Base flow rate [mL/h];ZHAW25-CW1807 - Base flow rate [mL/h];24889
+Base flow rate [mL/h];ZHAW25-CW1808 - Base flow rate [mL/h];24889
+Base flow rate [mL/h];ZHAW25-CW1202 - Base flow rate [mL/h];20105
+Base flow rate [mL/h];ZHAW25-CW1201 - Base flow rate [mL/h];14128
+Base flow rate [mL/h];ZHAW25-CW1904 - Base flow rate [mL/h];13036
+Base flow rate [mL/h];ZHAW2025-CW3001 - Base flow rate [mL/h];13017
+Base flow rate [mL/h];ZHAW2025-CW3002 - Base flow rate [mL/h];13017
+Base flow rate [mL/h];ZHAW2025-CW3003 - Base flow rate [mL/h];13017
+Base flow rate [mL/h];ZHAW25-CW1401 - Base flow rate [mL/h];9986
+Base flow rate [mL/h];ZHAW25-CW1402 - Base flow rate [mL/h];9985
+Base flow rate [mL/h];ZHAW2025-CW0901 - Base flow rate [mL/h];9922
+Base flow rate [mL/h];ZHAW2025-CW0902 - Base flow rate [mL/h];9922
+Base flow rate [mL/h];ZHAW2025-CW0903 - Base flow rate [mL/h];9922
+Base flow rate [mL/h];ZHAW2025-CW3204 - Base flow rate [mL/h];9912
+Base flow rate [mL/h];ZHAW2025-CW1001 - Base flow rate [mL/h];8125
+Base flow rate [mL/h];ZHAW2025-CW1002 - Base flow rate [mL/h];8099
+Base flow rate [mL/h];ZHAW2025-CW1003 - Base flow rate [mL/h];8099
+Base flow rate [mL/h];ZHAW25-CW1501 - Base flow rate [mL/h];4593
+Base flow rate [mL/h];ZHAW25-CW1502 - Base flow rate [mL/h];4593
+Base flow rate [mL/h];ZHAW2025-CW2601 - Base flow rate [mL/h];4444
+Base flow rate [mL/h];ZHAW2025-CW2602 - Base flow rate [mL/h];4444
+Base flow rate [mL/h];ZHAW25-CW1901 - Base flow rate [mL/h];4375
+Base flow rate [mL/h];ZHAW25-CW1902 - Base flow rate [mL/h];4374
+Base flow rate [mL/h];ZHAW25-CW1903 - Base flow rate [mL/h];4374
+Base flow rate [mL/h];ZHAW2025-CW2611 - Base flow rate [mL/h];4291
+Base flow rate [mL/h];ZHAW2025-CW2612 - Base flow rate [mL/h];4291
+Base flow rate [mL/h];ZHAW2025-CW2613 - Base flow rate [mL/h];4291
+Base flow rate [mL/h];ZHAW2025-CW2614 - Base flow rate [mL/h];4291
+Base flow rate [mL/h];ZHAW25-CW1905 - Base flow rate [mL/h];4285
+Base flow rate [mL/h];ZHAW25-CW1907 - Base flow rate [mL/h];4285
+Base flow rate [mL/h];ZHAW25-CW1906 - Base flow rate [mL/h];4251
+Base flow rate [mL/h];ZHAW2025-CW3401 - Base flow rate [mL/h];4244
+Base flow rate [mL/h];ZHAW2025-CW3402 - Base flow rate [mL/h];4244
+Base flow rate [mL/h];ZHAW2025-CW3403 - Base flow rate [mL/h];4243
+Base flow rate [mL/h];ZHAW2025-CW3404 - Base flow rate [mL/h];4243
+Base pump [%];ZHAW2025-CW3801 - Base pump [%];4427
+Base pump [%];ZHAW2025-CW3802 - Base pump [%];4426
+Base pump [%];ZHAW2025-CW2801 - Base pump [%];4342
+Base pump [%];ZHAW2025-CW2802 - Base pump [%];4342
+Base pump [%];ZHAW2025-CW2901 - Base pump [%];4281
+Base pump [%];ZHAW2025-CW2902 - Base pump [%];4281
+Base pump [%];ZHAW2025-CW2502 - Base pump [%];4245
+Base pump [%];ZHAW2025-CW2501 - Base pump [%];4232
+Base vol. pumped [-];ZHAW2025-CW3801 - Base vol. pumped [-];4427
+Base vol. pumped [-];ZHAW2025-CW3802 - Base vol. pumped [-];4426
+Base vol. pumped [-];ZHAW2025-CW2801 - Base vol. pumped [-];4342
+Base vol. pumped [-];ZHAW2025-CW2802 - Base vol. pumped [-];4342
+Base vol. pumped [-];ZHAW2025-CW2901 - Base vol. pumped [-];4281
+Base vol. pumped [-];ZHAW2025-CW2902 - Base vol. pumped [-];4281
+Base vol. pumped [-];ZHAW2025-CW2502 - Base vol. pumped [-];4245
+Base vol. pumped [-];ZHAW2025-CW2501 - Base vol. pumped [-];4232
+Base volume pumped [mL];ZHAW25-CW1805 - Base volume pumped [mL];24889
+Base volume pumped [mL];ZHAW25-CW1806 - Base volume pumped [mL];24889
+Base volume pumped [mL];ZHAW25-CW1807 - Base volume pumped [mL];24889
+Base volume pumped [mL];ZHAW25-CW1808 - Base volume pumped [mL];24889
+Base volume pumped [mL];ZHAW25-CW1202 - Base volume pumped [mL];20104
+Base volume pumped [mL];ZHAW25-CW1201 - Base volume pumped [mL];14128
+Base volume pumped [mL];ZHAW2025-CW3003 - Base volume pumped [mL];13017
+Base volume pumped [mL];ZHAW25-CW1904 - Base volume pumped [mL];13002
+Base volume pumped [mL];ZHAW25-CW1401 - Base volume pumped [mL];9986
+Base volume pumped [mL];ZHAW25-CW1402 - Base volume pumped [mL];9985
+Base volume pumped [mL];ZHAW2025-CW0901 - Base volume pumped [mL];9922
+Base volume pumped [mL];ZHAW2025-CW0902 - Base volume pumped [mL];9922
+Base volume pumped [mL];ZHAW2025-CW0903 - Base volume pumped [mL];9922
+Base volume pumped [mL];ZHAW2025-CW3204 - Base volume pumped [mL];9912
+Base volume pumped [mL];ZHAW2025-CW0801 - Base volume pumped [mL];9842
+Base volume pumped [mL];ZHAW2025-CW0803 - Base volume pumped [mL];9841
+Base volume pumped [mL];ZHAW2025-CW1002 - Base volume pumped [mL];8099
+Base volume pumped [mL];ZHAW2025-CW1003 - Base volume pumped [mL];8099
+Base volume pumped [mL];ZHAW25-CW1301 - Base volume pumped [mL];5251
+Base volume pumped [mL];ZHAW25-CW1501 - Base volume pumped [mL];4593
+Base volume pumped [mL];ZHAW25-CW1502 - Base volume pumped [mL];4593
+Base volume pumped [mL];ZHAW2025-CW0802 - Base volume pumped [mL];4500
+Base volume pumped [mL];ZHAW2025-CW2602 - Base volume pumped [mL];4444
+Base volume pumped [mL];ZHAW2025-CW2601 - Base volume pumped [mL];4443
+Base volume pumped [mL];ZHAW25-CW1901 - Base volume pumped [mL];4375
+Base volume pumped [mL];ZHAW25-CW1902 - Base volume pumped [mL];4374
+Base volume pumped [mL];ZHAW25-CW1903 - Base volume pumped [mL];4374
+Base volume pumped [mL];ZHAW2025-CW2611 - Base volume pumped [mL];4290
+Base volume pumped [mL];ZHAW2025-CW2612 - Base volume pumped [mL];4290
+Base volume pumped [mL];ZHAW2025-CW2613 - Base volume pumped [mL];4290
+Base volume pumped [mL];ZHAW2025-CW2614 - Base volume pumped [mL];4290
+Base volume pumped [mL];ZHAW25-CW1906 - Base volume pumped [mL];4251
+Base volume pumped [mL];ZHAW25-CW1907 - Base volume pumped [mL];4251
+Base volume pumped [mL];ZHAW25-CW1905 - Base volume pumped [mL];4250
+Base volume pumped [mL];ZHAW2025-CW3401 - Base volume pumped [mL];4244
+Base volume pumped [mL];ZHAW2025-CW3402 - Base volume pumped [mL];4244
+Base volume pumped [mL];ZHAW2025-CW3403 - Base volume pumped [mL];4243
+Base volume pumped [mL];ZHAW2025-CW3404 - Base volume pumped [mL];4243
+Base volume pumped [mL];ZHAW2025-CW1001 - Base volume pumped [mL];4169
+Base volume pumped [mL];ZHAW2025-CW3001 - Base volume pumped [mL];2848
+Base volume pumped [mL];ZHAW2025-CW3002 - Base volume pumped [mL];2848
+Batch Time (since inoc.) [sec];ZHAW2025-CW3801 - Batch Time (since inoc.) [sec];4427
+Batch Time (since inoc.) [sec];ZHAW2025-CW3802 - Batch Time (since inoc.) [sec];4426
+Batch Time (since inoc.) [sec];ZHAW2025-CW2801 - Batch Time (since inoc.) [sec];4342
+Batch Time (since inoc.) [sec];ZHAW2025-CW2802 - Batch Time (since inoc.) [sec];4342
+Batch Time (since inoc.) [sec];ZHAW2025-CW2901 - Batch Time (since inoc.) [sec];4281
+Batch Time (since inoc.) [sec];ZHAW2025-CW2902 - Batch Time (since inoc.) [sec];4281
+Batch Time (since inoc.) [sec];ZHAW2025-CW2502 - Batch Time (since inoc.) [sec];4245
+Batch Time (since inoc.) [sec];ZHAW2025-CW2501 - Batch Time (since inoc.) [sec];4232
+Batch Time [sec];ZHAW2025-CW3801 - Batch Time [sec];4427
+Batch Time [sec];ZHAW2025-CW3802 - Batch Time [sec];4426
+Batch Time [sec];ZHAW2025-CW2801 - Batch Time [sec];4342
+Batch Time [sec];ZHAW2025-CW2802 - Batch Time [sec];4342
+Batch Time [sec];ZHAW2025-CW2901 - Batch Time [sec];4281
+Batch Time [sec];ZHAW2025-CW2902 - Batch Time [sec];4281
+Batch Time [sec];ZHAW2025-CW2502 - Batch Time [sec];4245
+Batch Time [sec];ZHAW2025-CW2501 - Batch Time [sec];4232
+Bioreactor pressure reading;ZHAW25-CW1805 - Bioreactor pressure reading;24889
+Bioreactor pressure reading;ZHAW25-CW1806 - Bioreactor pressure reading;24889
+Bioreactor pressure reading;ZHAW25-CW1807 - Bioreactor pressure reading;24889
+Bioreactor pressure reading;ZHAW25-CW1808 - Bioreactor pressure reading;24889
+Bioreactor pressure reading;ZHAW25-CW1904 - Bioreactor pressure reading;13036
+Bioreactor pressure reading;ZHAW2025-CW3003 - Bioreactor pressure reading;13017
+Bioreactor pressure reading;ZHAW2025-CW0901 - Bioreactor pressure reading;9922
+Bioreactor pressure reading;ZHAW2025-CW0902 - Bioreactor pressure reading;9922
+Bioreactor pressure reading;ZHAW2025-CW0903 - Bioreactor pressure reading;9922
+Bioreactor pressure reading;ZHAW2025-CW3204 - Bioreactor pressure reading;9912
+Bioreactor pressure reading;ZHAW2025-CW0803 - Bioreactor pressure reading;9764
+Bioreactor pressure reading;ZHAW2025-CW0801 - Bioreactor pressure reading;9763
+Bioreactor pressure reading;ZHAW2025-CW1002 - Bioreactor pressure reading;8099
+Bioreactor pressure reading;ZHAW2025-CW1003 - Bioreactor pressure reading;8099
+Bioreactor pressure reading;ZHAW2025-CW0802 - Bioreactor pressure reading;4500
+Bioreactor pressure reading;ZHAW2025-CW2602 - Bioreactor pressure reading;4444
+Bioreactor pressure reading;ZHAW2025-CW2601 - Bioreactor pressure reading;4443
+Bioreactor pressure reading;ZHAW25-CW1901 - Bioreactor pressure reading;4375
+Bioreactor pressure reading;ZHAW25-CW1902 - Bioreactor pressure reading;4374
+Bioreactor pressure reading;ZHAW25-CW1903 - Bioreactor pressure reading;4374
+Bioreactor pressure reading;ZHAW2025-CW2611 - Bioreactor pressure reading;4291
+Bioreactor pressure reading;ZHAW2025-CW2612 - Bioreactor pressure reading;4291
+Bioreactor pressure reading;ZHAW2025-CW2613 - Bioreactor pressure reading;4291
+Bioreactor pressure reading;ZHAW2025-CW2614 - Bioreactor pressure reading;4291
+Bioreactor pressure reading;ZHAW25-CW1906 - Bioreactor pressure reading;4251
+Bioreactor pressure reading;ZHAW25-CW1907 - Bioreactor pressure reading;4251
+Bioreactor pressure reading;ZHAW25-CW1905 - Bioreactor pressure reading;4250
+Bioreactor pressure reading;ZHAW2025-CW3401 - Bioreactor pressure reading;4244
+Bioreactor pressure reading;ZHAW2025-CW3402 - Bioreactor pressure reading;4244
+Bioreactor pressure reading;ZHAW2025-CW3403 - Bioreactor pressure reading;4243
+Bioreactor pressure reading;ZHAW2025-CW3404 - Bioreactor pressure reading;4243
+Bioreactor pressure reading;ZHAW2025-CW1001 - Bioreactor pressure reading;4169
+Bioreactor pressure reading;ZHAW2025-CW3001 - Bioreactor pressure reading;2848
+Bioreactor pressure reading;ZHAW2025-CW3002 - Bioreactor pressure reading;2848
+CC measured;ZHAW25-CW1201 - CC measured;25
+CC measured;ZHAW25-CW1202 - CC measured;22
+CC measured;ZHAW25-CW1904 - CC measured;18
+CC measured;ZHAW2025-CW3003 - CC measured;16
+CC measured;ZHAW2025-CW0801 - CC measured;13
+CC measured;ZHAW2025-CW0803 - CC measured;13
+CC measured;ZHAW25-CW1401 - CC measured;13
+CC measured;ZHAW25-CW1402 - CC measured;13
+CC measured;ZHAW2025-CW3204 - CC measured;12
+CC measured;ZHAW2025-CW3404 - CC measured;12
+CC measured;ZHAW2025-CW0901 - CC measured;11
+CC measured;ZHAW2025-CW0903 - CC measured;11
+CC measured;ZHAW2025-CW1002 - CC measured;11
+CC measured;ZHAW2025-CW1003 - CC measured;11
+CC measured;ZHAW2025-CW0902 - CC measured;10
+CC measured;ZHAW2025-CW0802 - CC measured;8
+CC measured;ZHAW2025-CW2601 - CC measured;8
+CC measured;ZHAW2025-CW2602 - CC measured;8
+CC measured;ZHAW2025-CW2801 - CC measured;8
+CC measured;ZHAW2025-CW2802 - CC measured;8
+CC measured;ZHAW2025-CW3801 - CC measured;8
+CC measured;ZHAW2025-CW3802 - CC measured;8
+CC measured;ZHAW25-CW1501 - CC measured;8
+CC measured;ZHAW25-CW1502 - CC measured;8
+CC measured;ZHAW25-CW1901 - CC measured;8
+CC measured;ZHAW25-CW1902 - CC measured;8
+CC measured;ZHAW25-CW1903 - CC measured;8
+CC measured;ZHAW2025-CW1001 - CC measured;7
+CC measured;ZHAW2025-CW2501 - CC measured;7
+CC measured;ZHAW2025-CW2502 - CC measured;7
+CC measured;ZHAW2025-CW2901 - CC measured;7
+CC measured;ZHAW2025-CW2902 - CC measured;7
+CC measured;ZHAW2025-CW3401 - CC measured;7
+CC measured;ZHAW2025-CW3402 - CC measured;7
+CC measured;ZHAW2025-CW3403 - CC measured;7
+CC measured;ZHAW25-CW1301 - CC measured;7
+CC measured;ZHAW25-CW1805 - CC measured;5
+CC measured;ZHAW25-CW1806 - CC measured;5
+CC measured;ZHAW25-CW1807 - CC measured;5
+CC measured;ZHAW25-CW1808 - CC measured;5
+CC measured;ZHAW25-CW1905 - CC measured;5
+CC measured;ZHAW25-CW1906 - CC measured;5
+CC measured;ZHAW25-CW1907 - CC measured;5
+CC measured;ZHAW2025-CW2611 - CC measured;4
+CC measured;ZHAW2025-CW2613 - CC measured;4
+CC measured;ZHAW2025-CW2614 - CC measured;4
+CC measured;ZHAW2025-CW2612 - CC measured;3
+CC pred;ZHAW25-CW1201 - CC pred;25
+CC pred;ZHAW25-CW1202 - CC pred;22
+CC pred;ZHAW25-CW1904 - CC pred;18
+CC pred;ZHAW2025-CW3003 - CC pred;16
+CC pred;ZHAW2025-CW0801 - CC pred;13
+CC pred;ZHAW2025-CW0803 - CC pred;13
+CC pred;ZHAW25-CW1401 - CC pred;13
+CC pred;ZHAW25-CW1402 - CC pred;13
+CC pred;ZHAW2025-CW3404 - CC pred;12
+CC pred;ZHAW2025-CW0901 - CC pred;11
+CC pred;ZHAW2025-CW0903 - CC pred;11
+CC pred;ZHAW2025-CW1002 - CC pred;11
+CC pred;ZHAW2025-CW1003 - CC pred;11
+CC pred;ZHAW2025-CW0902 - CC pred;10
+CC pred;ZHAW2025-CW0802 - CC pred;8
+CC pred;ZHAW2025-CW2601 - CC pred;8
+CC pred;ZHAW2025-CW2602 - CC pred;8
+CC pred;ZHAW2025-CW2801 - CC pred;8
+CC pred;ZHAW2025-CW2802 - CC pred;8
+CC pred;ZHAW2025-CW3801 - CC pred;8
+CC pred;ZHAW2025-CW3802 - CC pred;8
+CC pred;ZHAW25-CW1501 - CC pred;8
+CC pred;ZHAW25-CW1502 - CC pred;8
+CC pred;ZHAW25-CW1901 - CC pred;8
+CC pred;ZHAW25-CW1902 - CC pred;8
+CC pred;ZHAW25-CW1903 - CC pred;8
+CC pred;ZHAW2025-CW1001 - CC pred;7
+CC pred;ZHAW2025-CW2501 - CC pred;7
+CC pred;ZHAW2025-CW2502 - CC pred;7
+CC pred;ZHAW2025-CW2901 - CC pred;7
+CC pred;ZHAW2025-CW2902 - CC pred;7
+CC pred;ZHAW2025-CW3204 - CC pred;7
+CC pred;ZHAW2025-CW3401 - CC pred;7
+CC pred;ZHAW2025-CW3402 - CC pred;7
+CC pred;ZHAW2025-CW3403 - CC pred;7
+CC pred;ZHAW25-CW1301 - CC pred;7
+CC pred;ZHAW25-CW1805 - CC pred;5
+CC pred;ZHAW25-CW1806 - CC pred;5
+CC pred;ZHAW25-CW1807 - CC pred;5
+CC pred;ZHAW25-CW1808 - CC pred;5
+CC pred;ZHAW25-CW1905 - CC pred;5
+CC pred;ZHAW25-CW1906 - CC pred;5
+CC pred;ZHAW25-CW1907 - CC pred;5
+CC pred;ZHAW2025-CW2611 - CC pred;4
+CC pred;ZHAW2025-CW2613 - CC pred;4
+CC pred;ZHAW2025-CW2614 - CC pred;4
+CC pred;ZHAW2025-CW2612 - CC pred;3
+CO2 flow [mL/min];ZHAW25-CW1805 - CO2 flow [mL/min];24889
+CO2 flow [mL/min];ZHAW25-CW1806 - CO2 flow [mL/min];24889
+CO2 flow [mL/min];ZHAW25-CW1807 - CO2 flow [mL/min];24889
+CO2 flow [mL/min];ZHAW25-CW1808 - CO2 flow [mL/min];24889
+CO2 flow [mL/min];ZHAW25-CW1904 - CO2 flow [mL/min];13036
+CO2 flow [mL/min];ZHAW2025-CW3003 - CO2 flow [mL/min];13017
+CO2 flow [mL/min];ZHAW2025-CW0901 - CO2 flow [mL/min];9922
+CO2 flow [mL/min];ZHAW2025-CW0902 - CO2 flow [mL/min];9922
+CO2 flow [mL/min];ZHAW2025-CW0903 - CO2 flow [mL/min];9922
+CO2 flow [mL/min];ZHAW2025-CW3204 - CO2 flow [mL/min];9912
+CO2 flow [mL/min];ZHAW2025-CW0803 - CO2 flow [mL/min];9764
+CO2 flow [mL/min];ZHAW2025-CW0801 - CO2 flow [mL/min];9763
+CO2 flow [mL/min];ZHAW2025-CW1002 - CO2 flow [mL/min];8099
+CO2 flow [mL/min];ZHAW2025-CW1003 - CO2 flow [mL/min];8099
+CO2 flow [mL/min];ZHAW25-CW1301 - CO2 flow [mL/min];5251
+CO2 flow [mL/min];ZHAW2025-CW0802 - CO2 flow [mL/min];4500
+CO2 flow [mL/min];ZHAW2025-CW2602 - CO2 flow [mL/min];4444
+CO2 flow [mL/min];ZHAW2025-CW2601 - CO2 flow [mL/min];4443
+CO2 flow [mL/min];ZHAW25-CW1901 - CO2 flow [mL/min];4375
+CO2 flow [mL/min];ZHAW25-CW1902 - CO2 flow [mL/min];4374
+CO2 flow [mL/min];ZHAW25-CW1903 - CO2 flow [mL/min];4374
+CO2 flow [mL/min];ZHAW2025-CW2611 - CO2 flow [mL/min];4291
+CO2 flow [mL/min];ZHAW2025-CW2612 - CO2 flow [mL/min];4291
+CO2 flow [mL/min];ZHAW2025-CW2613 - CO2 flow [mL/min];4291
+CO2 flow [mL/min];ZHAW2025-CW2614 - CO2 flow [mL/min];4291
+CO2 flow [mL/min];ZHAW25-CW1906 - CO2 flow [mL/min];4251
+CO2 flow [mL/min];ZHAW25-CW1907 - CO2 flow [mL/min];4251
+CO2 flow [mL/min];ZHAW25-CW1905 - CO2 flow [mL/min];4250
+CO2 flow [mL/min];ZHAW2025-CW3401 - CO2 flow [mL/min];4244
+CO2 flow [mL/min];ZHAW2025-CW3402 - CO2 flow [mL/min];4244
+CO2 flow [mL/min];ZHAW2025-CW3403 - CO2 flow [mL/min];4243
+CO2 flow [mL/min];ZHAW2025-CW3404 - CO2 flow [mL/min];4243
+CO2 flow [mL/min];ZHAW2025-CW1001 - CO2 flow [mL/min];4169
+CO2 flow [mL/min];ZHAW2025-CW3001 - CO2 flow [mL/min];2848
+CO2 flow [mL/min];ZHAW2025-CW3002 - CO2 flow [mL/min];2848
+CO2Flow [ml/min];ZHAW2025-CW3801 - CO2Flow [ml/min];4427
+CO2Flow [ml/min];ZHAW2025-CW3802 - CO2Flow [ml/min];4426
+CO2Flow [ml/min];ZHAW2025-CW2801 - CO2Flow [ml/min];4342
+CO2Flow [ml/min];ZHAW2025-CW2802 - CO2Flow [ml/min];4342
+CO2Flow [ml/min];ZHAW2025-CW2901 - CO2Flow [ml/min];4281
+CO2Flow [ml/min];ZHAW2025-CW2902 - CO2Flow [ml/min];4281
+CO2Flow [ml/min];ZHAW2025-CW2502 - CO2Flow [ml/min];4245
+CO2Flow [ml/min];ZHAW2025-CW2501 - CO2Flow [ml/min];4232
+Casy [cells/mL];ZHAW2025-CW3204 - Casy [cells/mL];12
+Casy [cells/mL];ZHAW2025-CW3404 - Casy [cells/mL];12
+Casy [cells/mL];ZHAW2025-CW2601 - Casy [cells/mL];8
+Casy [cells/mL];ZHAW2025-CW2602 - Casy [cells/mL];8
+Casy [cells/mL];ZHAW2025-CW3401 - Casy [cells/mL];7
+Casy [cells/mL];ZHAW2025-CW3402 - Casy [cells/mL];7
+Cellcount [Cells/mL];ZHAW25-CW1201 - Cellcount [Cells/mL];25
+Cellcount [Cells/mL];ZHAW25-CW1202 - Cellcount [Cells/mL];22
+Cellcount [Cells/mL];ZHAW25-CW1904 - Cellcount [Cells/mL];18
+Cellcount [Cells/mL];ZHAW2025-CW0801 - Cellcount [Cells/mL];13
+Cellcount [Cells/mL];ZHAW2025-CW0803 - Cellcount [Cells/mL];13
+Cellcount [Cells/mL];ZHAW25-CW1401 - Cellcount [Cells/mL];13
+Cellcount [Cells/mL];ZHAW25-CW1402 - Cellcount [Cells/mL];13
+Cellcount [Cells/mL];ZHAW2025-CW0901 - Cellcount [Cells/mL];11
+Cellcount [Cells/mL];ZHAW2025-CW0903 - Cellcount [Cells/mL];11
+Cellcount [Cells/mL];ZHAW2025-CW1002 - Cellcount [Cells/mL];11
+Cellcount [Cells/mL];ZHAW2025-CW1003 - Cellcount [Cells/mL];11
+Cellcount [Cells/mL];ZHAW2025-CW0902 - Cellcount [Cells/mL];10
+Cellcount [Cells/mL];ZHAW2025-CW0802 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW2025-CW2801 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW2025-CW2802 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW2025-CW3801 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW2025-CW3802 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW25-CW1501 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW25-CW1502 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW25-CW1901 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW25-CW1902 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW25-CW1903 - Cellcount [Cells/mL];8
+Cellcount [Cells/mL];ZHAW2025-CW1001 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW2025-CW2501 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW2025-CW2502 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW2025-CW2901 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW2025-CW2902 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW25-CW1301 - Cellcount [Cells/mL];7
+Cellcount [Cells/mL];ZHAW25-CW1805 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1806 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1807 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1808 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1905 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1906 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW25-CW1907 - Cellcount [Cells/mL];5
+Cellcount [Cells/mL];ZHAW2025-CW2611 - Cellcount [Cells/mL];4
+Cellcount [Cells/mL];ZHAW2025-CW2613 - Cellcount [Cells/mL];4
+Cellcount [Cells/mL];ZHAW2025-CW2614 - Cellcount [Cells/mL];4
+Cellcount [Cells/mL];ZHAW2025-CW2612 - Cellcount [Cells/mL];3
+Cellcount [cells/mL];ZHAW2025-CW3003 - Cellcount [cells/mL];16
+Cellcount [cells/mL];ZHAW2025-CW3204 - Cellcount [cells/mL];12
+Cellcount [cells/mL];ZHAW2025-CW3404 - Cellcount [cells/mL];12
+Cellcount [cells/mL];ZHAW2025-CW3401 - Cellcount [cells/mL];7
+Cellcount [cells/mL];ZHAW2025-CW3402 - Cellcount [cells/mL];7
+Cellcount [cells/mL];ZHAW2025-CW3403 - Cellcount [cells/mL];7
+Comments;ZHAW25-CW1201 - Comments;25
+Comments;ZHAW25-CW1202 - Comments;22
+Comments;ZHAW25-CW1904 - Comments;18
+Comments;ZHAW2025-CW3003 - Comments;16
+Comments;ZHAW25-CW1401 - Comments;13
+Comments;ZHAW25-CW1402 - Comments;13
+Comments;ZHAW2025-CW3404 - Comments;12
+Comments;ZHAW2025-CW3204 - Comments;9
+Comments;ZHAW2025-CW2601 - Comments;8
+Comments;ZHAW2025-CW2602 - Comments;8
+Comments;ZHAW25-CW1501 - Comments;8
+Comments;ZHAW25-CW1502 - Comments;8
+Comments;ZHAW25-CW1901 - Comments;8
+Comments;ZHAW25-CW1902 - Comments;8
+Comments;ZHAW25-CW1903 - Comments;8
+Comments;ZHAW2025-CW3401 - Comments;7
+Comments;ZHAW2025-CW3402 - Comments;7
+Comments;ZHAW2025-CW3403 - Comments;7
+Comments;ZHAW25-CW1301 - Comments;7
+Comments;ZHAW25-CW1805 - Comments;5
+Comments;ZHAW25-CW1806 - Comments;5
+Comments;ZHAW25-CW1807 - Comments;5
+Comments;ZHAW25-CW1808 - Comments;5
+Comments;ZHAW25-CW1905 - Comments;5
+Comments;ZHAW25-CW1906 - Comments;5
+Comments;ZHAW25-CW1907 - Comments;5
+Comments;ZHAW2025-CW2611 - Comments;4
+Comments;ZHAW2025-CW2613 - Comments;4
+Comments;ZHAW2025-CW2614 - Comments;4
+Comments;ZHAW2025-CW2612 - Comments;3
+Condition 1;ZHAW25-CW1202 - Condition 1;22
+Condition 1;ZHAW25-CW1904 - Condition 1;18
+Condition 1;ZHAW2025-CW3003 - Condition 1;16
+Condition 1;ZHAW25-CW1402 - Condition 1;13
+Condition 1;ZHAW2025-CW3204 - Condition 1;12
+Condition 1;ZHAW2025-CW3404 - Condition 1;12
+Condition 1;ZHAW2025-CW2602 - Condition 1;8
+Condition 1;ZHAW25-CW1502 - Condition 1;8
+Condition 1;ZHAW2025-CW3403 - Condition 1;7
+Condition 1;ZHAW25-CW1807 - Condition 1;5
+Condition 1;ZHAW25-CW1808 - Condition 1;5
+Condition 1;ZHAW25-CW1907 - Condition 1;5
+Condition 1;ZHAW2025-CW2613 - Condition 1;4
+Condition 1;ZHAW2025-CW2614 - Condition 1;4
+Condition 2;ZHAW25-CW1202 - Condition 2;22
+Condition 2;ZHAW25-CW1904 - Condition 2;18
+Condition 2;ZHAW2025-CW3003 - Condition 2;16
+Condition 2;ZHAW25-CW1402 - Condition 2;13
+Condition 2;ZHAW2025-CW3404 - Condition 2;12
+Condition 2;ZHAW2025-CW3204 - Condition 2;11
+Condition 2;ZHAW2025-CW2602 - Condition 2;8
+Condition 2;ZHAW25-CW1502 - Condition 2;8
+Condition 2;ZHAW2025-CW3403 - Condition 2;7
+Condition 2;ZHAW25-CW1807 - Condition 2;5
+Condition 2;ZHAW25-CW1808 - Condition 2;5
+Condition 2;ZHAW25-CW1907 - Condition 2;5
+Condition 2;ZHAW2025-CW2613 - Condition 2;4
+Condition 2;ZHAW2025-CW2614 - Condition 2;4
+Contifeed flow rate [mL/h];ZHAW2025-CW0901 - Contifeed flow rate [mL/h];9922
+Contifeed flow rate [mL/h];ZHAW2025-CW0903 - Contifeed flow rate [mL/h];9922
+DO [%];ZHAW25-CW1806 - DO [%];24889
+DO [%];ZHAW25-CW1807 - DO [%];24889
+DO [%];ZHAW25-CW1808 - DO [%];24889
+DO [%];ZHAW25-CW1805 - DO [%];24451
+DO [%];ZHAW25-CW1202 - DO [%];20103
+DO [%];ZHAW25-CW1201 - DO [%];14068
+DO [%];ZHAW2025-CW3003 - DO [%];13015
+DO [%];ZHAW25-CW1904 - DO [%];12992
+DO [%];ZHAW25-CW1402 - DO [%];9982
+DO [%];ZHAW25-CW1401 - DO [%];9981
+DO [%];ZHAW2025-CW0901 - DO [%];9921
+DO [%];ZHAW2025-CW0903 - DO [%];9921
+DO [%];ZHAW2025-CW0902 - DO [%];9907
+DO [%];ZHAW2025-CW3204 - DO [%];9886
+DO [%];ZHAW2025-CW0801 - DO [%];9726
+DO [%];ZHAW2025-CW0803 - DO [%];9726
+DO [%];ZHAW2025-CW1002 - DO [%];8091
+DO [%];ZHAW2025-CW1003 - DO [%];8091
+DO [%];ZHAW25-CW1301 - DO [%];5239
+DO [%];ZHAW25-CW1501 - DO [%];4591
+DO [%];ZHAW25-CW1502 - DO [%];4591
+DO [%];ZHAW2025-CW0802 - DO [%];4500
+DO [%];ZHAW2025-CW2601 - DO [%];4403
+DO [%];ZHAW2025-CW2602 - DO [%];4403
+DO [%];ZHAW25-CW1901 - DO [%];4342
+DO [%];ZHAW25-CW1903 - DO [%];4341
+DO [%];ZHAW25-CW1902 - DO [%];4339
+DO [%];ZHAW2025-CW2611 - DO [%];4290
+DO [%];ZHAW2025-CW2612 - DO [%];4290
+DO [%];ZHAW2025-CW2613 - DO [%];4290
+DO [%];ZHAW2025-CW2614 - DO [%];4290
+DO [%];ZHAW25-CW1907 - DO [%];4251
+DO [%];ZHAW25-CW1905 - DO [%];4250
+DO [%];ZHAW25-CW1906 - DO [%];4250
+DO [%];ZHAW2025-CW3402 - DO [%];4242
+DO [%];ZHAW2025-CW3403 - DO [%];4241
+DO [%];ZHAW2025-CW3404 - DO [%];4241
+DO [%];ZHAW2025-CW3401 - DO [%];4240
+DO [%];ZHAW2025-CW1001 - DO [%];4169
+DO [%];ZHAW2025-CW3001 - DO [%];2846
+DO [%];ZHAW2025-CW3002 - DO [%];2846
+Date Local Time;ZHAW2025-CW3801 - Date Local Time;4427
+Date Local Time;ZHAW2025-CW3802 - Date Local Time;4426
+Date Local Time;ZHAW2025-CW2801 - Date Local Time;4342
+Date Local Time;ZHAW2025-CW2802 - Date Local Time;4342
+Date Local Time;ZHAW2025-CW2901 - Date Local Time;4281
+Date Local Time;ZHAW2025-CW2902 - Date Local Time;4281
+Date Local Time;ZHAW2025-CW2502 - Date Local Time;4245
+Date Local Time;ZHAW2025-CW2501 - Date Local Time;4232
+Date/time;ZHAW25-CW1201 - Date/time;25
+Date/time;ZHAW25-CW1202 - Date/time;22
+Date/time;ZHAW25-CW1904 - Date/time;18
+Date/time;ZHAW2025-CW3003 - Date/time;16
+Date/time;ZHAW25-CW1401 - Date/time;13
+Date/time;ZHAW25-CW1402 - Date/time;13
+Date/time;ZHAW2025-CW3404 - Date/time;12
+Date/time;ZHAW2025-CW0901 - Date/time;11
+Date/time;ZHAW2025-CW0903 - Date/time;11
+Date/time;ZHAW2025-CW1002 - Date/time;11
+Date/time;ZHAW2025-CW1003 - Date/time;11
+Date/time;ZHAW2025-CW0902 - Date/time;10
+Date/time;ZHAW2025-CW2601 - Date/time;8
+Date/time;ZHAW2025-CW2602 - Date/time;8
+Date/time;ZHAW2025-CW2801 - Date/time;8
+Date/time;ZHAW2025-CW2802 - Date/time;8
+Date/time;ZHAW2025-CW3801 - Date/time;8
+Date/time;ZHAW2025-CW3802 - Date/time;8
+Date/time;ZHAW25-CW1501 - Date/time;8
+Date/time;ZHAW25-CW1502 - Date/time;8
+Date/time;ZHAW25-CW1901 - Date/time;8
+Date/time;ZHAW25-CW1902 - Date/time;8
+Date/time;ZHAW25-CW1903 - Date/time;8
+Date/time;ZHAW2025-CW1001 - Date/time;7
+Date/time;ZHAW2025-CW2501 - Date/time;7
+Date/time;ZHAW2025-CW2502 - Date/time;7
+Date/time;ZHAW2025-CW2901 - Date/time;7
+Date/time;ZHAW2025-CW2902 - Date/time;7
+Date/time;ZHAW2025-CW3401 - Date/time;7
+Date/time;ZHAW2025-CW3402 - Date/time;7
+Date/time;ZHAW2025-CW3403 - Date/time;7
+Date/time;ZHAW25-CW1301 - Date/time;7
+Date/time;ZHAW25-CW1805 - Date/time;5
+Date/time;ZHAW25-CW1806 - Date/time;5
+Date/time;ZHAW25-CW1807 - Date/time;5
+Date/time;ZHAW25-CW1808 - Date/time;5
+Date/time;ZHAW25-CW1905 - Date/time;5
+Date/time;ZHAW25-CW1906 - Date/time;5
+Date/time;ZHAW25-CW1907 - Date/time;5
+Date/time;ZHAW2025-CW2611 - Date/time;4
+Date/time;ZHAW2025-CW2613 - Date/time;4
+Date/time;ZHAW2025-CW2614 - Date/time;4
+Date/time;ZHAW2025-CW2612 - Date/time;3
+Dilution CC;ZHAW25-CW1201 - Dilution CC;25
+Dilution CC;ZHAW25-CW1202 - Dilution CC;22
+Dilution CC;ZHAW25-CW1904 - Dilution CC;18
+Dilution CC;ZHAW2025-CW3003 - Dilution CC;16
+Dilution CC;ZHAW2025-CW0801 - Dilution CC;13
+Dilution CC;ZHAW2025-CW0803 - Dilution CC;13
+Dilution CC;ZHAW25-CW1401 - Dilution CC;13
+Dilution CC;ZHAW25-CW1402 - Dilution CC;13
+Dilution CC;ZHAW2025-CW3204 - Dilution CC;12
+Dilution CC;ZHAW2025-CW3404 - Dilution CC;12
+Dilution CC;ZHAW2025-CW0901 - Dilution CC;11
+Dilution CC;ZHAW2025-CW0903 - Dilution CC;11
+Dilution CC;ZHAW2025-CW1002 - Dilution CC;11
+Dilution CC;ZHAW2025-CW1003 - Dilution CC;11
+Dilution CC;ZHAW2025-CW0902 - Dilution CC;10
+Dilution CC;ZHAW2025-CW0802 - Dilution CC;8
+Dilution CC;ZHAW2025-CW2601 - Dilution CC;8
+Dilution CC;ZHAW2025-CW2602 - Dilution CC;8
+Dilution CC;ZHAW2025-CW2801 - Dilution CC;8
+Dilution CC;ZHAW2025-CW2802 - Dilution CC;8
+Dilution CC;ZHAW2025-CW3801 - Dilution CC;8
+Dilution CC;ZHAW2025-CW3802 - Dilution CC;8
+Dilution CC;ZHAW25-CW1501 - Dilution CC;8
+Dilution CC;ZHAW25-CW1502 - Dilution CC;8
+Dilution CC;ZHAW25-CW1901 - Dilution CC;8
+Dilution CC;ZHAW25-CW1902 - Dilution CC;8
+Dilution CC;ZHAW25-CW1903 - Dilution CC;8
+Dilution CC;ZHAW2025-CW1001 - Dilution CC;7
+Dilution CC;ZHAW2025-CW2501 - Dilution CC;7
+Dilution CC;ZHAW2025-CW2502 - Dilution CC;7
+Dilution CC;ZHAW2025-CW2901 - Dilution CC;7
+Dilution CC;ZHAW2025-CW2902 - Dilution CC;7
+Dilution CC;ZHAW2025-CW3401 - Dilution CC;7
+Dilution CC;ZHAW2025-CW3402 - Dilution CC;7
+Dilution CC;ZHAW2025-CW3403 - Dilution CC;7
+Dilution CC;ZHAW25-CW1301 - Dilution CC;7
+Dilution CC;ZHAW25-CW1805 - Dilution CC;5
+Dilution CC;ZHAW25-CW1806 - Dilution CC;5
+Dilution CC;ZHAW25-CW1807 - Dilution CC;5
+Dilution CC;ZHAW25-CW1808 - Dilution CC;5
+Dilution CC;ZHAW25-CW1905 - Dilution CC;5
+Dilution CC;ZHAW25-CW1906 - Dilution CC;5
+Dilution CC;ZHAW25-CW1907 - Dilution CC;5
+Dilution CC;ZHAW2025-CW2611 - Dilution CC;4
+Dilution CC;ZHAW2025-CW2613 - Dilution CC;4
+Dilution CC;ZHAW2025-CW2614 - Dilution CC;4
+Dilution CC;ZHAW2025-CW2612 - Dilution CC;3
+F1 Median A;ZHAW2025-CW3204 - F1 Median A;9
+Feed pump [%];ZHAW2025-CW3801 - Feed pump [%];4427
+Feed pump [%];ZHAW2025-CW3802 - Feed pump [%];4426
+Feed pump [%];ZHAW2025-CW2801 - Feed pump [%];4342
+Feed pump [%];ZHAW2025-CW2802 - Feed pump [%];4342
+Feed pump [%];ZHAW2025-CW2901 - Feed pump [%];4281
+Feed pump [%];ZHAW2025-CW2902 - Feed pump [%];4281
+Feed pump [%];ZHAW2025-CW2502 - Feed pump [%];4245
+Feed pump [%];ZHAW2025-CW2501 - Feed pump [%];4232
+Feed vol. pumped [-];ZHAW2025-CW3801 - Feed vol. pumped [-];4427
+Feed vol. pumped [-];ZHAW2025-CW3802 - Feed vol. pumped [-];4426
+Feed vol. pumped [-];ZHAW2025-CW2801 - Feed vol. pumped [-];4342
+Feed vol. pumped [-];ZHAW2025-CW2802 - Feed vol. pumped [-];4342
+Feed vol. pumped [-];ZHAW2025-CW2901 - Feed vol. pumped [-];4281
+Feed vol. pumped [-];ZHAW2025-CW2902 - Feed vol. pumped [-];4281
+Feed vol. pumped [-];ZHAW2025-CW2502 - Feed vol. pumped [-];4245
+Feed vol. pumped [-];ZHAW2025-CW2501 - Feed vol. pumped [-];4232
+Feed#1 flow rate [mL/h];ZHAW25-CW1805 - Feed#1 flow rate [mL/h];24889
+Feed#1 flow rate [mL/h];ZHAW25-CW1806 - Feed#1 flow rate [mL/h];24889
+Feed#1 flow rate [mL/h];ZHAW25-CW1807 - Feed#1 flow rate [mL/h];24889
+Feed#1 flow rate [mL/h];ZHAW25-CW1808 - Feed#1 flow rate [mL/h];24889
+Feed#1 flow rate [mL/h];ZHAW25-CW1202 - Feed#1 flow rate [mL/h];20105
+Feed#1 flow rate [mL/h];ZHAW25-CW1201 - Feed#1 flow rate [mL/h];14128
+Feed#1 flow rate [mL/h];ZHAW25-CW1904 - Feed#1 flow rate [mL/h];13036
+Feed#1 flow rate [mL/h];ZHAW2025-CW3001 - Feed#1 flow rate [mL/h];13017
+Feed#1 flow rate [mL/h];ZHAW2025-CW3002 - Feed#1 flow rate [mL/h];13017
+Feed#1 flow rate [mL/h];ZHAW2025-CW3003 - Feed#1 flow rate [mL/h];13017
+Feed#1 flow rate [mL/h];ZHAW25-CW1401 - Feed#1 flow rate [mL/h];9986
+Feed#1 flow rate [mL/h];ZHAW25-CW1402 - Feed#1 flow rate [mL/h];9985
+Feed#1 flow rate [mL/h];ZHAW2025-CW0901 - Feed#1 flow rate [mL/h];9922
+Feed#1 flow rate [mL/h];ZHAW2025-CW0902 - Feed#1 flow rate [mL/h];9922
+Feed#1 flow rate [mL/h];ZHAW2025-CW0903 - Feed#1 flow rate [mL/h];9922
+Feed#1 flow rate [mL/h];ZHAW2025-CW3204 - Feed#1 flow rate [mL/h];9912
+Feed#1 flow rate [mL/h];ZHAW2025-CW0801 - Feed#1 flow rate [mL/h];9842
+Feed#1 flow rate [mL/h];ZHAW2025-CW0803 - Feed#1 flow rate [mL/h];9842
+Feed#1 flow rate [mL/h];ZHAW2025-CW1001 - Feed#1 flow rate [mL/h];8125
+Feed#1 flow rate [mL/h];ZHAW2025-CW1002 - Feed#1 flow rate [mL/h];8099
+Feed#1 flow rate [mL/h];ZHAW2025-CW1003 - Feed#1 flow rate [mL/h];8099
+Feed#1 flow rate [mL/h];ZHAW25-CW1301 - Feed#1 flow rate [mL/h];5251
+Feed#1 flow rate [mL/h];ZHAW25-CW1501 - Feed#1 flow rate [mL/h];4593
+Feed#1 flow rate [mL/h];ZHAW25-CW1502 - Feed#1 flow rate [mL/h];4593
+Feed#1 flow rate [mL/h];ZHAW2025-CW0802 - Feed#1 flow rate [mL/h];4500
+Feed#1 flow rate [mL/h];ZHAW2025-CW2601 - Feed#1 flow rate [mL/h];4444
+Feed#1 flow rate [mL/h];ZHAW2025-CW2602 - Feed#1 flow rate [mL/h];4444
+Feed#1 flow rate [mL/h];ZHAW25-CW1901 - Feed#1 flow rate [mL/h];4375
+Feed#1 flow rate [mL/h];ZHAW25-CW1902 - Feed#1 flow rate [mL/h];4374
+Feed#1 flow rate [mL/h];ZHAW25-CW1903 - Feed#1 flow rate [mL/h];4374
+Feed#1 flow rate [mL/h];ZHAW2025-CW2611 - Feed#1 flow rate [mL/h];4291
+Feed#1 flow rate [mL/h];ZHAW2025-CW2612 - Feed#1 flow rate [mL/h];4291
+Feed#1 flow rate [mL/h];ZHAW2025-CW2613 - Feed#1 flow rate [mL/h];4291
+Feed#1 flow rate [mL/h];ZHAW2025-CW2614 - Feed#1 flow rate [mL/h];4291
+Feed#1 flow rate [mL/h];ZHAW25-CW1905 - Feed#1 flow rate [mL/h];4285
+Feed#1 flow rate [mL/h];ZHAW25-CW1907 - Feed#1 flow rate [mL/h];4285
+Feed#1 flow rate [mL/h];ZHAW25-CW1906 - Feed#1 flow rate [mL/h];4251
+Feed#1 flow rate [mL/h];ZHAW2025-CW3401 - Feed#1 flow rate [mL/h];4244
+Feed#1 flow rate [mL/h];ZHAW2025-CW3402 - Feed#1 flow rate [mL/h];4244
+Feed#1 flow rate [mL/h];ZHAW2025-CW3403 - Feed#1 flow rate [mL/h];4243
+Feed#1 flow rate [mL/h];ZHAW2025-CW3404 - Feed#1 flow rate [mL/h];4243
+Feed#1 volume pumped [mL];ZHAW25-CW1805 - Feed#1 volume pumped [mL];24889
+Feed#1 volume pumped [mL];ZHAW25-CW1806 - Feed#1 volume pumped [mL];24889
+Feed#1 volume pumped [mL];ZHAW25-CW1807 - Feed#1 volume pumped [mL];24889
+Feed#1 volume pumped [mL];ZHAW25-CW1808 - Feed#1 volume pumped [mL];24889
+Feed#1 volume pumped [mL];ZHAW25-CW1202 - Feed#1 volume pumped [mL];20104
+Feed#1 volume pumped [mL];ZHAW25-CW1201 - Feed#1 volume pumped [mL];14128
+Feed#1 volume pumped [mL];ZHAW2025-CW3003 - Feed#1 volume pumped [mL];13017
+Feed#1 volume pumped [mL];ZHAW25-CW1904 - Feed#1 volume pumped [mL];13002
+Feed#1 volume pumped [mL];ZHAW25-CW1401 - Feed#1 volume pumped [mL];9986
+Feed#1 volume pumped [mL];ZHAW25-CW1402 - Feed#1 volume pumped [mL];9985
+Feed#1 volume pumped [mL];ZHAW2025-CW0901 - Feed#1 volume pumped [mL];9922
+Feed#1 volume pumped [mL];ZHAW2025-CW0902 - Feed#1 volume pumped [mL];9922
+Feed#1 volume pumped [mL];ZHAW2025-CW0903 - Feed#1 volume pumped [mL];9922
+Feed#1 volume pumped [mL];ZHAW2025-CW3204 - Feed#1 volume pumped [mL];9912
+Feed#1 volume pumped [mL];ZHAW2025-CW0801 - Feed#1 volume pumped [mL];9841
+Feed#1 volume pumped [mL];ZHAW2025-CW0803 - Feed#1 volume pumped [mL];9841
+Feed#1 volume pumped [mL];ZHAW2025-CW1002 - Feed#1 volume pumped [mL];8099
+Feed#1 volume pumped [mL];ZHAW2025-CW1003 - Feed#1 volume pumped [mL];8099
+Feed#1 volume pumped [mL];ZHAW25-CW1301 - Feed#1 volume pumped [mL];5251
+Feed#1 volume pumped [mL];ZHAW25-CW1501 - Feed#1 volume pumped [mL];4593
+Feed#1 volume pumped [mL];ZHAW25-CW1502 - Feed#1 volume pumped [mL];4593
+Feed#1 volume pumped [mL];ZHAW2025-CW0802 - Feed#1 volume pumped [mL];4500
+Feed#1 volume pumped [mL];ZHAW2025-CW2602 - Feed#1 volume pumped [mL];4444
+Feed#1 volume pumped [mL];ZHAW2025-CW2601 - Feed#1 volume pumped [mL];4443
+Feed#1 volume pumped [mL];ZHAW25-CW1901 - Feed#1 volume pumped [mL];4375
+Feed#1 volume pumped [mL];ZHAW25-CW1902 - Feed#1 volume pumped [mL];4374
+Feed#1 volume pumped [mL];ZHAW25-CW1903 - Feed#1 volume pumped [mL];4374
+Feed#1 volume pumped [mL];ZHAW2025-CW2611 - Feed#1 volume pumped [mL];4290
+Feed#1 volume pumped [mL];ZHAW2025-CW2612 - Feed#1 volume pumped [mL];4290
+Feed#1 volume pumped [mL];ZHAW2025-CW2613 - Feed#1 volume pumped [mL];4290
+Feed#1 volume pumped [mL];ZHAW2025-CW2614 - Feed#1 volume pumped [mL];4290
+Feed#1 volume pumped [mL];ZHAW25-CW1906 - Feed#1 volume pumped [mL];4251
+Feed#1 volume pumped [mL];ZHAW25-CW1907 - Feed#1 volume pumped [mL];4251
+Feed#1 volume pumped [mL];ZHAW25-CW1905 - Feed#1 volume pumped [mL];4250
+Feed#1 volume pumped [mL];ZHAW2025-CW3401 - Feed#1 volume pumped [mL];4244
+Feed#1 volume pumped [mL];ZHAW2025-CW3402 - Feed#1 volume pumped [mL];4244
+Feed#1 volume pumped [mL];ZHAW2025-CW3403 - Feed#1 volume pumped [mL];4243
+Feed#1 volume pumped [mL];ZHAW2025-CW3404 - Feed#1 volume pumped [mL];4243
+Feed#1 volume pumped [mL];ZHAW2025-CW1001 - Feed#1 volume pumped [mL];4169
+Feed#1 volume pumped [mL];ZHAW2025-CW3001 - Feed#1 volume pumped [mL];2848
+Feed#1 volume pumped [mL];ZHAW2025-CW3002 - Feed#1 volume pumped [mL];2848
+Feed#1 volume since reset;ZHAW25-CW1401 - Feed#1 volume since reset;8241
+Feed#1 volume since reset;ZHAW25-CW1402 - Feed#1 volume since reset;8241
+Feed#1 volume since reset;ZHAW25-CW1501 - Feed#1 volume since reset;2849
+Feed#1 volume since reset;ZHAW25-CW1502 - Feed#1 volume since reset;2849
+Feed#2 flow rate [mL/h];ZHAW25-CW1202 - Feed#2 flow rate [mL/h];20105
+Feed#2 flow rate [mL/h];ZHAW25-CW1904 - Feed#2 flow rate [mL/h];13036
+Feed#2 flow rate [mL/h];ZHAW2025-CW3001 - Feed#2 flow rate [mL/h];13017
+Feed#2 flow rate [mL/h];ZHAW2025-CW3002 - Feed#2 flow rate [mL/h];13017
+Feed#2 flow rate [mL/h];ZHAW2025-CW3003 - Feed#2 flow rate [mL/h];13017
+Feed#2 flow rate [mL/h];ZHAW25-CW1401 - Feed#2 flow rate [mL/h];9986
+Feed#2 flow rate [mL/h];ZHAW25-CW1402 - Feed#2 flow rate [mL/h];9985
+Feed#2 flow rate [mL/h];ZHAW2025-CW0901 - Feed#2 flow rate [mL/h];9922
+Feed#2 flow rate [mL/h];ZHAW2025-CW0902 - Feed#2 flow rate [mL/h];9922
+Feed#2 flow rate [mL/h];ZHAW2025-CW0903 - Feed#2 flow rate [mL/h];9922
+Feed#2 flow rate [mL/h];ZHAW2025-CW3204 - Feed#2 flow rate [mL/h];9912
+Feed#2 flow rate [mL/h];ZHAW2025-CW0801 - Feed#2 flow rate [mL/h];9842
+Feed#2 flow rate [mL/h];ZHAW2025-CW0803 - Feed#2 flow rate [mL/h];9842
+Feed#2 flow rate [mL/h];ZHAW25-CW1501 - Feed#2 flow rate [mL/h];4593
+Feed#2 flow rate [mL/h];ZHAW25-CW1502 - Feed#2 flow rate [mL/h];4593
+Feed#2 flow rate [mL/h];ZHAW2025-CW0802 - Feed#2 flow rate [mL/h];4500
+Feed#2 flow rate [mL/h];ZHAW2025-CW2601 - Feed#2 flow rate [mL/h];4444
+Feed#2 flow rate [mL/h];ZHAW2025-CW2602 - Feed#2 flow rate [mL/h];4444
+Feed#2 flow rate [mL/h];ZHAW25-CW1901 - Feed#2 flow rate [mL/h];4375
+Feed#2 flow rate [mL/h];ZHAW25-CW1902 - Feed#2 flow rate [mL/h];4374
+Feed#2 flow rate [mL/h];ZHAW25-CW1903 - Feed#2 flow rate [mL/h];4374
+Feed#2 flow rate [mL/h];ZHAW2025-CW2611 - Feed#2 flow rate [mL/h];4291
+Feed#2 flow rate [mL/h];ZHAW2025-CW2612 - Feed#2 flow rate [mL/h];4291
+Feed#2 flow rate [mL/h];ZHAW2025-CW2613 - Feed#2 flow rate [mL/h];4291
+Feed#2 flow rate [mL/h];ZHAW2025-CW2614 - Feed#2 flow rate [mL/h];4291
+Feed#2 flow rate [mL/h];ZHAW25-CW1905 - Feed#2 flow rate [mL/h];4285
+Feed#2 flow rate [mL/h];ZHAW25-CW1907 - Feed#2 flow rate [mL/h];4285
+Feed#2 flow rate [mL/h];ZHAW25-CW1906 - Feed#2 flow rate [mL/h];4251
+Feed#2 flow rate [mL/h];ZHAW2025-CW3401 - Feed#2 flow rate [mL/h];4244
+Feed#2 flow rate [mL/h];ZHAW2025-CW3402 - Feed#2 flow rate [mL/h];4244
+Feed#2 flow rate [mL/h];ZHAW2025-CW3403 - Feed#2 flow rate [mL/h];4243
+Feed#2 flow rate [mL/h];ZHAW2025-CW3404 - Feed#2 flow rate [mL/h];4243
+Feed#2 volume pumped [mL];ZHAW25-CW1202 - Feed#2 volume pumped [mL];20104
+Feed#2 volume pumped [mL];ZHAW2025-CW3003 - Feed#2 volume pumped [mL];13017
+Feed#2 volume pumped [mL];ZHAW25-CW1904 - Feed#2 volume pumped [mL];13002
+Feed#2 volume pumped [mL];ZHAW25-CW1401 - Feed#2 volume pumped [mL];9986
+Feed#2 volume pumped [mL];ZHAW25-CW1402 - Feed#2 volume pumped [mL];9985
+Feed#2 volume pumped [mL];ZHAW2025-CW0901 - Feed#2 volume pumped [mL];9922
+Feed#2 volume pumped [mL];ZHAW2025-CW0902 - Feed#2 volume pumped [mL];9922
+Feed#2 volume pumped [mL];ZHAW2025-CW0903 - Feed#2 volume pumped [mL];9922
+Feed#2 volume pumped [mL];ZHAW2025-CW3204 - Feed#2 volume pumped [mL];9912
+Feed#2 volume pumped [mL];ZHAW2025-CW0801 - Feed#2 volume pumped [mL];9841
+Feed#2 volume pumped [mL];ZHAW2025-CW0803 - Feed#2 volume pumped [mL];9841
+Feed#2 volume pumped [mL];ZHAW25-CW1501 - Feed#2 volume pumped [mL];4593
+Feed#2 volume pumped [mL];ZHAW25-CW1502 - Feed#2 volume pumped [mL];4593
+Feed#2 volume pumped [mL];ZHAW2025-CW0802 - Feed#2 volume pumped [mL];4500
+Feed#2 volume pumped [mL];ZHAW2025-CW2602 - Feed#2 volume pumped [mL];4444
+Feed#2 volume pumped [mL];ZHAW2025-CW2601 - Feed#2 volume pumped [mL];4443
+Feed#2 volume pumped [mL];ZHAW25-CW1901 - Feed#2 volume pumped [mL];4375
+Feed#2 volume pumped [mL];ZHAW25-CW1902 - Feed#2 volume pumped [mL];4374
+Feed#2 volume pumped [mL];ZHAW25-CW1903 - Feed#2 volume pumped [mL];4374
+Feed#2 volume pumped [mL];ZHAW2025-CW2611 - Feed#2 volume pumped [mL];4290
+Feed#2 volume pumped [mL];ZHAW2025-CW2612 - Feed#2 volume pumped [mL];4290
+Feed#2 volume pumped [mL];ZHAW2025-CW2613 - Feed#2 volume pumped [mL];4290
+Feed#2 volume pumped [mL];ZHAW2025-CW2614 - Feed#2 volume pumped [mL];4290
+Feed#2 volume pumped [mL];ZHAW25-CW1906 - Feed#2 volume pumped [mL];4251
+Feed#2 volume pumped [mL];ZHAW25-CW1907 - Feed#2 volume pumped [mL];4251
+Feed#2 volume pumped [mL];ZHAW25-CW1905 - Feed#2 volume pumped [mL];4250
+Feed#2 volume pumped [mL];ZHAW2025-CW3401 - Feed#2 volume pumped [mL];4244
+Feed#2 volume pumped [mL];ZHAW2025-CW3402 - Feed#2 volume pumped [mL];4244
+Feed#2 volume pumped [mL];ZHAW2025-CW3403 - Feed#2 volume pumped [mL];4243
+Feed#2 volume pumped [mL];ZHAW2025-CW3404 - Feed#2 volume pumped [mL];4243
+Feed#2 volume pumped [mL];ZHAW2025-CW3001 - Feed#2 volume pumped [mL];2848
+Feed#2 volume pumped [mL];ZHAW2025-CW3002 - Feed#2 volume pumped [mL];2848
+Foam [-];ZHAW2025-CW3801 - Foam [-];4427
+Foam [-];ZHAW2025-CW3802 - Foam [-];4426
+Foam [-];ZHAW2025-CW2801 - Foam [-];4342
+Foam [-];ZHAW2025-CW2802 - Foam [-];4342
+Foam [-];ZHAW2025-CW2901 - Foam [-];4281
+Foam [-];ZHAW2025-CW2902 - Foam [-];4281
+Foam [-];ZHAW2025-CW2502 - Foam [-];4245
+Foam [-];ZHAW2025-CW2501 - Foam [-];4232
+Foam sensor;ZHAW2025-CW3003 - Foam sensor;13015
+Foam sensor;ZHAW25-CW1904 - Foam sensor;12992
+Foam sensor;ZHAW2025-CW0801 - Foam sensor;9749
+Foam sensor;ZHAW2025-CW0803 - Foam sensor;9749
+Foam sensor;ZHAW2025-CW1002 - Foam sensor;8091
+Foam sensor;ZHAW2025-CW1003 - Foam sensor;8091
+Foam sensor;ZHAW2025-CW0802 - Foam sensor;4500
+Foam sensor;ZHAW2025-CW2602 - Foam sensor;4433
+Foam sensor;ZHAW2025-CW2601 - Foam sensor;4432
+Foam sensor;ZHAW25-CW1901 - Foam sensor;4342
+Foam sensor;ZHAW25-CW1903 - Foam sensor;4341
+Foam sensor;ZHAW25-CW1902 - Foam sensor;4340
+Foam sensor;ZHAW2025-CW2611 - Foam sensor;4290
+Foam sensor;ZHAW2025-CW2612 - Foam sensor;4290
+Foam sensor;ZHAW2025-CW2613 - Foam sensor;4290
+Foam sensor;ZHAW2025-CW2614 - Foam sensor;4290
+Foam sensor;ZHAW25-CW1907 - Foam sensor;4251
+Foam sensor;ZHAW25-CW1905 - Foam sensor;4250
+Foam sensor;ZHAW25-CW1906 - Foam sensor;4250
+Foam sensor;ZHAW2025-CW1001 - Foam sensor;4169
+Foam sensor;ZHAW2025-CW3002 - Foam sensor;2847
+Foam sensor;ZHAW2025-CW3001 - Foam sensor;2846
+GasMix;ZHAW2025-CW3801 - GasMix;4427
+GasMix;ZHAW2025-CW3802 - GasMix;4426
+GasMix;ZHAW2025-CW2801 - GasMix;4342
+GasMix;ZHAW2025-CW2802 - GasMix;4342
+GasMix;ZHAW2025-CW2901 - GasMix;4281
+GasMix;ZHAW2025-CW2902 - GasMix;4281
+GasMix;ZHAW2025-CW2502 - GasMix;4245
+GasMix;ZHAW2025-CW2501 - GasMix;4232
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW3801 - GenericGasAnalyser.ExitCO2 [%];4427
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW3802 - GenericGasAnalyser.ExitCO2 [%];4426
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2801 - GenericGasAnalyser.ExitCO2 [%];4342
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2802 - GenericGasAnalyser.ExitCO2 [%];4342
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2901 - GenericGasAnalyser.ExitCO2 [%];4281
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2902 - GenericGasAnalyser.ExitCO2 [%];4281
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2502 - GenericGasAnalyser.ExitCO2 [%];4245
+GenericGasAnalyser.ExitCO2 [%];ZHAW2025-CW2501 - GenericGasAnalyser.ExitCO2 [%];4232
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW3801 - GenericGasAnalyser.ExitO2 [%];4427
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW3802 - GenericGasAnalyser.ExitO2 [%];4426
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2801 - GenericGasAnalyser.ExitO2 [%];4342
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2802 - GenericGasAnalyser.ExitO2 [%];4342
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2901 - GenericGasAnalyser.ExitO2 [%];4281
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2902 - GenericGasAnalyser.ExitO2 [%];4281
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2502 - GenericGasAnalyser.ExitO2 [%];4245
+GenericGasAnalyser.ExitO2 [%];ZHAW2025-CW2501 - GenericGasAnalyser.ExitO2 [%];4232
+Glc feeded;ZHAW25-CW1201 - Glc feeded;25
+Glc feeded;ZHAW25-CW1202 - Glc feeded;22
+Glc feeded;ZHAW25-CW1904 - Glc feeded;18
+Glc feeded;ZHAW2025-CW3003 - Glc feeded;16
+Glc feeded;ZHAW25-CW1401 - Glc feeded;13
+Glc feeded;ZHAW25-CW1402 - Glc feeded;13
+Glc feeded;ZHAW2025-CW3404 - Glc feeded;12
+Glc feeded;ZHAW2025-CW2601 - Glc feeded;8
+Glc feeded;ZHAW2025-CW2602 - Glc feeded;8
+Glc feeded;ZHAW25-CW1501 - Glc feeded;8
+Glc feeded;ZHAW25-CW1502 - Glc feeded;8
+Glc feeded;ZHAW25-CW1901 - Glc feeded;8
+Glc feeded;ZHAW25-CW1902 - Glc feeded;8
+Glc feeded;ZHAW25-CW1903 - Glc feeded;8
+Glc feeded;ZHAW2025-CW3204 - Glc feeded;7
+Glc feeded;ZHAW2025-CW3401 - Glc feeded;7
+Glc feeded;ZHAW2025-CW3402 - Glc feeded;7
+Glc feeded;ZHAW2025-CW3403 - Glc feeded;7
+Glc feeded;ZHAW25-CW1301 - Glc feeded;7
+Glc feeded;ZHAW25-CW1805 - Glc feeded;5
+Glc feeded;ZHAW25-CW1806 - Glc feeded;5
+Glc feeded;ZHAW25-CW1807 - Glc feeded;5
+Glc feeded;ZHAW25-CW1808 - Glc feeded;5
+Glc feeded;ZHAW25-CW1905 - Glc feeded;5
+Glc feeded;ZHAW25-CW1906 - Glc feeded;5
+Glc feeded;ZHAW25-CW1907 - Glc feeded;5
+Glc feeded;ZHAW2025-CW2611 - Glc feeded;4
+Glc feeded;ZHAW2025-CW2613 - Glc feeded;4
+Glc feeded;ZHAW2025-CW2614 - Glc feeded;4
+Glc feeded;ZHAW2025-CW2612 - Glc feeded;3
+Glc uptake rate;ZHAW25-CW1201 - Glc uptake rate;25
+Glc uptake rate;ZHAW25-CW1202 - Glc uptake rate;22
+Glc uptake rate;ZHAW25-CW1904 - Glc uptake rate;18
+Glc uptake rate;ZHAW2025-CW3003 - Glc uptake rate;16
+Glc uptake rate;ZHAW2025-CW0801 - Glc uptake rate;13
+Glc uptake rate;ZHAW2025-CW0803 - Glc uptake rate;13
+Glc uptake rate;ZHAW25-CW1401 - Glc uptake rate;13
+Glc uptake rate;ZHAW25-CW1402 - Glc uptake rate;13
+Glc uptake rate;ZHAW2025-CW3204 - Glc uptake rate;12
+Glc uptake rate;ZHAW2025-CW3404 - Glc uptake rate;12
+Glc uptake rate;ZHAW2025-CW0901 - Glc uptake rate;11
+Glc uptake rate;ZHAW2025-CW0903 - Glc uptake rate;11
+Glc uptake rate;ZHAW2025-CW1002 - Glc uptake rate;11
+Glc uptake rate;ZHAW2025-CW1003 - Glc uptake rate;11
+Glc uptake rate;ZHAW2025-CW0902 - Glc uptake rate;10
+Glc uptake rate;ZHAW2025-CW0802 - Glc uptake rate;8
+Glc uptake rate;ZHAW2025-CW2601 - Glc uptake rate;8
+Glc uptake rate;ZHAW2025-CW2602 - Glc uptake rate;8
+Glc uptake rate;ZHAW25-CW1501 - Glc uptake rate;8
+Glc uptake rate;ZHAW25-CW1502 - Glc uptake rate;8
+Glc uptake rate;ZHAW25-CW1901 - Glc uptake rate;8
+Glc uptake rate;ZHAW25-CW1902 - Glc uptake rate;8
+Glc uptake rate;ZHAW25-CW1903 - Glc uptake rate;8
+Glc uptake rate;ZHAW2025-CW1001 - Glc uptake rate;7
+Glc uptake rate;ZHAW2025-CW3401 - Glc uptake rate;7
+Glc uptake rate;ZHAW2025-CW3402 - Glc uptake rate;7
+Glc uptake rate;ZHAW2025-CW3403 - Glc uptake rate;7
+Glc uptake rate;ZHAW25-CW1301 - Glc uptake rate;7
+Glc uptake rate;ZHAW25-CW1805 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1806 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1807 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1808 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1905 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1906 - Glc uptake rate;5
+Glc uptake rate;ZHAW25-CW1907 - Glc uptake rate;5
+Glc uptake rate;ZHAW2025-CW2611 - Glc uptake rate;4
+Glc uptake rate;ZHAW2025-CW2613 - Glc uptake rate;4
+Glc uptake rate;ZHAW2025-CW2614 - Glc uptake rate;4
+Glc uptake rate;ZHAW2025-CW2612 - Glc uptake rate;3
+Glc uptake rate.1;ZHAW25-CW1201 - Glc uptake rate.1;25
+Glc uptake rate.1;ZHAW25-CW1202 - Glc uptake rate.1;22
+Glc uptake rate.1;ZHAW25-CW1904 - Glc uptake rate.1;18
+Glc uptake rate.1;ZHAW2025-CW3003 - Glc uptake rate.1;16
+Glc uptake rate.1;ZHAW2025-CW0801 - Glc uptake rate.1;13
+Glc uptake rate.1;ZHAW2025-CW0803 - Glc uptake rate.1;13
+Glc uptake rate.1;ZHAW25-CW1401 - Glc uptake rate.1;13
+Glc uptake rate.1;ZHAW25-CW1402 - Glc uptake rate.1;13
+Glc uptake rate.1;ZHAW2025-CW3204 - Glc uptake rate.1;12
+Glc uptake rate.1;ZHAW2025-CW3404 - Glc uptake rate.1;12
+Glc uptake rate.1;ZHAW2025-CW0901 - Glc uptake rate.1;11
+Glc uptake rate.1;ZHAW2025-CW0903 - Glc uptake rate.1;11
+Glc uptake rate.1;ZHAW2025-CW1002 - Glc uptake rate.1;11
+Glc uptake rate.1;ZHAW2025-CW1003 - Glc uptake rate.1;11
+Glc uptake rate.1;ZHAW2025-CW0902 - Glc uptake rate.1;10
+Glc uptake rate.1;ZHAW2025-CW0802 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW2025-CW2601 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW2025-CW2602 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW25-CW1501 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW25-CW1502 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW25-CW1901 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW25-CW1902 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW25-CW1903 - Glc uptake rate.1;8
+Glc uptake rate.1;ZHAW2025-CW1001 - Glc uptake rate.1;7
+Glc uptake rate.1;ZHAW2025-CW3401 - Glc uptake rate.1;7
+Glc uptake rate.1;ZHAW2025-CW3402 - Glc uptake rate.1;7
+Glc uptake rate.1;ZHAW2025-CW3403 - Glc uptake rate.1;7
+Glc uptake rate.1;ZHAW25-CW1301 - Glc uptake rate.1;7
+Glc uptake rate.1;ZHAW25-CW1805 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1806 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1807 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1808 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1905 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1906 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW25-CW1907 - Glc uptake rate.1;5
+Glc uptake rate.1;ZHAW2025-CW2611 - Glc uptake rate.1;4
+Glc uptake rate.1;ZHAW2025-CW2613 - Glc uptake rate.1;4
+Glc uptake rate.1;ZHAW2025-CW2614 - Glc uptake rate.1;4
+Glc uptake rate.1;ZHAW2025-CW2612 - Glc uptake rate.1;3
+Glucose [g/L];ZHAW25-CW1201 - Glucose [g/L];25
+Glucose [g/L];ZHAW25-CW1202 - Glucose [g/L];22
+Glucose [g/L];ZHAW25-CW1904 - Glucose [g/L];18
+Glucose [g/L];ZHAW2025-CW3003 - Glucose [g/L];16
+Glucose [g/L];ZHAW2025-CW0801 - Glucose [g/L];13
+Glucose [g/L];ZHAW2025-CW0803 - Glucose [g/L];13
+Glucose [g/L];ZHAW25-CW1401 - Glucose [g/L];13
+Glucose [g/L];ZHAW25-CW1402 - Glucose [g/L];13
+Glucose [g/L];ZHAW2025-CW3204 - Glucose [g/L];12
+Glucose [g/L];ZHAW2025-CW3404 - Glucose [g/L];12
+Glucose [g/L];ZHAW2025-CW0901 - Glucose [g/L];11
+Glucose [g/L];ZHAW2025-CW0903 - Glucose [g/L];11
+Glucose [g/L];ZHAW2025-CW1002 - Glucose [g/L];11
+Glucose [g/L];ZHAW2025-CW1003 - Glucose [g/L];11
+Glucose [g/L];ZHAW2025-CW0902 - Glucose [g/L];10
+Glucose [g/L];ZHAW2025-CW0802 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW2601 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW2602 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW2801 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW2802 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW3801 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW3802 - Glucose [g/L];8
+Glucose [g/L];ZHAW25-CW1501 - Glucose [g/L];8
+Glucose [g/L];ZHAW25-CW1502 - Glucose [g/L];8
+Glucose [g/L];ZHAW25-CW1901 - Glucose [g/L];8
+Glucose [g/L];ZHAW25-CW1902 - Glucose [g/L];8
+Glucose [g/L];ZHAW25-CW1903 - Glucose [g/L];8
+Glucose [g/L];ZHAW2025-CW1001 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW2501 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW2502 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW2901 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW2902 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW3401 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW3402 - Glucose [g/L];7
+Glucose [g/L];ZHAW2025-CW3403 - Glucose [g/L];7
+Glucose [g/L];ZHAW25-CW1301 - Glucose [g/L];7
+Glucose [g/L];ZHAW25-CW1805 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1806 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1807 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1808 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1905 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1906 - Glucose [g/L];5
+Glucose [g/L];ZHAW25-CW1907 - Glucose [g/L];5
+Glucose [g/L];ZHAW2025-CW2611 - Glucose [g/L];4
+Glucose [g/L];ZHAW2025-CW2613 - Glucose [g/L];4
+Glucose [g/L];ZHAW2025-CW2614 - Glucose [g/L];4
+Glucose [g/L];ZHAW2025-CW2612 - Glucose [g/L];3
+IgG [mg/L];ZHAW25-CW1201 - IgG [mg/L];25
+IgG [mg/L];ZHAW25-CW1202 - IgG [mg/L];22
+IgG [mg/L];ZHAW25-CW1904 - IgG [mg/L];18
+IgG [mg/L];ZHAW2025-CW3003 - IgG [mg/L];16
+IgG [mg/L];ZHAW2025-CW0801 - IgG [mg/L];13
+IgG [mg/L];ZHAW2025-CW0803 - IgG [mg/L];13
+IgG [mg/L];ZHAW25-CW1401 - IgG [mg/L];13
+IgG [mg/L];ZHAW25-CW1402 - IgG [mg/L];13
+IgG [mg/L];ZHAW2025-CW3204 - IgG [mg/L];12
+IgG [mg/L];ZHAW2025-CW3404 - IgG [mg/L];12
+IgG [mg/L];ZHAW2025-CW0901 - IgG [mg/L];11
+IgG [mg/L];ZHAW2025-CW0903 - IgG [mg/L];11
+IgG [mg/L];ZHAW2025-CW1002 - IgG [mg/L];11
+IgG [mg/L];ZHAW2025-CW1003 - IgG [mg/L];11
+IgG [mg/L];ZHAW2025-CW0902 - IgG [mg/L];10
+IgG [mg/L];ZHAW2025-CW0802 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW2601 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW2602 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW2801 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW2802 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW3801 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW3802 - IgG [mg/L];8
+IgG [mg/L];ZHAW25-CW1501 - IgG [mg/L];8
+IgG [mg/L];ZHAW25-CW1502 - IgG [mg/L];8
+IgG [mg/L];ZHAW25-CW1901 - IgG [mg/L];8
+IgG [mg/L];ZHAW25-CW1902 - IgG [mg/L];8
+IgG [mg/L];ZHAW25-CW1903 - IgG [mg/L];8
+IgG [mg/L];ZHAW2025-CW1001 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW2501 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW2502 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW2901 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW2902 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW3401 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW3402 - IgG [mg/L];7
+IgG [mg/L];ZHAW2025-CW3403 - IgG [mg/L];7
+IgG [mg/L];ZHAW25-CW1301 - IgG [mg/L];7
+IgG [mg/L];ZHAW25-CW1805 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1806 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1807 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1808 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1905 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1906 - IgG [mg/L];5
+IgG [mg/L];ZHAW25-CW1907 - IgG [mg/L];5
+IgG [mg/L];ZHAW2025-CW2611 - IgG [mg/L];4
+IgG [mg/L];ZHAW2025-CW2613 - IgG [mg/L];4
+IgG [mg/L];ZHAW2025-CW2614 - IgG [mg/L];4
+IgG [mg/L];ZHAW2025-CW2612 - IgG [mg/L];3
+IgG/OD;ZHAW25-CW1201 - IgG/OD;25
+IgG/OD;ZHAW25-CW1202 - IgG/OD;22
+IgG/OD;ZHAW25-CW1904 - IgG/OD;18
+IgG/OD;ZHAW2025-CW3003 - IgG/OD;16
+IgG/OD;ZHAW2025-CW0801 - IgG/OD;13
+IgG/OD;ZHAW2025-CW0803 - IgG/OD;13
+IgG/OD;ZHAW25-CW1401 - IgG/OD;13
+IgG/OD;ZHAW25-CW1402 - IgG/OD;13
+IgG/OD;ZHAW2025-CW3204 - IgG/OD;12
+IgG/OD;ZHAW2025-CW3404 - IgG/OD;12
+IgG/OD;ZHAW2025-CW0901 - IgG/OD;11
+IgG/OD;ZHAW2025-CW0903 - IgG/OD;11
+IgG/OD;ZHAW2025-CW1002 - IgG/OD;11
+IgG/OD;ZHAW2025-CW1003 - IgG/OD;11
+IgG/OD;ZHAW2025-CW0902 - IgG/OD;10
+IgG/OD;ZHAW2025-CW0802 - IgG/OD;8
+IgG/OD;ZHAW2025-CW2601 - IgG/OD;8
+IgG/OD;ZHAW2025-CW2602 - IgG/OD;8
+IgG/OD;ZHAW25-CW1501 - IgG/OD;8
+IgG/OD;ZHAW25-CW1502 - IgG/OD;8
+IgG/OD;ZHAW25-CW1901 - IgG/OD;8
+IgG/OD;ZHAW25-CW1902 - IgG/OD;8
+IgG/OD;ZHAW25-CW1903 - IgG/OD;8
+IgG/OD;ZHAW2025-CW1001 - IgG/OD;7
+IgG/OD;ZHAW2025-CW3401 - IgG/OD;7
+IgG/OD;ZHAW2025-CW3402 - IgG/OD;7
+IgG/OD;ZHAW2025-CW3403 - IgG/OD;7
+IgG/OD;ZHAW25-CW1301 - IgG/OD;7
+IgG/OD;ZHAW25-CW1805 - IgG/OD;5
+IgG/OD;ZHAW25-CW1806 - IgG/OD;5
+IgG/OD;ZHAW25-CW1807 - IgG/OD;5
+IgG/OD;ZHAW25-CW1808 - IgG/OD;5
+IgG/OD;ZHAW25-CW1905 - IgG/OD;5
+IgG/OD;ZHAW25-CW1906 - IgG/OD;5
+IgG/OD;ZHAW25-CW1907 - IgG/OD;5
+IgG/OD;ZHAW2025-CW2611 - IgG/OD;4
+IgG/OD;ZHAW2025-CW2613 - IgG/OD;4
+IgG/OD;ZHAW2025-CW2614 - IgG/OD;4
+IgG/OD;ZHAW2025-CW2612 - IgG/OD;3
+Inlet CO2%;ZHAW25-CW1805 - Inlet CO2%;24889
+Inlet CO2%;ZHAW25-CW1806 - Inlet CO2%;24889
+Inlet CO2%;ZHAW25-CW1807 - Inlet CO2%;24889
+Inlet CO2%;ZHAW25-CW1808 - Inlet CO2%;24889
+Inlet CO2%;ZHAW25-CW1202 - Inlet CO2%;20104
+Inlet CO2%;ZHAW25-CW1201 - Inlet CO2%;14121
+Inlet CO2%;ZHAW2025-CW3003 - Inlet CO2%;13017
+Inlet CO2%;ZHAW25-CW1904 - Inlet CO2%;13002
+Inlet CO2%;ZHAW25-CW1401 - Inlet CO2%;9986
+Inlet CO2%;ZHAW25-CW1402 - Inlet CO2%;9985
+Inlet CO2%;ZHAW2025-CW0901 - Inlet CO2%;9922
+Inlet CO2%;ZHAW2025-CW0902 - Inlet CO2%;9922
+Inlet CO2%;ZHAW2025-CW0903 - Inlet CO2%;9922
+Inlet CO2%;ZHAW2025-CW3204 - Inlet CO2%;9889
+Inlet CO2%;ZHAW2025-CW0801 - Inlet CO2%;9795
+Inlet CO2%;ZHAW2025-CW0803 - Inlet CO2%;9794
+Inlet CO2%;ZHAW2025-CW1002 - Inlet CO2%;8099
+Inlet CO2%;ZHAW2025-CW1003 - Inlet CO2%;8099
+Inlet CO2%;ZHAW25-CW1501 - Inlet CO2%;4593
+Inlet CO2%;ZHAW25-CW1502 - Inlet CO2%;4593
+Inlet CO2%;ZHAW2025-CW0802 - Inlet CO2%;4500
+Inlet CO2%;ZHAW2025-CW2601 - Inlet CO2%;4403
+Inlet CO2%;ZHAW2025-CW2602 - Inlet CO2%;4403
+Inlet CO2%;ZHAW25-CW1901 - Inlet CO2%;4375
+Inlet CO2%;ZHAW25-CW1902 - Inlet CO2%;4374
+Inlet CO2%;ZHAW25-CW1903 - Inlet CO2%;4374
+Inlet CO2%;ZHAW2025-CW2611 - Inlet CO2%;4290
+Inlet CO2%;ZHAW2025-CW2613 - Inlet CO2%;4290
+Inlet CO2%;ZHAW25-CW1907 - Inlet CO2%;4251
+Inlet CO2%;ZHAW25-CW1905 - Inlet CO2%;4250
+Inlet CO2%;ZHAW25-CW1906 - Inlet CO2%;4250
+Inlet CO2%;ZHAW2025-CW3401 - Inlet CO2%;4244
+Inlet CO2%;ZHAW2025-CW3402 - Inlet CO2%;4244
+Inlet CO2%;ZHAW2025-CW3403 - Inlet CO2%;4243
+Inlet CO2%;ZHAW2025-CW3404 - Inlet CO2%;4243
+Inlet CO2%;ZHAW2025-CW1001 - Inlet CO2%;4169
+Inlet CO2%;ZHAW2025-CW2614 - Inlet CO2%;4015
+Inlet CO2%;ZHAW2025-CW2612 - Inlet CO2%;3839
+Inlet CO2%;ZHAW2025-CW3001 - Inlet CO2%;1860
+Inlet CO2%;ZHAW2025-CW3002 - Inlet CO2%;1860
+Inlet O2%;ZHAW25-CW1805 - Inlet O2%;24889
+Inlet O2%;ZHAW25-CW1806 - Inlet O2%;24889
+Inlet O2%;ZHAW25-CW1807 - Inlet O2%;24889
+Inlet O2%;ZHAW25-CW1808 - Inlet O2%;24889
+Inlet O2%;ZHAW25-CW1202 - Inlet O2%;20104
+Inlet O2%;ZHAW25-CW1201 - Inlet O2%;14121
+Inlet O2%;ZHAW2025-CW3003 - Inlet O2%;13017
+Inlet O2%;ZHAW25-CW1904 - Inlet O2%;13002
+Inlet O2%;ZHAW25-CW1401 - Inlet O2%;9986
+Inlet O2%;ZHAW25-CW1402 - Inlet O2%;9985
+Inlet O2%;ZHAW2025-CW0901 - Inlet O2%;9922
+Inlet O2%;ZHAW2025-CW0902 - Inlet O2%;9922
+Inlet O2%;ZHAW2025-CW0903 - Inlet O2%;9922
+Inlet O2%;ZHAW2025-CW3204 - Inlet O2%;9889
+Inlet O2%;ZHAW2025-CW0801 - Inlet O2%;9728
+Inlet O2%;ZHAW2025-CW0803 - Inlet O2%;9728
+Inlet O2%;ZHAW2025-CW1002 - Inlet O2%;8099
+Inlet O2%;ZHAW2025-CW1003 - Inlet O2%;8099
+Inlet O2%;ZHAW25-CW1301 - Inlet O2%;5251
+Inlet O2%;ZHAW25-CW1501 - Inlet O2%;4593
+Inlet O2%;ZHAW25-CW1502 - Inlet O2%;4593
+Inlet O2%;ZHAW2025-CW0802 - Inlet O2%;4500
+Inlet O2%;ZHAW2025-CW2601 - Inlet O2%;4403
+Inlet O2%;ZHAW2025-CW2602 - Inlet O2%;4403
+Inlet O2%;ZHAW25-CW1901 - Inlet O2%;4375
+Inlet O2%;ZHAW25-CW1902 - Inlet O2%;4374
+Inlet O2%;ZHAW25-CW1903 - Inlet O2%;4374
+Inlet O2%;ZHAW2025-CW2611 - Inlet O2%;4290
+Inlet O2%;ZHAW2025-CW2613 - Inlet O2%;4290
+Inlet O2%;ZHAW25-CW1907 - Inlet O2%;4251
+Inlet O2%;ZHAW25-CW1905 - Inlet O2%;4250
+Inlet O2%;ZHAW25-CW1906 - Inlet O2%;4250
+Inlet O2%;ZHAW2025-CW3401 - Inlet O2%;4244
+Inlet O2%;ZHAW2025-CW3402 - Inlet O2%;4244
+Inlet O2%;ZHAW2025-CW3403 - Inlet O2%;4243
+Inlet O2%;ZHAW2025-CW3404 - Inlet O2%;4243
+Inlet O2%;ZHAW2025-CW1001 - Inlet O2%;4169
+Inlet O2%;ZHAW2025-CW2614 - Inlet O2%;4015
+Inlet O2%;ZHAW2025-CW2612 - Inlet O2%;3839
+Inlet O2%;ZHAW2025-CW3001 - Inlet O2%;1860
+Inlet O2%;ZHAW2025-CW3002 - Inlet O2%;1860
+Mean diameter [µm];ZHAW25-CW1201 - Mean diameter [µm];25
+Mean diameter [µm];ZHAW25-CW1202 - Mean diameter [µm];22
+Mean diameter [µm];ZHAW25-CW1904 - Mean diameter [µm];18
+Mean diameter [µm];ZHAW2025-CW3003 - Mean diameter [µm];16
+Mean diameter [µm];ZHAW25-CW1401 - Mean diameter [µm];13
+Mean diameter [µm];ZHAW25-CW1402 - Mean diameter [µm];13
+Mean diameter [µm];ZHAW2025-CW3204 - Mean diameter [µm];12
+Mean diameter [µm];ZHAW2025-CW3404 - Mean diameter [µm];12
+Mean diameter [µm];ZHAW2025-CW0901 - Mean diameter [µm];11
+Mean diameter [µm];ZHAW2025-CW0903 - Mean diameter [µm];11
+Mean diameter [µm];ZHAW2025-CW1002 - Mean diameter [µm];11
+Mean diameter [µm];ZHAW2025-CW1003 - Mean diameter [µm];11
+Mean diameter [µm];ZHAW2025-CW0902 - Mean diameter [µm];10
+Mean diameter [µm];ZHAW2025-CW2601 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW2602 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW2801 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW2802 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW3801 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW3802 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW25-CW1501 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW25-CW1502 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW25-CW1901 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW25-CW1902 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW25-CW1903 - Mean diameter [µm];8
+Mean diameter [µm];ZHAW2025-CW1001 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW2501 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW2502 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW2901 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW2902 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW3401 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW3402 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW2025-CW3403 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW25-CW1301 - Mean diameter [µm];7
+Mean diameter [µm];ZHAW25-CW1805 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1806 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1807 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1808 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1905 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1906 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW25-CW1907 - Mean diameter [µm];5
+Mean diameter [µm];ZHAW2025-CW2611 - Mean diameter [µm];4
+Mean diameter [µm];ZHAW2025-CW2613 - Mean diameter [µm];4
+Mean diameter [µm];ZHAW2025-CW2614 - Mean diameter [µm];4
+Mean diameter [µm];ZHAW2025-CW2612 - Mean diameter [µm];3
+Mean diameter [Âµm];ZHAW2025-CW0801 - Mean diameter [Âµm];13
+Mean diameter [Âµm];ZHAW2025-CW0803 - Mean diameter [Âµm];13
+Mean diameter [Âµm];ZHAW2025-CW0802 - Mean diameter [Âµm];8
+N2Flow [ml/min];ZHAW2025-CW3801 - N2Flow [ml/min];4427
+N2Flow [ml/min];ZHAW2025-CW3802 - N2Flow [ml/min];4426
+N2Flow [ml/min];ZHAW2025-CW2801 - N2Flow [ml/min];4342
+N2Flow [ml/min];ZHAW2025-CW2802 - N2Flow [ml/min];4342
+N2Flow [ml/min];ZHAW2025-CW2901 - N2Flow [ml/min];4281
+N2Flow [ml/min];ZHAW2025-CW2902 - N2Flow [ml/min];4281
+N2Flow [ml/min];ZHAW2025-CW2502 - N2Flow [ml/min];4245
+N2Flow [ml/min];ZHAW2025-CW2501 - N2Flow [ml/min];4232
+NH3 [mM];ZHAW25-CW1201 - NH3 [mM];25
+NH3 [mM];ZHAW25-CW1202 - NH3 [mM];22
+NH3 [mM];ZHAW25-CW1904 - NH3 [mM];18
+NH3 [mM];ZHAW2025-CW3003 - NH3 [mM];16
+NH3 [mM];ZHAW2025-CW0801 - NH3 [mM];13
+NH3 [mM];ZHAW2025-CW0803 - NH3 [mM];13
+NH3 [mM];ZHAW25-CW1401 - NH3 [mM];13
+NH3 [mM];ZHAW25-CW1402 - NH3 [mM];13
+NH3 [mM];ZHAW2025-CW3204 - NH3 [mM];12
+NH3 [mM];ZHAW2025-CW3404 - NH3 [mM];12
+NH3 [mM];ZHAW2025-CW0901 - NH3 [mM];11
+NH3 [mM];ZHAW2025-CW0903 - NH3 [mM];11
+NH3 [mM];ZHAW2025-CW1002 - NH3 [mM];11
+NH3 [mM];ZHAW2025-CW1003 - NH3 [mM];11
+NH3 [mM];ZHAW2025-CW0902 - NH3 [mM];10
+NH3 [mM];ZHAW2025-CW0802 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW2601 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW2602 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW2801 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW2802 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW3801 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW3802 - NH3 [mM];8
+NH3 [mM];ZHAW25-CW1501 - NH3 [mM];8
+NH3 [mM];ZHAW25-CW1502 - NH3 [mM];8
+NH3 [mM];ZHAW25-CW1901 - NH3 [mM];8
+NH3 [mM];ZHAW25-CW1902 - NH3 [mM];8
+NH3 [mM];ZHAW25-CW1903 - NH3 [mM];8
+NH3 [mM];ZHAW2025-CW1001 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW2501 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW2502 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW2901 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW2902 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW3401 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW3402 - NH3 [mM];7
+NH3 [mM];ZHAW2025-CW3403 - NH3 [mM];7
+NH3 [mM];ZHAW25-CW1301 - NH3 [mM];7
+NH3 [mM];ZHAW25-CW1805 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1806 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1807 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1808 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1905 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1906 - NH3 [mM];5
+NH3 [mM];ZHAW25-CW1907 - NH3 [mM];5
+NH3 [mM];ZHAW2025-CW2611 - NH3 [mM];4
+NH3 [mM];ZHAW2025-CW2613 - NH3 [mM];4
+NH3 [mM];ZHAW2025-CW2614 - NH3 [mM];4
+NH3 [mM];ZHAW2025-CW2612 - NH3 [mM];3
+NH3 form. Rate;ZHAW25-CW1201 - NH3 form. Rate;25
+NH3 form. Rate;ZHAW25-CW1202 - NH3 form. Rate;22
+NH3 form. Rate;ZHAW25-CW1904 - NH3 form. Rate;18
+NH3 form. Rate;ZHAW2025-CW3003 - NH3 form. Rate;16
+NH3 form. Rate;ZHAW2025-CW0801 - NH3 form. Rate;13
+NH3 form. Rate;ZHAW2025-CW0803 - NH3 form. Rate;13
+NH3 form. Rate;ZHAW25-CW1401 - NH3 form. Rate;13
+NH3 form. Rate;ZHAW25-CW1402 - NH3 form. Rate;13
+NH3 form. Rate;ZHAW2025-CW3204 - NH3 form. Rate;12
+NH3 form. Rate;ZHAW2025-CW3404 - NH3 form. Rate;12
+NH3 form. Rate;ZHAW2025-CW0901 - NH3 form. Rate;11
+NH3 form. Rate;ZHAW2025-CW0903 - NH3 form. Rate;11
+NH3 form. Rate;ZHAW2025-CW1002 - NH3 form. Rate;11
+NH3 form. Rate;ZHAW2025-CW1003 - NH3 form. Rate;11
+NH3 form. Rate;ZHAW2025-CW0902 - NH3 form. Rate;10
+NH3 form. Rate;ZHAW2025-CW0802 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW2025-CW2601 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW2025-CW2602 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW25-CW1501 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW25-CW1502 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW25-CW1901 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW25-CW1902 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW25-CW1903 - NH3 form. Rate;8
+NH3 form. Rate;ZHAW2025-CW1001 - NH3 form. Rate;7
+NH3 form. Rate;ZHAW2025-CW3401 - NH3 form. Rate;7
+NH3 form. Rate;ZHAW2025-CW3402 - NH3 form. Rate;7
+NH3 form. Rate;ZHAW2025-CW3403 - NH3 form. Rate;7
+NH3 form. Rate;ZHAW25-CW1301 - NH3 form. Rate;7
+NH3 form. Rate;ZHAW25-CW1805 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1806 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1807 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1808 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1905 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1906 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW25-CW1907 - NH3 form. Rate;5
+NH3 form. Rate;ZHAW2025-CW2611 - NH3 form. Rate;4
+NH3 form. Rate;ZHAW2025-CW2613 - NH3 form. Rate;4
+NH3 form. Rate;ZHAW2025-CW2614 - NH3 form. Rate;4
+NH3 form. Rate;ZHAW2025-CW2612 - NH3 form. Rate;3
+NH3 form. Rate.1;ZHAW25-CW1201 - NH3 form. Rate.1;25
+NH3 form. Rate.1;ZHAW25-CW1202 - NH3 form. Rate.1;22
+NH3 form. Rate.1;ZHAW25-CW1904 - NH3 form. Rate.1;18
+NH3 form. Rate.1;ZHAW2025-CW3003 - NH3 form. Rate.1;16
+NH3 form. Rate.1;ZHAW2025-CW0801 - NH3 form. Rate.1;13
+NH3 form. Rate.1;ZHAW2025-CW0803 - NH3 form. Rate.1;13
+NH3 form. Rate.1;ZHAW25-CW1401 - NH3 form. Rate.1;13
+NH3 form. Rate.1;ZHAW25-CW1402 - NH3 form. Rate.1;13
+NH3 form. Rate.1;ZHAW2025-CW3204 - NH3 form. Rate.1;12
+NH3 form. Rate.1;ZHAW2025-CW3404 - NH3 form. Rate.1;12
+NH3 form. Rate.1;ZHAW2025-CW0901 - NH3 form. Rate.1;11
+NH3 form. Rate.1;ZHAW2025-CW0903 - NH3 form. Rate.1;11
+NH3 form. Rate.1;ZHAW2025-CW1002 - NH3 form. Rate.1;11
+NH3 form. Rate.1;ZHAW2025-CW1003 - NH3 form. Rate.1;11
+NH3 form. Rate.1;ZHAW2025-CW0902 - NH3 form. Rate.1;10
+NH3 form. Rate.1;ZHAW2025-CW0802 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW2025-CW2601 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW2025-CW2602 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW25-CW1501 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW25-CW1502 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW25-CW1901 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW25-CW1902 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW25-CW1903 - NH3 form. Rate.1;8
+NH3 form. Rate.1;ZHAW2025-CW1001 - NH3 form. Rate.1;7
+NH3 form. Rate.1;ZHAW2025-CW3401 - NH3 form. Rate.1;7
+NH3 form. Rate.1;ZHAW2025-CW3402 - NH3 form. Rate.1;7
+NH3 form. Rate.1;ZHAW2025-CW3403 - NH3 form. Rate.1;7
+NH3 form. Rate.1;ZHAW25-CW1301 - NH3 form. Rate.1;7
+NH3 form. Rate.1;ZHAW25-CW1805 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1806 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1807 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1808 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1905 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1906 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW25-CW1907 - NH3 form. Rate.1;5
+NH3 form. Rate.1;ZHAW2025-CW2611 - NH3 form. Rate.1;4
+NH3 form. Rate.1;ZHAW2025-CW2613 - NH3 form. Rate.1;4
+NH3 form. Rate.1;ZHAW2025-CW2614 - NH3 form. Rate.1;4
+NH3 form. Rate.1;ZHAW2025-CW2612 - NH3 form. Rate.1;3
+O2 flow [mL/min];ZHAW25-CW1805 - O2 flow [mL/min];24889
+O2 flow [mL/min];ZHAW25-CW1806 - O2 flow [mL/min];24889
+O2 flow [mL/min];ZHAW25-CW1807 - O2 flow [mL/min];24889
+O2 flow [mL/min];ZHAW25-CW1808 - O2 flow [mL/min];24889
+O2 flow [mL/min];ZHAW25-CW1202 - O2 flow [mL/min];20105
+O2 flow [mL/min];ZHAW25-CW1201 - O2 flow [mL/min];14128
+O2 flow [mL/min];ZHAW25-CW1904 - O2 flow [mL/min];13036
+O2 flow [mL/min];ZHAW2025-CW3003 - O2 flow [mL/min];13017
+O2 flow [mL/min];ZHAW25-CW1401 - O2 flow [mL/min];9986
+O2 flow [mL/min];ZHAW25-CW1402 - O2 flow [mL/min];9985
+O2 flow [mL/min];ZHAW2025-CW0901 - O2 flow [mL/min];9922
+O2 flow [mL/min];ZHAW2025-CW0902 - O2 flow [mL/min];9922
+O2 flow [mL/min];ZHAW2025-CW0903 - O2 flow [mL/min];9922
+O2 flow [mL/min];ZHAW2025-CW3204 - O2 flow [mL/min];9912
+O2 flow [mL/min];ZHAW2025-CW0803 - O2 flow [mL/min];9764
+O2 flow [mL/min];ZHAW2025-CW0801 - O2 flow [mL/min];9763
+O2 flow [mL/min];ZHAW2025-CW1002 - O2 flow [mL/min];8099
+O2 flow [mL/min];ZHAW2025-CW1003 - O2 flow [mL/min];8099
+O2 flow [mL/min];ZHAW25-CW1301 - O2 flow [mL/min];5251
+O2 flow [mL/min];ZHAW25-CW1501 - O2 flow [mL/min];4593
+O2 flow [mL/min];ZHAW25-CW1502 - O2 flow [mL/min];4593
+O2 flow [mL/min];ZHAW2025-CW0802 - O2 flow [mL/min];4500
+O2 flow [mL/min];ZHAW2025-CW2602 - O2 flow [mL/min];4444
+O2 flow [mL/min];ZHAW2025-CW2601 - O2 flow [mL/min];4443
+O2 flow [mL/min];ZHAW25-CW1901 - O2 flow [mL/min];4375
+O2 flow [mL/min];ZHAW25-CW1902 - O2 flow [mL/min];4374
+O2 flow [mL/min];ZHAW25-CW1903 - O2 flow [mL/min];4374
+O2 flow [mL/min];ZHAW2025-CW2611 - O2 flow [mL/min];4291
+O2 flow [mL/min];ZHAW2025-CW2612 - O2 flow [mL/min];4291
+O2 flow [mL/min];ZHAW2025-CW2613 - O2 flow [mL/min];4291
+O2 flow [mL/min];ZHAW2025-CW2614 - O2 flow [mL/min];4291
+O2 flow [mL/min];ZHAW25-CW1906 - O2 flow [mL/min];4251
+O2 flow [mL/min];ZHAW25-CW1907 - O2 flow [mL/min];4251
+O2 flow [mL/min];ZHAW25-CW1905 - O2 flow [mL/min];4250
+O2 flow [mL/min];ZHAW2025-CW3401 - O2 flow [mL/min];4244
+O2 flow [mL/min];ZHAW2025-CW3402 - O2 flow [mL/min];4244
+O2 flow [mL/min];ZHAW2025-CW3403 - O2 flow [mL/min];4243
+O2 flow [mL/min];ZHAW2025-CW3404 - O2 flow [mL/min];4243
+O2 flow [mL/min];ZHAW2025-CW1001 - O2 flow [mL/min];4169
+O2 flow [mL/min];ZHAW2025-CW3001 - O2 flow [mL/min];2848
+O2 flow [mL/min];ZHAW2025-CW3002 - O2 flow [mL/min];2848
+O2Flow [ml/min];ZHAW2025-CW3801 - O2Flow [ml/min];4427
+O2Flow [ml/min];ZHAW2025-CW3802 - O2Flow [ml/min];4426
+O2Flow [ml/min];ZHAW2025-CW2801 - O2Flow [ml/min];4342
+O2Flow [ml/min];ZHAW2025-CW2802 - O2Flow [ml/min];4342
+O2Flow [ml/min];ZHAW2025-CW2901 - O2Flow [ml/min];4281
+O2Flow [ml/min];ZHAW2025-CW2902 - O2Flow [ml/min];4281
+O2Flow [ml/min];ZHAW2025-CW2502 - O2Flow [ml/min];4245
+O2Flow [ml/min];ZHAW2025-CW2501 - O2Flow [ml/min];4232
+OD [-];ZHAW25-CW1201 - OD [-];25
+OD [-];ZHAW25-CW1202 - OD [-];22
+OD [-];ZHAW25-CW1904 - OD [-];18
+OD [-];ZHAW2025-CW3003 - OD [-];16
+OD [-];ZHAW2025-CW0801 - OD [-];13
+OD [-];ZHAW2025-CW0803 - OD [-];13
+OD [-];ZHAW25-CW1401 - OD [-];13
+OD [-];ZHAW25-CW1402 - OD [-];13
+OD [-];ZHAW2025-CW3204 - OD [-];12
+OD [-];ZHAW2025-CW3404 - OD [-];12
+OD [-];ZHAW2025-CW0901 - OD [-];11
+OD [-];ZHAW2025-CW0903 - OD [-];11
+OD [-];ZHAW2025-CW1002 - OD [-];11
+OD [-];ZHAW2025-CW1003 - OD [-];11
+OD [-];ZHAW2025-CW0902 - OD [-];10
+OD [-];ZHAW2025-CW0802 - OD [-];8
+OD [-];ZHAW2025-CW2601 - OD [-];8
+OD [-];ZHAW2025-CW2602 - OD [-];8
+OD [-];ZHAW2025-CW2801 - OD [-];8
+OD [-];ZHAW2025-CW2802 - OD [-];8
+OD [-];ZHAW2025-CW3801 - OD [-];8
+OD [-];ZHAW2025-CW3802 - OD [-];8
+OD [-];ZHAW25-CW1501 - OD [-];8
+OD [-];ZHAW25-CW1502 - OD [-];8
+OD [-];ZHAW25-CW1901 - OD [-];8
+OD [-];ZHAW25-CW1902 - OD [-];8
+OD [-];ZHAW25-CW1903 - OD [-];8
+OD [-];ZHAW2025-CW1001 - OD [-];7
+OD [-];ZHAW2025-CW2501 - OD [-];7
+OD [-];ZHAW2025-CW2502 - OD [-];7
+OD [-];ZHAW2025-CW2901 - OD [-];7
+OD [-];ZHAW2025-CW2902 - OD [-];7
+OD [-];ZHAW2025-CW3401 - OD [-];7
+OD [-];ZHAW2025-CW3402 - OD [-];7
+OD [-];ZHAW2025-CW3403 - OD [-];7
+OD [-];ZHAW25-CW1301 - OD [-];7
+OD [-];ZHAW25-CW1805 - OD [-];5
+OD [-];ZHAW25-CW1806 - OD [-];5
+OD [-];ZHAW25-CW1807 - OD [-];5
+OD [-];ZHAW25-CW1808 - OD [-];5
+OD [-];ZHAW25-CW1905 - OD [-];5
+OD [-];ZHAW25-CW1906 - OD [-];5
+OD [-];ZHAW25-CW1907 - OD [-];5
+OD [-];ZHAW2025-CW2611 - OD [-];4
+OD [-];ZHAW2025-CW2613 - OD [-];4
+OD [-];ZHAW2025-CW2614 - OD [-];4
+OD [-];ZHAW2025-CW2612 - OD [-];3
+OD dilution;ZHAW25-CW1201 - OD dilution;25
+OD dilution;ZHAW25-CW1202 - OD dilution;22
+OD dilution;ZHAW25-CW1904 - OD dilution;18
+OD dilution;ZHAW2025-CW3003 - OD dilution;16
+OD dilution;ZHAW2025-CW0801 - OD dilution;13
+OD dilution;ZHAW2025-CW0803 - OD dilution;13
+OD dilution;ZHAW25-CW1401 - OD dilution;13
+OD dilution;ZHAW25-CW1402 - OD dilution;13
+OD dilution;ZHAW2025-CW3204 - OD dilution;12
+OD dilution;ZHAW2025-CW3404 - OD dilution;12
+OD dilution;ZHAW2025-CW0901 - OD dilution;11
+OD dilution;ZHAW2025-CW0903 - OD dilution;11
+OD dilution;ZHAW2025-CW1002 - OD dilution;11
+OD dilution;ZHAW2025-CW1003 - OD dilution;11
+OD dilution;ZHAW2025-CW0902 - OD dilution;10
+OD dilution;ZHAW2025-CW0802 - OD dilution;8
+OD dilution;ZHAW2025-CW2601 - OD dilution;8
+OD dilution;ZHAW2025-CW2602 - OD dilution;8
+OD dilution;ZHAW2025-CW2801 - OD dilution;8
+OD dilution;ZHAW2025-CW2802 - OD dilution;8
+OD dilution;ZHAW2025-CW3801 - OD dilution;8
+OD dilution;ZHAW2025-CW3802 - OD dilution;8
+OD dilution;ZHAW25-CW1501 - OD dilution;8
+OD dilution;ZHAW25-CW1502 - OD dilution;8
+OD dilution;ZHAW25-CW1901 - OD dilution;8
+OD dilution;ZHAW25-CW1902 - OD dilution;8
+OD dilution;ZHAW25-CW1903 - OD dilution;8
+OD dilution;ZHAW2025-CW1001 - OD dilution;7
+OD dilution;ZHAW2025-CW2501 - OD dilution;7
+OD dilution;ZHAW2025-CW2502 - OD dilution;7
+OD dilution;ZHAW2025-CW2901 - OD dilution;7
+OD dilution;ZHAW2025-CW2902 - OD dilution;7
+OD dilution;ZHAW2025-CW3401 - OD dilution;7
+OD dilution;ZHAW2025-CW3402 - OD dilution;7
+OD dilution;ZHAW2025-CW3403 - OD dilution;7
+OD dilution;ZHAW25-CW1301 - OD dilution;7
+OD dilution;ZHAW25-CW1805 - OD dilution;5
+OD dilution;ZHAW25-CW1806 - OD dilution;5
+OD dilution;ZHAW25-CW1807 - OD dilution;5
+OD dilution;ZHAW25-CW1808 - OD dilution;5
+OD dilution;ZHAW25-CW1905 - OD dilution;5
+OD dilution;ZHAW25-CW1906 - OD dilution;5
+OD dilution;ZHAW25-CW1907 - OD dilution;5
+OD dilution;ZHAW2025-CW2611 - OD dilution;4
+OD dilution;ZHAW2025-CW2613 - OD dilution;4
+OD dilution;ZHAW2025-CW2614 - OD dilution;4
+OD dilution;ZHAW2025-CW2612 - OD dilution;3
+OD measure;ZHAW25-CW1201 - OD measure;25
+OD measure;ZHAW25-CW1202 - OD measure;22
+OD measure;ZHAW25-CW1904 - OD measure;18
+OD measure;ZHAW2025-CW3003 - OD measure;16
+OD measure;ZHAW2025-CW0801 - OD measure;13
+OD measure;ZHAW2025-CW0803 - OD measure;13
+OD measure;ZHAW25-CW1401 - OD measure;13
+OD measure;ZHAW25-CW1402 - OD measure;13
+OD measure;ZHAW2025-CW3204 - OD measure;12
+OD measure;ZHAW2025-CW3404 - OD measure;12
+OD measure;ZHAW2025-CW0901 - OD measure;11
+OD measure;ZHAW2025-CW0903 - OD measure;11
+OD measure;ZHAW2025-CW1002 - OD measure;11
+OD measure;ZHAW2025-CW1003 - OD measure;11
+OD measure;ZHAW2025-CW0902 - OD measure;10
+OD measure;ZHAW2025-CW0802 - OD measure;8
+OD measure;ZHAW2025-CW2601 - OD measure;8
+OD measure;ZHAW2025-CW2602 - OD measure;8
+OD measure;ZHAW2025-CW2801 - OD measure;8
+OD measure;ZHAW2025-CW2802 - OD measure;8
+OD measure;ZHAW2025-CW3801 - OD measure;8
+OD measure;ZHAW2025-CW3802 - OD measure;8
+OD measure;ZHAW25-CW1501 - OD measure;8
+OD measure;ZHAW25-CW1502 - OD measure;8
+OD measure;ZHAW25-CW1901 - OD measure;8
+OD measure;ZHAW25-CW1902 - OD measure;8
+OD measure;ZHAW25-CW1903 - OD measure;8
+OD measure;ZHAW2025-CW1001 - OD measure;7
+OD measure;ZHAW2025-CW2501 - OD measure;7
+OD measure;ZHAW2025-CW2502 - OD measure;7
+OD measure;ZHAW2025-CW2901 - OD measure;7
+OD measure;ZHAW2025-CW2902 - OD measure;7
+OD measure;ZHAW2025-CW3401 - OD measure;7
+OD measure;ZHAW2025-CW3402 - OD measure;7
+OD measure;ZHAW2025-CW3403 - OD measure;7
+OD measure;ZHAW25-CW1301 - OD measure;7
+OD measure;ZHAW25-CW1805 - OD measure;5
+OD measure;ZHAW25-CW1806 - OD measure;5
+OD measure;ZHAW25-CW1807 - OD measure;5
+OD measure;ZHAW25-CW1808 - OD measure;5
+OD measure;ZHAW25-CW1905 - OD measure;5
+OD measure;ZHAW25-CW1906 - OD measure;5
+OD measure;ZHAW25-CW1907 - OD measure;5
+OD measure;ZHAW2025-CW2611 - OD measure;4
+OD measure;ZHAW2025-CW2613 - OD measure;4
+OD measure;ZHAW2025-CW2614 - OD measure;4
+OD measure;ZHAW2025-CW2612 - OD measure;3
+OD pred;ZHAW25-CW1201 - OD pred;25
+OD pred;ZHAW25-CW1202 - OD pred;22
+OD pred;ZHAW25-CW1904 - OD pred;18
+OD pred;ZHAW2025-CW3003 - OD pred;16
+OD pred;ZHAW2025-CW0801 - OD pred;13
+OD pred;ZHAW2025-CW0803 - OD pred;13
+OD pred;ZHAW25-CW1401 - OD pred;13
+OD pred;ZHAW25-CW1402 - OD pred;13
+OD pred;ZHAW2025-CW3404 - OD pred;12
+OD pred;ZHAW2025-CW0901 - OD pred;11
+OD pred;ZHAW2025-CW0903 - OD pred;11
+OD pred;ZHAW2025-CW1002 - OD pred;11
+OD pred;ZHAW2025-CW1003 - OD pred;11
+OD pred;ZHAW2025-CW3204 - OD pred;11
+OD pred;ZHAW2025-CW0902 - OD pred;10
+OD pred;ZHAW2025-CW0802 - OD pred;8
+OD pred;ZHAW2025-CW2601 - OD pred;8
+OD pred;ZHAW2025-CW2602 - OD pred;8
+OD pred;ZHAW2025-CW2801 - OD pred;8
+OD pred;ZHAW2025-CW2802 - OD pred;8
+OD pred;ZHAW2025-CW3801 - OD pred;8
+OD pred;ZHAW2025-CW3802 - OD pred;8
+OD pred;ZHAW25-CW1501 - OD pred;8
+OD pred;ZHAW25-CW1502 - OD pred;8
+OD pred;ZHAW25-CW1901 - OD pred;8
+OD pred;ZHAW25-CW1902 - OD pred;8
+OD pred;ZHAW25-CW1903 - OD pred;8
+OD pred;ZHAW2025-CW1001 - OD pred;7
+OD pred;ZHAW2025-CW2501 - OD pred;7
+OD pred;ZHAW2025-CW2502 - OD pred;7
+OD pred;ZHAW2025-CW2901 - OD pred;7
+OD pred;ZHAW2025-CW2902 - OD pred;7
+OD pred;ZHAW2025-CW3401 - OD pred;7
+OD pred;ZHAW2025-CW3402 - OD pred;7
+OD pred;ZHAW2025-CW3403 - OD pred;7
+OD pred;ZHAW25-CW1301 - OD pred;7
+OD pred;ZHAW25-CW1805 - OD pred;5
+OD pred;ZHAW25-CW1806 - OD pred;5
+OD pred;ZHAW25-CW1807 - OD pred;5
+OD pred;ZHAW25-CW1808 - OD pred;5
+OD pred;ZHAW25-CW1905 - OD pred;5
+OD pred;ZHAW25-CW1906 - OD pred;5
+OD pred;ZHAW25-CW1907 - OD pred;5
+OD pred;ZHAW2025-CW2611 - OD pred;4
+OD pred;ZHAW2025-CW2613 - OD pred;4
+OD pred;ZHAW2025-CW2614 - OD pred;4
+OD pred;ZHAW2025-CW2612 - OD pred;3
+OD_calibrated;ZHAW2025-CW2801 - OD_calibrated;73
+OD_calibrated;ZHAW2025-CW2802 - OD_calibrated;73
+OD_calibrated;ZHAW2025-CW2901 - OD_calibrated;72
+OD_calibrated;ZHAW2025-CW2902 - OD_calibrated;72
+OD_calibrated;ZHAW2025-CW2502 - OD_calibrated;69
+OD_calibrated;ZHAW2025-CW3801 - OD_calibrated;55
+OD_calibrated;ZHAW2025-CW3802 - OD_calibrated;55
+Off-gas CO2%;ZHAW25-CW1805 - Off-gas CO2%;24889
+Off-gas CO2%;ZHAW25-CW1806 - Off-gas CO2%;24889
+Off-gas CO2%;ZHAW25-CW1807 - Off-gas CO2%;24889
+Off-gas CO2%;ZHAW25-CW1808 - Off-gas CO2%;24889
+Off-gas CO2%;ZHAW25-CW1202 - Off-gas CO2%;20103
+Off-gas CO2%;ZHAW25-CW1201 - Off-gas CO2%;14072
+Off-gas CO2%;ZHAW2025-CW3003 - Off-gas CO2%;13015
+Off-gas CO2%;ZHAW25-CW1904 - Off-gas CO2%;12992
+Off-gas CO2%;ZHAW25-CW1401 - Off-gas CO2%;9982
+Off-gas CO2%;ZHAW25-CW1402 - Off-gas CO2%;9982
+Off-gas CO2%;ZHAW2025-CW0901 - Off-gas CO2%;9921
+Off-gas CO2%;ZHAW2025-CW0903 - Off-gas CO2%;9921
+Off-gas CO2%;ZHAW2025-CW0902 - Off-gas CO2%;9908
+Off-gas CO2%;ZHAW2025-CW3204 - Off-gas CO2%;9888
+Off-gas CO2%;ZHAW2025-CW0801 - Off-gas CO2%;9749
+Off-gas CO2%;ZHAW2025-CW0803 - Off-gas CO2%;9749
+Off-gas CO2%;ZHAW2025-CW1002 - Off-gas CO2%;8091
+Off-gas CO2%;ZHAW2025-CW1003 - Off-gas CO2%;8091
+Off-gas CO2%;ZHAW25-CW1301 - Off-gas CO2%;5239
+Off-gas CO2%;ZHAW25-CW1501 - Off-gas CO2%;4592
+Off-gas CO2%;ZHAW25-CW1502 - Off-gas CO2%;4592
+Off-gas CO2%;ZHAW2025-CW0802 - Off-gas CO2%;4500
+Off-gas CO2%;ZHAW2025-CW2602 - Off-gas CO2%;4433
+Off-gas CO2%;ZHAW2025-CW2601 - Off-gas CO2%;4432
+Off-gas CO2%;ZHAW25-CW1901 - Off-gas CO2%;4342
+Off-gas CO2%;ZHAW25-CW1903 - Off-gas CO2%;4341
+Off-gas CO2%;ZHAW25-CW1902 - Off-gas CO2%;4340
+Off-gas CO2%;ZHAW2025-CW2611 - Off-gas CO2%;4290
+Off-gas CO2%;ZHAW2025-CW2612 - Off-gas CO2%;4290
+Off-gas CO2%;ZHAW2025-CW2613 - Off-gas CO2%;4290
+Off-gas CO2%;ZHAW2025-CW2614 - Off-gas CO2%;4290
+Off-gas CO2%;ZHAW25-CW1907 - Off-gas CO2%;4251
+Off-gas CO2%;ZHAW25-CW1905 - Off-gas CO2%;4250
+Off-gas CO2%;ZHAW25-CW1906 - Off-gas CO2%;4250
+Off-gas CO2%;ZHAW2025-CW3401 - Off-gas CO2%;4243
+Off-gas CO2%;ZHAW2025-CW3402 - Off-gas CO2%;4242
+Off-gas CO2%;ZHAW2025-CW3403 - Off-gas CO2%;4241
+Off-gas CO2%;ZHAW2025-CW3404 - Off-gas CO2%;4241
+Off-gas CO2%;ZHAW2025-CW1001 - Off-gas CO2%;4169
+Off-gas CO2%;ZHAW2025-CW3002 - Off-gas CO2%;2847
+Off-gas CO2%;ZHAW2025-CW3001 - Off-gas CO2%;2846
+Off-gas O2%;ZHAW25-CW1805 - Off-gas O2%;24889
+Off-gas O2%;ZHAW25-CW1806 - Off-gas O2%;24889
+Off-gas O2%;ZHAW25-CW1807 - Off-gas O2%;24889
+Off-gas O2%;ZHAW25-CW1808 - Off-gas O2%;24889
+Off-gas O2%;ZHAW25-CW1202 - Off-gas O2%;20103
+Off-gas O2%;ZHAW25-CW1201 - Off-gas O2%;14072
+Off-gas O2%;ZHAW2025-CW3003 - Off-gas O2%;13015
+Off-gas O2%;ZHAW25-CW1904 - Off-gas O2%;12992
+Off-gas O2%;ZHAW25-CW1401 - Off-gas O2%;9982
+Off-gas O2%;ZHAW25-CW1402 - Off-gas O2%;9982
+Off-gas O2%;ZHAW2025-CW0901 - Off-gas O2%;9921
+Off-gas O2%;ZHAW2025-CW0903 - Off-gas O2%;9921
+Off-gas O2%;ZHAW2025-CW0902 - Off-gas O2%;9908
+Off-gas O2%;ZHAW2025-CW3204 - Off-gas O2%;9888
+Off-gas O2%;ZHAW2025-CW0801 - Off-gas O2%;9749
+Off-gas O2%;ZHAW2025-CW0803 - Off-gas O2%;9749
+Off-gas O2%;ZHAW2025-CW1002 - Off-gas O2%;8091
+Off-gas O2%;ZHAW2025-CW1003 - Off-gas O2%;8091
+Off-gas O2%;ZHAW25-CW1301 - Off-gas O2%;5239
+Off-gas O2%;ZHAW25-CW1501 - Off-gas O2%;4592
+Off-gas O2%;ZHAW25-CW1502 - Off-gas O2%;4592
+Off-gas O2%;ZHAW2025-CW0802 - Off-gas O2%;4500
+Off-gas O2%;ZHAW2025-CW2602 - Off-gas O2%;4433
+Off-gas O2%;ZHAW2025-CW2601 - Off-gas O2%;4432
+Off-gas O2%;ZHAW25-CW1901 - Off-gas O2%;4342
+Off-gas O2%;ZHAW25-CW1903 - Off-gas O2%;4341
+Off-gas O2%;ZHAW25-CW1902 - Off-gas O2%;4340
+Off-gas O2%;ZHAW2025-CW2611 - Off-gas O2%;4290
+Off-gas O2%;ZHAW2025-CW2612 - Off-gas O2%;4290
+Off-gas O2%;ZHAW2025-CW2613 - Off-gas O2%;4290
+Off-gas O2%;ZHAW2025-CW2614 - Off-gas O2%;4290
+Off-gas O2%;ZHAW25-CW1907 - Off-gas O2%;4251
+Off-gas O2%;ZHAW25-CW1905 - Off-gas O2%;4250
+Off-gas O2%;ZHAW25-CW1906 - Off-gas O2%;4250
+Off-gas O2%;ZHAW2025-CW3401 - Off-gas O2%;4243
+Off-gas O2%;ZHAW2025-CW3402 - Off-gas O2%;4242
+Off-gas O2%;ZHAW2025-CW3403 - Off-gas O2%;4241
+Off-gas O2%;ZHAW2025-CW3404 - Off-gas O2%;4241
+Off-gas O2%;ZHAW2025-CW1001 - Off-gas O2%;4169
+Off-gas O2%;ZHAW2025-CW3002 - Off-gas O2%;2847
+Off-gas O2%;ZHAW2025-CW3001 - Off-gas O2%;2846
+Osm [mOsm/kg];ZHAW25-CW1201 - Osm [mOsm/kg];25
+Osm [mOsm/kg];ZHAW25-CW1202 - Osm [mOsm/kg];22
+Osm [mOsm/kg];ZHAW25-CW1904 - Osm [mOsm/kg];18
+Osm [mOsm/kg];ZHAW2025-CW3003 - Osm [mOsm/kg];16
+Osm [mOsm/kg];ZHAW2025-CW0801 - Osm [mOsm/kg];13
+Osm [mOsm/kg];ZHAW2025-CW0803 - Osm [mOsm/kg];13
+Osm [mOsm/kg];ZHAW25-CW1401 - Osm [mOsm/kg];13
+Osm [mOsm/kg];ZHAW25-CW1402 - Osm [mOsm/kg];13
+Osm [mOsm/kg];ZHAW2025-CW3204 - Osm [mOsm/kg];12
+Osm [mOsm/kg];ZHAW2025-CW3404 - Osm [mOsm/kg];12
+Osm [mOsm/kg];ZHAW2025-CW0901 - Osm [mOsm/kg];11
+Osm [mOsm/kg];ZHAW2025-CW0903 - Osm [mOsm/kg];11
+Osm [mOsm/kg];ZHAW2025-CW1002 - Osm [mOsm/kg];11
+Osm [mOsm/kg];ZHAW2025-CW1003 - Osm [mOsm/kg];11
+Osm [mOsm/kg];ZHAW2025-CW0902 - Osm [mOsm/kg];10
+Osm [mOsm/kg];ZHAW2025-CW0802 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW2601 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW2602 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW2801 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW2802 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW3801 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW3802 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW25-CW1501 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW25-CW1502 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW25-CW1901 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW25-CW1902 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW25-CW1903 - Osm [mOsm/kg];8
+Osm [mOsm/kg];ZHAW2025-CW1001 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW2501 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW2502 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW2901 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW2902 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW3401 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW3402 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW2025-CW3403 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW25-CW1301 - Osm [mOsm/kg];7
+Osm [mOsm/kg];ZHAW25-CW1805 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1806 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1807 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1808 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1905 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1906 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW25-CW1907 - Osm [mOsm/kg];5
+Osm [mOsm/kg];ZHAW2025-CW2611 - Osm [mOsm/kg];4
+Osm [mOsm/kg];ZHAW2025-CW2613 - Osm [mOsm/kg];4
+Osm [mOsm/kg];ZHAW2025-CW2614 - Osm [mOsm/kg];4
+Osm [mOsm/kg];ZHAW2025-CW2612 - Osm [mOsm/kg];3
+Peak diameter [µm];ZHAW25-CW1201 - Peak diameter [µm];25
+Peak diameter [µm];ZHAW25-CW1202 - Peak diameter [µm];22
+Peak diameter [µm];ZHAW25-CW1904 - Peak diameter [µm];18
+Peak diameter [µm];ZHAW2025-CW3003 - Peak diameter [µm];16
+Peak diameter [µm];ZHAW25-CW1401 - Peak diameter [µm];13
+Peak diameter [µm];ZHAW25-CW1402 - Peak diameter [µm];13
+Peak diameter [µm];ZHAW2025-CW3204 - Peak diameter [µm];12
+Peak diameter [µm];ZHAW2025-CW3404 - Peak diameter [µm];12
+Peak diameter [µm];ZHAW2025-CW0901 - Peak diameter [µm];11
+Peak diameter [µm];ZHAW2025-CW0903 - Peak diameter [µm];11
+Peak diameter [µm];ZHAW2025-CW1002 - Peak diameter [µm];11
+Peak diameter [µm];ZHAW2025-CW1003 - Peak diameter [µm];11
+Peak diameter [µm];ZHAW2025-CW0902 - Peak diameter [µm];10
+Peak diameter [µm];ZHAW2025-CW2601 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW2602 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW2801 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW2802 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW3801 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW3802 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW25-CW1501 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW25-CW1502 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW25-CW1901 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW25-CW1902 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW25-CW1903 - Peak diameter [µm];8
+Peak diameter [µm];ZHAW2025-CW1001 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW2501 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW2502 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW2901 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW2902 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW3401 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW3402 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW2025-CW3403 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW25-CW1301 - Peak diameter [µm];7
+Peak diameter [µm];ZHAW25-CW1805 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1806 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1807 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1808 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1905 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1906 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW25-CW1907 - Peak diameter [µm];5
+Peak diameter [µm];ZHAW2025-CW2611 - Peak diameter [µm];4
+Peak diameter [µm];ZHAW2025-CW2613 - Peak diameter [µm];4
+Peak diameter [µm];ZHAW2025-CW2614 - Peak diameter [µm];4
+Peak diameter [µm];ZHAW2025-CW2612 - Peak diameter [µm];3
+Peak diameter [Âµm];ZHAW2025-CW0801 - Peak diameter [Âµm];13
+Peak diameter [Âµm];ZHAW2025-CW0803 - Peak diameter [Âµm];13
+Peak diameter [Âµm];ZHAW2025-CW0802 - Peak diameter [Âµm];8
+Phase;ZHAW25-CW1805 - Phase;24889
+Phase;ZHAW25-CW1806 - Phase;24889
+Phase;ZHAW25-CW1807 - Phase;24889
+Phase;ZHAW25-CW1808 - Phase;24889
+Phase;ZHAW25-CW1202 - Phase;20105
+Phase;ZHAW25-CW1201 - Phase;14128
+Phase;ZHAW25-CW1904 - Phase;13036
+Phase;ZHAW2025-CW3001 - Phase;13017
+Phase;ZHAW2025-CW3002 - Phase;13017
+Phase;ZHAW2025-CW3003 - Phase;13017
+Phase;ZHAW25-CW1401 - Phase;9986
+Phase;ZHAW25-CW1402 - Phase;9985
+Phase;ZHAW2025-CW0901 - Phase;9922
+Phase;ZHAW2025-CW0902 - Phase;9922
+Phase;ZHAW2025-CW0903 - Phase;9922
+Phase;ZHAW2025-CW3204 - Phase;9912
+Phase;ZHAW2025-CW0801 - Phase;9842
+Phase;ZHAW2025-CW0803 - Phase;9842
+Phase;ZHAW2025-CW1001 - Phase;8125
+Phase;ZHAW2025-CW1002 - Phase;8099
+Phase;ZHAW2025-CW1003 - Phase;8099
+Phase;ZHAW25-CW1301 - Phase;5250
+Phase;ZHAW25-CW1501 - Phase;4593
+Phase;ZHAW25-CW1502 - Phase;4593
+Phase;ZHAW2025-CW0802 - Phase;4500
+Phase;ZHAW2025-CW2601 - Phase;4444
+Phase;ZHAW2025-CW2602 - Phase;4444
+Phase;ZHAW2025-CW3801 - Phase;4427
+Phase;ZHAW2025-CW3802 - Phase;4426
+Phase;ZHAW25-CW1901 - Phase;4375
+Phase;ZHAW25-CW1902 - Phase;4374
+Phase;ZHAW25-CW1903 - Phase;4374
+Phase;ZHAW2025-CW2801 - Phase;4342
+Phase;ZHAW2025-CW2802 - Phase;4342
+Phase;ZHAW2025-CW2611 - Phase;4291
+Phase;ZHAW2025-CW2612 - Phase;4291
+Phase;ZHAW2025-CW2613 - Phase;4291
+Phase;ZHAW2025-CW2614 - Phase;4291
+Phase;ZHAW25-CW1905 - Phase;4285
+Phase;ZHAW25-CW1906 - Phase;4285
+Phase;ZHAW25-CW1907 - Phase;4285
+Phase;ZHAW2025-CW2901 - Phase;4281
+Phase;ZHAW2025-CW2902 - Phase;4281
+Phase;ZHAW2025-CW2502 - Phase;4245
+Phase;ZHAW2025-CW3401 - Phase;4244
+Phase;ZHAW2025-CW3402 - Phase;4244
+Phase;ZHAW2025-CW3403 - Phase;4243
+Phase;ZHAW2025-CW3404 - Phase;4243
+Phase;ZHAW2025-CW2501 - Phase;4232
+Phase Time [sec];ZHAW2025-CW3801 - Phase Time [sec];4427
+Phase Time [sec];ZHAW2025-CW3802 - Phase Time [sec];4426
+Phase Time [sec];ZHAW2025-CW2801 - Phase Time [sec];4342
+Phase Time [sec];ZHAW2025-CW2802 - Phase Time [sec];4342
+Phase Time [sec];ZHAW2025-CW2901 - Phase Time [sec];4281
+Phase Time [sec];ZHAW2025-CW2902 - Phase Time [sec];4281
+Phase Time [sec];ZHAW2025-CW2502 - Phase Time [sec];4245
+Phase Time [sec];ZHAW2025-CW2501 - Phase Time [sec];4232
+Sampling events;ZHAW25-CW1201 - Sampling events;24
+Sampling events;ZHAW25-CW1202 - Sampling events;24
+Sampling events;ZHAW25-CW1904 - Sampling events;16
+Sampling events;ZHAW2025-CW3003 - Sampling events;15
+Sampling events;ZHAW2025-CW0801 - Sampling events;12
+Sampling events;ZHAW2025-CW0803 - Sampling events;12
+Sampling events;ZHAW25-CW1401 - Sampling events;12
+Sampling events;ZHAW25-CW1402 - Sampling events;12
+Sampling events;ZHAW2025-CW3204 - Sampling events;11
+Sampling events;ZHAW2025-CW0901 - Sampling events;10
+Sampling events;ZHAW2025-CW0902 - Sampling events;10
+Sampling events;ZHAW2025-CW0903 - Sampling events;10
+Sampling events;ZHAW25-CW1502 - Sampling events;10
+Sampling events;ZHAW25-CW1501 - Sampling events;9
+Sampling events;ZHAW2025-CW0802 - Sampling events;7
+Sampling events;ZHAW2025-CW2601 - Sampling events;7
+Sampling events;ZHAW2025-CW2602 - Sampling events;7
+Sampling events;ZHAW25-CW1901 - Sampling events;7
+Sampling events;ZHAW25-CW1902 - Sampling events;7
+Sampling events;ZHAW25-CW1903 - Sampling events;7
+Sampling events;ZHAW2025-CW1001 - Sampling events;6
+Sampling events;ZHAW2025-CW1002 - Sampling events;6
+Sampling events;ZHAW2025-CW3401 - Sampling events;6
+Sampling events;ZHAW2025-CW3402 - Sampling events;6
+Sampling events;ZHAW2025-CW3403 - Sampling events;6
+Sampling events;ZHAW2025-CW3404 - Sampling events;6
+Sampling events;ZHAW25-CW1301 - Sampling events;4
+Sampling events;ZHAW25-CW1905 - Sampling events;4
+Sampling events;ZHAW25-CW1906 - Sampling events;4
+Sampling events;ZHAW25-CW1907 - Sampling events;4
+Sampling events;ZHAW2025-CW2611 - Sampling events;3
+Sampling events;ZHAW2025-CW2613 - Sampling events;3
+Sampling events;ZHAW2025-CW2614 - Sampling events;3
+Sampling events;ZHAW2025-CW3001 - Sampling events;3
+Sampling events;ZHAW2025-CW3002 - Sampling events;3
+Sampling events;ZHAW25-CW1805 - Sampling events;3
+Sampling events;ZHAW25-CW1806 - Sampling events;3
+Sampling events;ZHAW25-CW1807 - Sampling events;3
+Sampling events;ZHAW25-CW1808 - Sampling events;3
+Sampling events;ZHAW2025-CW2612 - Sampling events;2
+Stir speed [rpm];ZHAW25-CW1805 - Stir speed [rpm];24889
+Stir speed [rpm];ZHAW25-CW1806 - Stir speed [rpm];24889
+Stir speed [rpm];ZHAW25-CW1807 - Stir speed [rpm];24889
+Stir speed [rpm];ZHAW25-CW1808 - Stir speed [rpm];24889
+Stir speed [rpm];ZHAW25-CW1202 - Stir speed [rpm];20103
+Stir speed [rpm];ZHAW25-CW1201 - Stir speed [rpm];14072
+Stir speed [rpm];ZHAW2025-CW3003 - Stir speed [rpm];13015
+Stir speed [rpm];ZHAW25-CW1904 - Stir speed [rpm];12992
+Stir speed [rpm];ZHAW25-CW1401 - Stir speed [rpm];9982
+Stir speed [rpm];ZHAW25-CW1402 - Stir speed [rpm];9982
+Stir speed [rpm];ZHAW2025-CW0901 - Stir speed [rpm];9921
+Stir speed [rpm];ZHAW2025-CW0903 - Stir speed [rpm];9921
+Stir speed [rpm];ZHAW2025-CW0902 - Stir speed [rpm];9908
+Stir speed [rpm];ZHAW2025-CW3204 - Stir speed [rpm];9888
+Stir speed [rpm];ZHAW2025-CW0801 - Stir speed [rpm];9749
+Stir speed [rpm];ZHAW2025-CW0803 - Stir speed [rpm];9749
+Stir speed [rpm];ZHAW2025-CW1002 - Stir speed [rpm];8091
+Stir speed [rpm];ZHAW2025-CW1003 - Stir speed [rpm];8091
+Stir speed [rpm];ZHAW25-CW1301 - Stir speed [rpm];5239
+Stir speed [rpm];ZHAW25-CW1501 - Stir speed [rpm];4592
+Stir speed [rpm];ZHAW25-CW1502 - Stir speed [rpm];4592
+Stir speed [rpm];ZHAW2025-CW0802 - Stir speed [rpm];4500
+Stir speed [rpm];ZHAW2025-CW2602 - Stir speed [rpm];4433
+Stir speed [rpm];ZHAW2025-CW2601 - Stir speed [rpm];4432
+Stir speed [rpm];ZHAW25-CW1901 - Stir speed [rpm];4342
+Stir speed [rpm];ZHAW25-CW1903 - Stir speed [rpm];4341
+Stir speed [rpm];ZHAW25-CW1902 - Stir speed [rpm];4340
+Stir speed [rpm];ZHAW2025-CW2611 - Stir speed [rpm];4290
+Stir speed [rpm];ZHAW2025-CW2612 - Stir speed [rpm];4290
+Stir speed [rpm];ZHAW2025-CW2613 - Stir speed [rpm];4290
+Stir speed [rpm];ZHAW2025-CW2614 - Stir speed [rpm];4290
+Stir speed [rpm];ZHAW25-CW1907 - Stir speed [rpm];4251
+Stir speed [rpm];ZHAW25-CW1905 - Stir speed [rpm];4250
+Stir speed [rpm];ZHAW25-CW1906 - Stir speed [rpm];4250
+Stir speed [rpm];ZHAW2025-CW3401 - Stir speed [rpm];4243
+Stir speed [rpm];ZHAW2025-CW3402 - Stir speed [rpm];4242
+Stir speed [rpm];ZHAW2025-CW3403 - Stir speed [rpm];4241
+Stir speed [rpm];ZHAW2025-CW3404 - Stir speed [rpm];4241
+Stir speed [rpm];ZHAW2025-CW1001 - Stir speed [rpm];4169
+Stir speed [rpm];ZHAW2025-CW3002 - Stir speed [rpm];2847
+Stir speed [rpm];ZHAW2025-CW3001 - Stir speed [rpm];2846
+Stirrer [1/min];ZHAW2025-CW3801 - Stirrer [1/min];4427
+Stirrer [1/min];ZHAW2025-CW3802 - Stirrer [1/min];4426
+Stirrer [1/min];ZHAW2025-CW2801 - Stirrer [1/min];4342
+Stirrer [1/min];ZHAW2025-CW2802 - Stirrer [1/min];4342
+Stirrer [1/min];ZHAW2025-CW2901 - Stirrer [1/min];4281
+Stirrer [1/min];ZHAW2025-CW2902 - Stirrer [1/min];4281
+Stirrer [1/min];ZHAW2025-CW2502 - Stirrer [1/min];4245
+Stirrer [1/min];ZHAW2025-CW2501 - Stirrer [1/min];4232
+Temperature [°C];ZHAW25-CW1805 - Temperature [°C];24889
+Temperature [°C];ZHAW25-CW1806 - Temperature [°C];24889
+Temperature [°C];ZHAW25-CW1807 - Temperature [°C];24889
+Temperature [°C];ZHAW25-CW1808 - Temperature [°C];24889
+Temperature [°C];ZHAW25-CW1202 - Temperature [°C];20103
+Temperature [°C];ZHAW25-CW1201 - Temperature [°C];14072
+Temperature [°C];ZHAW2025-CW3003 - Temperature [°C];13015
+Temperature [°C];ZHAW25-CW1904 - Temperature [°C];12992
+Temperature [°C];ZHAW25-CW1401 - Temperature [°C];9982
+Temperature [°C];ZHAW25-CW1402 - Temperature [°C];9982
+Temperature [°C];ZHAW2025-CW0901 - Temperature [°C];9921
+Temperature [°C];ZHAW2025-CW0903 - Temperature [°C];9921
+Temperature [°C];ZHAW2025-CW0902 - Temperature [°C];9908
+Temperature [°C];ZHAW2025-CW3204 - Temperature [°C];9888
+Temperature [°C];ZHAW2025-CW0801 - Temperature [°C];9749
+Temperature [°C];ZHAW2025-CW0803 - Temperature [°C];9749
+Temperature [°C];ZHAW2025-CW1002 - Temperature [°C];8091
+Temperature [°C];ZHAW2025-CW1003 - Temperature [°C];8091
+Temperature [°C];ZHAW25-CW1301 - Temperature [°C];5239
+Temperature [°C];ZHAW25-CW1501 - Temperature [°C];4592
+Temperature [°C];ZHAW25-CW1502 - Temperature [°C];4592
+Temperature [°C];ZHAW2025-CW0802 - Temperature [°C];4500
+Temperature [°C];ZHAW2025-CW2602 - Temperature [°C];4433
+Temperature [°C];ZHAW2025-CW2601 - Temperature [°C];4432
+Temperature [°C];ZHAW2025-CW3801 - Temperature [°C];4427
+Temperature [°C];ZHAW2025-CW3802 - Temperature [°C];4426
+Temperature [°C];ZHAW2025-CW2801 - Temperature [°C];4342
+Temperature [°C];ZHAW2025-CW2802 - Temperature [°C];4342
+Temperature [°C];ZHAW25-CW1901 - Temperature [°C];4342
+Temperature [°C];ZHAW25-CW1903 - Temperature [°C];4341
+Temperature [°C];ZHAW25-CW1902 - Temperature [°C];4340
+Temperature [°C];ZHAW2025-CW2611 - Temperature [°C];4290
+Temperature [°C];ZHAW2025-CW2612 - Temperature [°C];4290
+Temperature [°C];ZHAW2025-CW2613 - Temperature [°C];4290
+Temperature [°C];ZHAW2025-CW2614 - Temperature [°C];4290
+Temperature [°C];ZHAW2025-CW2901 - Temperature [°C];4281
+Temperature [°C];ZHAW2025-CW2902 - Temperature [°C];4281
+Temperature [°C];ZHAW25-CW1907 - Temperature [°C];4251
+Temperature [°C];ZHAW25-CW1905 - Temperature [°C];4250
+Temperature [°C];ZHAW25-CW1906 - Temperature [°C];4250
+Temperature [°C];ZHAW2025-CW3401 - Temperature [°C];4243
+Temperature [°C];ZHAW2025-CW3402 - Temperature [°C];4242
+Temperature [°C];ZHAW2025-CW2502 - Temperature [°C];4241
+Temperature [°C];ZHAW2025-CW3403 - Temperature [°C];4241
+Temperature [°C];ZHAW2025-CW3404 - Temperature [°C];4241
+Temperature [°C];ZHAW2025-CW2501 - Temperature [°C];4232
+Temperature [°C];ZHAW2025-CW1001 - Temperature [°C];4169
+Temperature [°C];ZHAW2025-CW3002 - Temperature [°C];2847
+Temperature [°C];ZHAW2025-CW3001 - Temperature [°C];2846
+Temperature [Ã°C];ZHAW2025-CW2502 - Temperature [Ã°C];4241
+Total gas flow [mL/min];ZHAW25-CW1805 - Total gas flow [mL/min];24889
+Total gas flow [mL/min];ZHAW25-CW1806 - Total gas flow [mL/min];24889
+Total gas flow [mL/min];ZHAW25-CW1807 - Total gas flow [mL/min];24889
+Total gas flow [mL/min];ZHAW25-CW1808 - Total gas flow [mL/min];24889
+Total gas flow [mL/min];ZHAW25-CW1202 - Total gas flow [mL/min];20105
+Total gas flow [mL/min];ZHAW25-CW1201 - Total gas flow [mL/min];14128
+Total gas flow [mL/min];ZHAW25-CW1904 - Total gas flow [mL/min];13036
+Total gas flow [mL/min];ZHAW2025-CW3003 - Total gas flow [mL/min];13017
+Total gas flow [mL/min];ZHAW25-CW1401 - Total gas flow [mL/min];9986
+Total gas flow [mL/min];ZHAW25-CW1402 - Total gas flow [mL/min];9985
+Total gas flow [mL/min];ZHAW2025-CW0901 - Total gas flow [mL/min];9922
+Total gas flow [mL/min];ZHAW2025-CW0902 - Total gas flow [mL/min];9922
+Total gas flow [mL/min];ZHAW2025-CW0903 - Total gas flow [mL/min];9922
+Total gas flow [mL/min];ZHAW2025-CW3204 - Total gas flow [mL/min];9912
+Total gas flow [mL/min];ZHAW2025-CW0803 - Total gas flow [mL/min];9764
+Total gas flow [mL/min];ZHAW2025-CW0801 - Total gas flow [mL/min];9763
+Total gas flow [mL/min];ZHAW2025-CW1002 - Total gas flow [mL/min];8099
+Total gas flow [mL/min];ZHAW2025-CW1003 - Total gas flow [mL/min];8099
+Total gas flow [mL/min];ZHAW25-CW1301 - Total gas flow [mL/min];5251
+Total gas flow [mL/min];ZHAW25-CW1501 - Total gas flow [mL/min];4593
+Total gas flow [mL/min];ZHAW25-CW1502 - Total gas flow [mL/min];4593
+Total gas flow [mL/min];ZHAW2025-CW0802 - Total gas flow [mL/min];4500
+Total gas flow [mL/min];ZHAW2025-CW2602 - Total gas flow [mL/min];4444
+Total gas flow [mL/min];ZHAW2025-CW2601 - Total gas flow [mL/min];4443
+Total gas flow [mL/min];ZHAW25-CW1901 - Total gas flow [mL/min];4375
+Total gas flow [mL/min];ZHAW25-CW1902 - Total gas flow [mL/min];4374
+Total gas flow [mL/min];ZHAW25-CW1903 - Total gas flow [mL/min];4374
+Total gas flow [mL/min];ZHAW2025-CW2611 - Total gas flow [mL/min];4291
+Total gas flow [mL/min];ZHAW2025-CW2612 - Total gas flow [mL/min];4291
+Total gas flow [mL/min];ZHAW2025-CW2613 - Total gas flow [mL/min];4291
+Total gas flow [mL/min];ZHAW2025-CW2614 - Total gas flow [mL/min];4291
+Total gas flow [mL/min];ZHAW25-CW1906 - Total gas flow [mL/min];4251
+Total gas flow [mL/min];ZHAW25-CW1907 - Total gas flow [mL/min];4251
+Total gas flow [mL/min];ZHAW25-CW1905 - Total gas flow [mL/min];4250
+Total gas flow [mL/min];ZHAW2025-CW3401 - Total gas flow [mL/min];4244
+Total gas flow [mL/min];ZHAW2025-CW3402 - Total gas flow [mL/min];4244
+Total gas flow [mL/min];ZHAW2025-CW3403 - Total gas flow [mL/min];4243
+Total gas flow [mL/min];ZHAW2025-CW3404 - Total gas flow [mL/min];4243
+Total gas flow [mL/min];ZHAW2025-CW1001 - Total gas flow [mL/min];4169
+Total gas flow [mL/min];ZHAW2025-CW3001 - Total gas flow [mL/min];2848
+Total gas flow [mL/min];ZHAW2025-CW3002 - Total gas flow [mL/min];2848
+TotalFlow [ml/min];ZHAW2025-CW3801 - TotalFlow [ml/min];4427
+TotalFlow [ml/min];ZHAW2025-CW3802 - TotalFlow [ml/min];4426
+TotalFlow [ml/min];ZHAW2025-CW2801 - TotalFlow [ml/min];4342
+TotalFlow [ml/min];ZHAW2025-CW2802 - TotalFlow [ml/min];4342
+TotalFlow [ml/min];ZHAW2025-CW2901 - TotalFlow [ml/min];4281
+TotalFlow [ml/min];ZHAW2025-CW2902 - TotalFlow [ml/min];4281
+TotalFlow [ml/min];ZHAW2025-CW2502 - TotalFlow [ml/min];4245
+TotalFlow [ml/min];ZHAW2025-CW2501 - TotalFlow [ml/min];4232
+Turbidity [-];ZHAW2025-CW3801 - Turbidity [-];4427
+Turbidity [-];ZHAW2025-CW3802 - Turbidity [-];4426
+Turbidity [-];ZHAW2025-CW2801 - Turbidity [-];4342
+Turbidity [-];ZHAW2025-CW2802 - Turbidity [-];4342
+Turbidity [-];ZHAW2025-CW2901 - Turbidity [-];4281
+Turbidity [-];ZHAW2025-CW2902 - Turbidity [-];4281
+Turbidity [-];ZHAW2025-CW2502 - Turbidity [-];4245
+Turbidity [-];ZHAW2025-CW2501 - Turbidity [-];4232
+Value Condition 1;ZHAW25-CW1202 - Value Condition 1;22
+Value Condition 1;ZHAW25-CW1904 - Value Condition 1;18
+Value Condition 1;ZHAW2025-CW3003 - Value Condition 1;16
+Value Condition 1;ZHAW25-CW1402 - Value Condition 1;13
+Value Condition 1;ZHAW2025-CW3404 - Value Condition 1;12
+Value Condition 1;ZHAW2025-CW3204 - Value Condition 1;11
+Value Condition 1;ZHAW2025-CW2602 - Value Condition 1;8
+Value Condition 1;ZHAW25-CW1502 - Value Condition 1;8
+Value Condition 1;ZHAW2025-CW3403 - Value Condition 1;7
+Value Condition 1;ZHAW25-CW1807 - Value Condition 1;5
+Value Condition 1;ZHAW25-CW1808 - Value Condition 1;5
+Value Condition 1;ZHAW25-CW1907 - Value Condition 1;5
+Value Condition 1;ZHAW2025-CW2613 - Value Condition 1;4
+Value Condition 1;ZHAW2025-CW2614 - Value Condition 1;4
+Value Condition 2;ZHAW25-CW1202 - Value Condition 2;22
+Value Condition 2;ZHAW25-CW1904 - Value Condition 2;18
+Value Condition 2;ZHAW2025-CW3003 - Value Condition 2;16
+Value Condition 2;ZHAW25-CW1402 - Value Condition 2;13
+Value Condition 2;ZHAW2025-CW3404 - Value Condition 2;12
+Value Condition 2;ZHAW2025-CW3204 - Value Condition 2;11
+Value Condition 2;ZHAW2025-CW2602 - Value Condition 2;8
+Value Condition 2;ZHAW25-CW1502 - Value Condition 2;8
+Value Condition 2;ZHAW2025-CW3403 - Value Condition 2;7
+Value Condition 2;ZHAW25-CW1807 - Value Condition 2;5
+Value Condition 2;ZHAW25-CW1808 - Value Condition 2;5
+Value Condition 2;ZHAW25-CW1907 - Value Condition 2;5
+Value Condition 2;ZHAW2025-CW2613 - Value Condition 2;4
+Value Condition 2;ZHAW2025-CW2614 - Value Condition 2;4
+Volume [mL];ZHAW25-CW1805 - Volume [mL];24889
+Volume [mL];ZHAW25-CW1806 - Volume [mL];24889
+Volume [mL];ZHAW25-CW1807 - Volume [mL];24889
+Volume [mL];ZHAW25-CW1808 - Volume [mL];24889
+Volume [mL];ZHAW25-CW1202 - Volume [mL];20105
+Volume [mL];ZHAW25-CW1201 - Volume [mL];14128
+Volume [mL];ZHAW25-CW1904 - Volume [mL];13036
+Volume [mL];ZHAW2025-CW3001 - Volume [mL];13017
+Volume [mL];ZHAW2025-CW3002 - Volume [mL];13017
+Volume [mL];ZHAW2025-CW3003 - Volume [mL];13017
+Volume [mL];ZHAW25-CW1401 - Volume [mL];9986
+Volume [mL];ZHAW25-CW1402 - Volume [mL];9985
+Volume [mL];ZHAW2025-CW0901 - Volume [mL];9922
+Volume [mL];ZHAW2025-CW0902 - Volume [mL];9922
+Volume [mL];ZHAW2025-CW0903 - Volume [mL];9922
+Volume [mL];ZHAW2025-CW3204 - Volume [mL];9912
+Volume [mL];ZHAW2025-CW0801 - Volume [mL];9842
+Volume [mL];ZHAW2025-CW0803 - Volume [mL];9842
+Volume [mL];ZHAW2025-CW1001 - Volume [mL];8125
+Volume [mL];ZHAW2025-CW1002 - Volume [mL];8099
+Volume [mL];ZHAW2025-CW1003 - Volume [mL];8099
+Volume [mL];ZHAW25-CW1301 - Volume [mL];5251
+Volume [mL];ZHAW25-CW1501 - Volume [mL];4593
+Volume [mL];ZHAW25-CW1502 - Volume [mL];4593
+Volume [mL];ZHAW2025-CW0802 - Volume [mL];4500
+Volume [mL];ZHAW2025-CW2601 - Volume [mL];4444
+Volume [mL];ZHAW2025-CW2602 - Volume [mL];4444
+Volume [mL];ZHAW25-CW1901 - Volume [mL];4375
+Volume [mL];ZHAW25-CW1902 - Volume [mL];4374
+Volume [mL];ZHAW25-CW1903 - Volume [mL];4374
+Volume [mL];ZHAW2025-CW2611 - Volume [mL];4291
+Volume [mL];ZHAW2025-CW2612 - Volume [mL];4291
+Volume [mL];ZHAW2025-CW2613 - Volume [mL];4291
+Volume [mL];ZHAW2025-CW2614 - Volume [mL];4291
+Volume [mL];ZHAW25-CW1905 - Volume [mL];4285
+Volume [mL];ZHAW25-CW1906 - Volume [mL];4285
+Volume [mL];ZHAW25-CW1907 - Volume [mL];4285
+Volume [mL];ZHAW2025-CW3401 - Volume [mL];4244
+Volume [mL];ZHAW2025-CW3402 - Volume [mL];4244
+Volume [mL];ZHAW2025-CW3403 - Volume [mL];4243
+Volume [mL];ZHAW2025-CW3404 - Volume [mL];4243
+pH;ZHAW25-CW1805 - pH;24889
+pH;ZHAW25-CW1806 - pH;24889
+pH;ZHAW25-CW1807 - pH;24889
+pH;ZHAW25-CW1808 - pH;24889
+pH;ZHAW25-CW1202 - pH;20103
+pH;ZHAW25-CW1201 - pH;14072
+pH;ZHAW2025-CW3003 - pH;13015
+pH;ZHAW25-CW1904 - pH;12992
+pH;ZHAW25-CW1401 - pH;9982
+pH;ZHAW25-CW1402 - pH;9982
+pH;ZHAW2025-CW0901 - pH;9921
+pH;ZHAW2025-CW0903 - pH;9921
+pH;ZHAW2025-CW0902 - pH;9908
+pH;ZHAW2025-CW3204 - pH;9888
+pH;ZHAW2025-CW0801 - pH;9749
+pH;ZHAW2025-CW0803 - pH;9749
+pH;ZHAW2025-CW1002 - pH;8091
+pH;ZHAW2025-CW1003 - pH;8091
+pH;ZHAW25-CW1301 - pH;5239
+pH;ZHAW25-CW1501 - pH;4592
+pH;ZHAW25-CW1502 - pH;4592
+pH;ZHAW2025-CW0802 - pH;4500
+pH;ZHAW2025-CW2602 - pH;4433
+pH;ZHAW2025-CW2601 - pH;4432
+pH;ZHAW25-CW1901 - pH;4342
+pH;ZHAW25-CW1903 - pH;4341
+pH;ZHAW25-CW1902 - pH;4340
+pH;ZHAW2025-CW2611 - pH;4290
+pH;ZHAW2025-CW2612 - pH;4290
+pH;ZHAW2025-CW2613 - pH;4290
+pH;ZHAW2025-CW2614 - pH;4290
+pH;ZHAW25-CW1907 - pH;4251
+pH;ZHAW25-CW1905 - pH;4250
+pH;ZHAW25-CW1906 - pH;4250
+pH;ZHAW2025-CW3401 - pH;4243
+pH;ZHAW2025-CW3402 - pH;4242
+pH;ZHAW2025-CW3403 - pH;4241
+pH;ZHAW2025-CW3404 - pH;4241
+pH;ZHAW2025-CW1001 - pH;4169
+pH;ZHAW2025-CW3002 - pH;2847
+pH;ZHAW2025-CW3001 - pH;2846
+pH [-];ZHAW2025-CW3801 - pH [-];4427
+pH [-];ZHAW2025-CW3802 - pH [-];4426
+pH [-];ZHAW2025-CW2801 - pH [-];4342
+pH [-];ZHAW2025-CW2802 - pH [-];4342
+pH [-];ZHAW2025-CW2901 - pH [-];4281
+pH [-];ZHAW2025-CW2902 - pH [-];4281
+pH [-];ZHAW2025-CW2502 - pH [-];4245
+pH [-];ZHAW2025-CW2501 - pH [-];4232
+pO2 [%];ZHAW2025-CW3801 - pO2 [%];4427
+pO2 [%];ZHAW2025-CW3802 - pO2 [%];4426
+pO2 [%];ZHAW2025-CW2801 - pO2 [%];4342
+pO2 [%];ZHAW2025-CW2802 - pO2 [%];4342
+pO2 [%];ZHAW2025-CW2901 - pO2 [%];4281
+pO2 [%];ZHAW2025-CW2902 - pO2 [%];4281
+pO2 [%];ZHAW2025-CW2502 - pO2 [%];4245
+pO2 [%];ZHAW2025-CW2501 - pO2 [%];4232
+td;ZHAW25-CW1201 - td;25
+td;ZHAW25-CW1202 - td;22
+td;ZHAW25-CW1904 - td;18
+td;ZHAW2025-CW3003 - td;16
+td;ZHAW2025-CW0801 - td;13
+td;ZHAW2025-CW0803 - td;13
+td;ZHAW25-CW1401 - td;13
+td;ZHAW25-CW1402 - td;13
+td;ZHAW2025-CW3404 - td;12
+td;ZHAW2025-CW0901 - td;11
+td;ZHAW2025-CW0903 - td;11
+td;ZHAW2025-CW1002 - td;11
+td;ZHAW2025-CW1003 - td;11
+td;ZHAW2025-CW0902 - td;10
+td;ZHAW2025-CW0802 - td;8
+td;ZHAW2025-CW2601 - td;8
+td;ZHAW2025-CW2602 - td;8
+td;ZHAW2025-CW2801 - td;8
+td;ZHAW2025-CW2802 - td;8
+td;ZHAW2025-CW3204 - td;8
+td;ZHAW2025-CW3801 - td;8
+td;ZHAW2025-CW3802 - td;8
+td;ZHAW25-CW1501 - td;8
+td;ZHAW25-CW1502 - td;8
+td;ZHAW25-CW1901 - td;8
+td;ZHAW25-CW1902 - td;8
+td;ZHAW25-CW1903 - td;8
+td;ZHAW2025-CW1001 - td;7
+td;ZHAW2025-CW2501 - td;7
+td;ZHAW2025-CW2502 - td;7
+td;ZHAW2025-CW2901 - td;7
+td;ZHAW2025-CW2902 - td;7
+td;ZHAW2025-CW3401 - td;7
+td;ZHAW2025-CW3402 - td;7
+td;ZHAW2025-CW3403 - td;7
+td;ZHAW25-CW1301 - td;7
+td;ZHAW25-CW1805 - td;5
+td;ZHAW25-CW1806 - td;5
+td;ZHAW25-CW1807 - td;5
+td;ZHAW25-CW1808 - td;5
+td;ZHAW25-CW1905 - td;5
+td;ZHAW25-CW1906 - td;5
+td;ZHAW25-CW1907 - td;5
+td;ZHAW2025-CW2611 - td;4
+td;ZHAW2025-CW2613 - td;4
+td;ZHAW2025-CW2614 - td;4
+td;ZHAW2025-CW2612 - td;3
+td.1;ZHAW25-CW1201 - td.1;25
+td.1;ZHAW25-CW1202 - td.1;22
+td.1;ZHAW25-CW1904 - td.1;18
+td.1;ZHAW2025-CW3003 - td.1;16
+td.1;ZHAW2025-CW0801 - td.1;13
+td.1;ZHAW2025-CW0803 - td.1;13
+td.1;ZHAW25-CW1401 - td.1;13
+td.1;ZHAW25-CW1402 - td.1;13
+td.1;ZHAW2025-CW3404 - td.1;12
+td.1;ZHAW2025-CW0901 - td.1;11
+td.1;ZHAW2025-CW0903 - td.1;11
+td.1;ZHAW2025-CW1002 - td.1;11
+td.1;ZHAW2025-CW1003 - td.1;11
+td.1;ZHAW2025-CW3204 - td.1;11
+td.1;ZHAW2025-CW0902 - td.1;10
+td.1;ZHAW2025-CW0802 - td.1;8
+td.1;ZHAW2025-CW2601 - td.1;8
+td.1;ZHAW2025-CW2602 - td.1;8
+td.1;ZHAW2025-CW2801 - td.1;8
+td.1;ZHAW2025-CW2802 - td.1;8
+td.1;ZHAW2025-CW3801 - td.1;8
+td.1;ZHAW2025-CW3802 - td.1;8
+td.1;ZHAW25-CW1501 - td.1;8
+td.1;ZHAW25-CW1502 - td.1;8
+td.1;ZHAW25-CW1901 - td.1;8
+td.1;ZHAW25-CW1902 - td.1;8
+td.1;ZHAW25-CW1903 - td.1;8
+td.1;ZHAW2025-CW1001 - td.1;7
+td.1;ZHAW2025-CW2501 - td.1;7
+td.1;ZHAW2025-CW2502 - td.1;7
+td.1;ZHAW2025-CW2901 - td.1;7
+td.1;ZHAW2025-CW2902 - td.1;7
+td.1;ZHAW2025-CW3401 - td.1;7
+td.1;ZHAW2025-CW3402 - td.1;7
+td.1;ZHAW2025-CW3403 - td.1;7
+td.1;ZHAW25-CW1301 - td.1;7
+td.1;ZHAW25-CW1805 - td.1;5
+td.1;ZHAW25-CW1806 - td.1;5
+td.1;ZHAW25-CW1807 - td.1;5
+td.1;ZHAW25-CW1808 - td.1;5
+td.1;ZHAW25-CW1905 - td.1;5
+td.1;ZHAW25-CW1906 - td.1;5
+td.1;ZHAW25-CW1907 - td.1;5
+td.1;ZHAW2025-CW2611 - td.1;4
+td.1;ZHAW2025-CW2613 - td.1;4
+td.1;ZHAW2025-CW2614 - td.1;4
+td.1;ZHAW2025-CW2612 - td.1;3
+turbidity_AU;ZHAW2025-CW2801 - turbidity_AU;73
+turbidity_AU;ZHAW2025-CW2802 - turbidity_AU;73
+turbidity_AU;ZHAW2025-CW2901 - turbidity_AU;72
+turbidity_AU;ZHAW2025-CW2902 - turbidity_AU;72
+turbidity_AU;ZHAW2025-CW2502 - turbidity_AU;69
+turbidity_AU;ZHAW2025-CW3801 - turbidity_AU;55
+turbidity_AU;ZHAW2025-CW3802 - turbidity_AU;55
+µ (Casy);ZHAW2025-CW2602 - µ (Casy);8
+µ (Cellcount);ZHAW25-CW1201 - µ (Cellcount);25
+µ (Cellcount);ZHAW25-CW1202 - µ (Cellcount);22
+µ (Cellcount);ZHAW25-CW1904 - µ (Cellcount);18
+µ (Cellcount);ZHAW2025-CW3003 - µ (Cellcount);16
+µ (Cellcount);ZHAW25-CW1401 - µ (Cellcount);13
+µ (Cellcount);ZHAW25-CW1402 - µ (Cellcount);13
+µ (Cellcount);ZHAW2025-CW3404 - µ (Cellcount);12
+µ (Cellcount);ZHAW2025-CW0901 - µ (Cellcount);11
+µ (Cellcount);ZHAW2025-CW0903 - µ (Cellcount);11
+µ (Cellcount);ZHAW2025-CW1002 - µ (Cellcount);11
+µ (Cellcount);ZHAW2025-CW1003 - µ (Cellcount);11
+µ (Cellcount);ZHAW2025-CW0902 - µ (Cellcount);10
+µ (Cellcount);ZHAW2025-CW2601 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW2801 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW2802 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW3204 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW3801 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW3802 - µ (Cellcount);8
+µ (Cellcount);ZHAW25-CW1501 - µ (Cellcount);8
+µ (Cellcount);ZHAW25-CW1502 - µ (Cellcount);8
+µ (Cellcount);ZHAW25-CW1901 - µ (Cellcount);8
+µ (Cellcount);ZHAW25-CW1902 - µ (Cellcount);8
+µ (Cellcount);ZHAW25-CW1903 - µ (Cellcount);8
+µ (Cellcount);ZHAW2025-CW1001 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW2501 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW2502 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW2901 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW2902 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW3401 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW3402 - µ (Cellcount);7
+µ (Cellcount);ZHAW2025-CW3403 - µ (Cellcount);7
+µ (Cellcount);ZHAW25-CW1301 - µ (Cellcount);7
+µ (Cellcount);ZHAW25-CW1805 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1806 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1807 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1808 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1905 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1906 - µ (Cellcount);5
+µ (Cellcount);ZHAW25-CW1907 - µ (Cellcount);5
+µ (Cellcount);ZHAW2025-CW2611 - µ (Cellcount);4
+µ (Cellcount);ZHAW2025-CW2613 - µ (Cellcount);4
+µ (Cellcount);ZHAW2025-CW2614 - µ (Cellcount);4
+µ (Cellcount);ZHAW2025-CW2612 - µ (Cellcount);3
+µ (OD);ZHAW25-CW1201 - µ (OD);25
+µ (OD);ZHAW25-CW1202 - µ (OD);22
+µ (OD);ZHAW25-CW1904 - µ (OD);18
+µ (OD);ZHAW2025-CW3003 - µ (OD);16
+µ (OD);ZHAW25-CW1401 - µ (OD);13
+µ (OD);ZHAW25-CW1402 - µ (OD);13
+µ (OD);ZHAW2025-CW3404 - µ (OD);12
+µ (OD);ZHAW2025-CW0901 - µ (OD);11
+µ (OD);ZHAW2025-CW0903 - µ (OD);11
+µ (OD);ZHAW2025-CW1002 - µ (OD);11
+µ (OD);ZHAW2025-CW1003 - µ (OD);11
+µ (OD);ZHAW2025-CW3204 - µ (OD);11
+µ (OD);ZHAW2025-CW0902 - µ (OD);10
+µ (OD);ZHAW2025-CW2601 - µ (OD);8
+µ (OD);ZHAW2025-CW2602 - µ (OD);8
+µ (OD);ZHAW2025-CW2801 - µ (OD);8
+µ (OD);ZHAW2025-CW2802 - µ (OD);8
+µ (OD);ZHAW2025-CW3801 - µ (OD);8
+µ (OD);ZHAW2025-CW3802 - µ (OD);8
+µ (OD);ZHAW25-CW1501 - µ (OD);8
+µ (OD);ZHAW25-CW1502 - µ (OD);8
+µ (OD);ZHAW25-CW1901 - µ (OD);8
+µ (OD);ZHAW25-CW1902 - µ (OD);8
+µ (OD);ZHAW25-CW1903 - µ (OD);8
+µ (OD);ZHAW2025-CW1001 - µ (OD);7
+µ (OD);ZHAW2025-CW2501 - µ (OD);7
+µ (OD);ZHAW2025-CW2502 - µ (OD);7
+µ (OD);ZHAW2025-CW2901 - µ (OD);7
+µ (OD);ZHAW2025-CW2902 - µ (OD);7
+µ (OD);ZHAW2025-CW3401 - µ (OD);7
+µ (OD);ZHAW2025-CW3402 - µ (OD);7
+µ (OD);ZHAW2025-CW3403 - µ (OD);7
+µ (OD);ZHAW25-CW1301 - µ (OD);7
+µ (OD);ZHAW25-CW1805 - µ (OD);5
+µ (OD);ZHAW25-CW1806 - µ (OD);5
+µ (OD);ZHAW25-CW1807 - µ (OD);5
+µ (OD);ZHAW25-CW1808 - µ (OD);5
+µ (OD);ZHAW25-CW1905 - µ (OD);5
+µ (OD);ZHAW25-CW1906 - µ (OD);5
+µ (OD);ZHAW25-CW1907 - µ (OD);5
+µ (OD);ZHAW2025-CW2611 - µ (OD);4
+µ (OD);ZHAW2025-CW2613 - µ (OD);4
+µ (OD);ZHAW2025-CW2614 - µ (OD);4
+µ (OD);ZHAW2025-CW2612 - µ (OD);3
+Âµ (Cellcount);ZHAW2025-CW0801 - Âµ (Cellcount);13
+Âµ (Cellcount);ZHAW2025-CW0803 - Âµ (Cellcount);13
+Âµ (Cellcount);ZHAW2025-CW0802 - Âµ (Cellcount);8
+Âµ (OD);ZHAW2025-CW0801 - Âµ (OD);13
+Âµ (OD);ZHAW2025-CW0803 - Âµ (OD);13
+Âµ (OD);ZHAW2025-CW0802 - Âµ (OD);8
+ï»¿Date/time;ZHAW2025-CW0801 - ï»¿Date/time;13
+ï»¿Date/time;ZHAW2025-CW0803 - ï»¿Date/time;13
+ï»¿Date/time;ZHAW2025-CW0802 - ï»¿Date/time;8

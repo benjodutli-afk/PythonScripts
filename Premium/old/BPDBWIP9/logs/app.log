@@ -1,0 +1,29 @@
+2026-01-08 11:33:31 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:43:36 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 11:46:20 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:19:18 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:21:47 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:23:10 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:25:58 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:28:01 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:30:40 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 14:32:15 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:36:06 | INFO | __main__ | Starting BioprocessDataBank
+2026-01-08 16:36:21 | ERROR | ui.main_window | Export dialog failed
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\main_window.py", line 1829, in open_export_dialog
+    dlg = ExportDataDialog(self, has_checked_vars=has_checked_vars)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\dialogs_export.py", line 129, in __init__
+    self._sync_widgets()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\dialogs_export.py", line 138, in _sync_widgets
+    is_csv = (fmt == "csv_long")
+NameError: name 'fmt' is not defined
+2026-01-08 16:36:29 | ERROR | ui.main_window | Export dialog failed
+Traceback (most recent call last):
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\main_window.py", line 1829, in open_export_dialog
+    dlg = ExportDataDialog(self, has_checked_vars=has_checked_vars)
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\dialogs_export.py", line 129, in __init__
+    self._sync_widgets()
+  File "C:\Users\dutb\OneDrive - ZHAW\GlycoEra\PythonScripts\Premium\BPDBWIP9\ui\dialogs_export.py", line 138, in _sync_widgets
+    is_csv = (fmt == "csv_long")
+NameError: name 'fmt' is not defined
